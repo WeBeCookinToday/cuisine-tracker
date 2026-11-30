@@ -1,0 +1,161 @@
+{
+  "id": "lithuania",
+  "country": "Lithuania",
+  "dish": "Cepelinai",
+  "aliases": [
+    "Didžkukuliai",
+    "Zeppelins",
+    "Lithuanian potato dumplings",
+    "Cepelinai su mėsa"
+  ],
+  "status": "found",
+  "winner": {
+    "url": "https://myfoododyssey.com/2015/01/28/cepelinai-for-beginners-recipe/",
+    "title": "Cepelinai for Beginners [Recipe] (Lithuanian Potato Dumplings)",
+    "source": "My Food Odyssey (June Molloy Vladicka)",
+    "score": 81,
+    "scores": {
+      "authenticity": 21,
+      "precision": 22,
+      "testing": 15,
+      "photos": 10,
+      "efficiency": 8,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Raw plus cooked potato dough, pork filling, starch-thickened cooking water, spirgučiai and sour cream. Author is Irish, living in the Lithuanian countryside. Covers the older name didžkukuliai, the zeppelin renaming and the dish's place at gatherings and fieldwork meals. Filling uses garlic powder and no onion.",
+      "precision": "Metric with US equivalents: 3 kg potatoes (500 g boiled), 500 g pork, 250 g bacon, 400 g onion (4-5 medium); 7 L pot filled half way; 8 dumplings of about 200 g; dough just under 1 cm thick; cues for boiled potato (knife slides in), dough (like play dough, not sticky or cracking), water (barely moving), dumplings (sink then float, then 45 min), bacon and onion colour. No internal temperature.",
+      "testing": "'Having experimented for over a month I have settled on a 60/40 split' after early failures. Explains fine pulp vs shreds, why no egg or onion in the filling, starch in the water, gentle simmer to prevent splitting, and how to fix dough that is too wet or dry.",
+      "photos": "Viewed two composites: a 4-step filling and shaping sequence and a which-side-of-the-grater comparison, plus bacon and frying shots. No photos of squeezing the pulp, the finished dough texture or the simmer.",
+      "efficiency": "About 2 h prep and 50 min cooking, which is realistic; topping is made while the dumplings simmer.",
+      "access": "All at a US grocery; Idaho or russet potatoes suggested, cornflour (US cornstarch) for potato starch, creme fraiche, lower-fat sour cream or Greek yogurt for Lithuanian sour cream."
+    },
+    "why": "It beat Taste of Lithuania on precision (full topping amounts, pot size, dumpling weight and thickness, doneness and dough cues) and on a stated month of ratio testing, which outweighed the runner-up's fuller photo set."
+  },
+  "runnerUp": {
+    "url": "https://tasteoflithuania.com/lithuanian-zeppelins-cepelinai/",
+    "title": "Lithuanian Zeppelins - Cepelinai",
+    "source": "Taste of Lithuania (Ieva)",
+    "score": 79,
+    "scores": {
+      "authenticity": 22,
+      "precision": 17,
+      "testing": 12,
+      "photos": 15,
+      "efficiency": 8,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Lithuanian-born author; traditional raw and mashed potato dough with pork; explains the didžkukuliai name and national-dish context. Adds egg, dried herbs and optional garlic powder.",
+      "precision": "2.1 kg potatoes (420-450 g boiled), 500 g pork with at least 12% fat, 10 dumplings; no pot size, sauce amounts are on a separate page, dumpling doneness is time only (20-25 min).",
+      "testing": "Notes potato varieties tried in the UK, explains starch level, greying and a starch slurry against splitting.",
+      "photos": "About 17 images following potato prep, filling, grating, settled starch, dough, shaping, boiling and serving.",
+      "efficiency": "90 min prep and 30 min cooking; filling is made while potatoes boil.",
+      "access": "US grocery items; Idaho potatoes recommended for US cooks, cornstarch allowed for potato starch."
+    },
+    "why": "Best photo coverage, but less precise than the winner and the starch slurry appears only in the tips, not the steps."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://myfoododyssey.com/2015/01/28/cepelinai-for-beginners-recipe/",
+      "source": "My Food Odyssey (June Molloy Vladicka)",
+      "score": 81
+    },
+    {
+      "url": "https://tasteoflithuania.com/lithuanian-zeppelins-cepelinai/",
+      "source": "Taste of Lithuania (Ieva)",
+      "score": 79
+    },
+    {
+      "url": "https://www.irishtimes.com/life-and-style/abroad/generation-emigration/i-thought-the-irish-ate-a-lot-of-potatoes-until-i-moved-to-lithuania-1.2417237",
+      "source": "The Irish Times (June Molloy Vladicka, authorised reprint of the winner)",
+      "score": 74
+    },
+    {
+      "url": "https://lithuanianchef.com/cepelinai-potato-dumplings/",
+      "source": "Lithuanian Chef (Jonas)",
+      "score": 66
+    },
+    {
+      "url": "https://nidosreceptai.lt/cepelinai/",
+      "source": "Nidos receptai (Nida Degutienė), in Lithuanian",
+      "score": 65
+    },
+    {
+      "url": "https://www.inyourpocket.com/lithuania/vilnius/articles/lithuanian-flavours-cepelinai",
+      "source": "In Your Pocket (Etno Dvaras chef Ramūnas Giraitis)",
+      "score": 62
+    },
+    {
+      "url": "https://lithuanianhomecooking.com/home/time-for-cepelinai",
+      "source": "Lithuanian Home Cooking (Milda Brighton)",
+      "score": 62
+    },
+    {
+      "url": "https://www.bbcgoodfood.com/recipes/cepelinai-meat-potato-dumplings",
+      "source": "BBC Good Food (Tomas Lidakevicius)",
+      "score": 61
+    },
+    {
+      "url": "https://www.sbs.com.au/food/article/cepelinai-dumplings-help-tell-the-story-of-lithuanias-past/2gqpyaxye",
+      "source": "SBS Food (chef Rita Kersulyte-Ryckova)",
+      "score": 57
+    },
+    {
+      "url": "https://balzekasmuseum.org/cepelinu-receptas/",
+      "source": "Balzekas Museum of Lithuanian Culture",
+      "score": 54
+    },
+    {
+      "url": "https://www.bbcgoodfood.com/recipes/lithuanian-cepelinai-potato-dumplings-mushroom-sauce-bacon",
+      "source": "BBC Good Food (Miriam Nice)",
+      "score": 52
+    },
+    {
+      "url": "https://www.willflyforfood.net/lithuania-cepelinai-delicious-dumplings-shaped-like-the-zeppelin-recipe/",
+      "source": "Will Fly for Food",
+      "score": 47
+    },
+    {
+      "url": "https://www.lrt.lt/en/news-in-english/19/1337712/world-cepelinai-day-how-make-the-potato-royalty-dish-at-home",
+      "source": "LRT English",
+      "score": 37
+    },
+    {
+      "url": "https://www.australianlithuanians.org/uncategorized/recipes/",
+      "source": "Australian Lithuanian Community website",
+      "score": 0,
+      "disqualified": "Appears to be a repost of another author's article (credits step photos by Barbara Rolek); not the original"
+    }
+  ],
+  "searches": [
+    "sites: Cepelinai",
+    "Cepelinai recipe Lithuanian potato dumplings",
+    "cepelinai receptas su mėsa tarkuotų bulvių didžkukuliai",
+    "authentic Lithuanian cepelinai recipe grams step by step photos potato starch",
+    "cepelinai recipe step by step photos Lithuanian grandmother homemade zeppelins",
+    "cepelinai receptas lamaistas OR delfi cepelinai su mėsa žingsnis po žingsnio nuotraukos",
+    "cepelinai recipe Saveur OR \"Food & Wine\" OR \"196 flavors\" OR \"Where Is My Spoon\" Lithuanian zeppelins",
+    "Lithuanian potato zeppelins recipe tutorial many photos why dumplings fall apart tips russet potato starch cups pounds",
+    "cepelinai su mėsa receptas Beatos virtuvė OR \"La Maistas\" OR \"Alfo receptai\" nuotraukos gramais",
+    "The Spruce Eats Lithuanian zeppelins cepelinai recipe Barbara Rolek",
+    "thespruceeats Lithuanian potato meat dumplings cepelinai recipe (thespruceeats.com only; search refused the domain)"
+  ],
+  "notes": "Close call (81 vs 79): choose Taste of Lithuania if step photos matter most. The winner's page has no Recipe structured data and was read with WebFetch, which covered the first 100,000 of about 105,000 characters. Its text gives the 60/40 raw-to-cooked ratio as 750 g strained raw to 500 g mashed, and the starch slurry water as 100 ml (the cup conversion shown was inconsistent), so follow the metric amounts. Serious Eats, NYT Cooking and ATK returned no cepelinai recipe. Food52 returned HTTP 429 and the old thespruce.com link returned 404, so neither was scored.",
+  "verification": {
+    "state": "warn",
+    "reason": "page loads but has no Recipe structured data",
+    "checkedAt": "2026-11-30T17:01:04.731Z",
+    "winner": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    },
+    "runnerUp": {
+      "state": "pass",
+      "status": 200,
+      "name": "Lithuanian Zeppelins - Cepelinai"
+    }
+  }
+}

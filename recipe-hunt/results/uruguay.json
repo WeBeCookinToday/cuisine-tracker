@@ -1,0 +1,194 @@
+{
+  "id": "uruguay",
+  "country": "Uruguay",
+  "dish": "Chivito",
+  "aliases": [
+    "Chivito uruguayo",
+    "Chivito al pan",
+    "Chivito canadiense",
+    "Chivito al plato",
+    "Uruguayan steak sandwich"
+  ],
+  "status": "found",
+  "winner": {
+    "url": "https://authenticfoodquest.com/discovering-the-chivito-sandwich-the-pride-of-uruguay/",
+    "title": "Chivito Recipe",
+    "source": "Authentic Food Quest (Rosemary Kimani)",
+    "score": 65,
+    "scores": {
+      "authenticity": 19,
+      "precision": 15,
+      "testing": 8,
+      "photos": 11,
+      "efficiency": 7,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Sirloin, ham, mozzarella, bacon, egg, onion, lettuce and tomato; explains the Punta del Este origin legend and the al plato and canadiense variants; authors say they ate chivito in Colonia and Montevideo. Not Uruguayan authors; adds a mayo-mustard-oregano sauce, uses baguette, recipe card omits olives and peppers.",
+      "precision": "Grams for sirloin, bacon, onion, ham, mozzarella and tomato; bread cut to about 6 inches; cues are bacon golden brown, steak medium rare / golden brown (about 3 min), cheese melted, bread lightly toasted. No steak thickness, no pan size, no cue for onions or eggs.",
+      "testing": "Tips explain flattening the meat, bread choice, one-pan cooking and adding lettuce last; rated 5.0 from 8 ratings. No statement that the recipe was tested; one photo caption says it was 'developed by a creative chef' without naming them.",
+      "photos": "Step images for cooking sirloin, frying bacon and onions, cutting and toasting bread, and assembly (confirmed from the image list and alt text; images not viewed).",
+      "efficiency": "30 minutes stated and realistic; steaks cooked one at a time and a second pan for eggs add some friction; step order for stacking egg, ham and cheese is awkward.",
+      "access": "All items are ordinary US grocery goods."
+    },
+    "why": "It beat the AmigoFoods recipe by one point, mainly because it has process photos of the key stages, although AmigoFoods is more precise on the cooking itself."
+  },
+  "runnerUp": {
+    "url": "https://blog.amigofoods.com/chivito/",
+    "title": "Chivito (Uruguayan Steak Sandwich)",
+    "source": "AmigoFoods (Jorge Garcia)",
+    "score": 64,
+    "scores": {
+      "authenticity": 20,
+      "precision": 19,
+      "testing": 10,
+      "photos": 2,
+      "efficiency": 8,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Full classic build: tenderloin, ham, mozzarella, bacon, fried egg, roasted pepper, olives, lettuce, tomato, mayo, fries; covers canadiense and al plato. Author is a Latin food retailer, not Uruguayan.",
+      "precision": "1 lb (450 g) beef in 8 slices pounded to 1/8 inch; heat level on cooking steps; cues 'blackened all over', 'soft and golden', 'until crisp', 'cheese melts', 'whites set and edges crisp'; other items by count; no measured pan size.",
+      "testing": "Tips give reasons (thin steak and very hot pan, melting on the steak, soft roll over baguette, seasoning layers); no sign of testing; FAQ includes an unrelated 'Dracula's Chivito' answer.",
+      "photos": "Several finished and plated shots; no cooking stages.",
+      "efficiency": "45 minutes; pepper roasting and optional onion are done before the quick searing.",
+      "access": "All at a US grocery."
+    },
+    "why": "Best written method of the set, but no process photos."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://authenticfoodquest.com/discovering-the-chivito-sandwich-the-pride-of-uruguay/",
+      "source": "Authentic Food Quest",
+      "score": 65
+    },
+    {
+      "url": "https://blog.amigofoods.com/chivito/",
+      "source": "AmigoFoods (Jorge Garcia)",
+      "score": 64
+    },
+    {
+      "url": "https://www.saveur.com/recipes/chivito-uruguayan-cheesesteak-sandwich-recipe/",
+      "source": "Saveur (Ignacio Mattos)",
+      "score": 61
+    },
+    {
+      "url": "https://cooking.nytimes.com/recipes/12580-chivito-steak-sandwich",
+      "source": "NYT Cooking (David Tanis), 4/5 from 116 ratings",
+      "score": 61
+    },
+    {
+      "url": "https://barbecuebible.com/recipe/chivito-uruguays-amazing-steak-egg-sandwich/",
+      "source": "Barbecue Bible (Steven Raichlen)",
+      "score": 58
+    },
+    {
+      "url": "https://www.explorepartsunknown.com/uruguay/recipe-chivito/",
+      "source": "Explore Parts Unknown (Bar Arocena, via Solange Uwimana)",
+      "score": 53
+    },
+    {
+      "url": "https://www.jamieoliver.com/features/uruguay-chivito-recipe",
+      "source": "Jamie Oliver",
+      "score": 52
+    },
+    {
+      "url": "https://argentineasado.com/recipes/chivito-sandwich-recipe/",
+      "source": "Argentine Asado (Jason Pittock)",
+      "score": 51
+    },
+    {
+      "url": "https://www.sbs.com.au/food/article/holding-on-to-heritage-with-the-uruguayan-chivito-sandwich/84o8nf6b2",
+      "source": "SBS Food (Natalie Tarleton)",
+      "score": 52
+    },
+    {
+      "url": "https://bonviveur.com/es/recetas/chivito-uruguayo",
+      "source": "Bon Viveur (Marta Montero)",
+      "score": 50
+    },
+    {
+      "url": "https://recetinas.com/chivito-uruguayo/",
+      "source": "Recetinas (Alejandro Boix)",
+      "score": 46
+    },
+    {
+      "url": "https://thehungarybuddha.com/2019/09/20/chivito-uruguayan-steak-sandwich/",
+      "source": "The Hungary Buddha",
+      "score": 44
+    },
+    {
+      "url": "https://carnediem.blog/2021/uruguays-chivito-the-ultimate-steak-sandwich/",
+      "source": "Carne Diem",
+      "score": 43
+    },
+    {
+      "url": "https://www.tastesfromtheroad.com/post/dish-39-uruguay-chivito",
+      "source": "Tastes from the Road",
+      "score": 41
+    },
+    {
+      "url": "https://en.cocina-uruguaya.com/recetas/main-course/uruguayan-chivito",
+      "source": "Uruguay Recipes (Cocina Uruguaya)",
+      "score": 41,
+      "disqualified": "No real ingredient amounts"
+    },
+    {
+      "url": "https://www.directoalpaladar.com/recetas-de-carnes-y-aves/chivito-sandwich-nacional-uruguay-que-bien-puede-sustituir-a-buena-hamburguesa",
+      "source": "Directo al Paladar (Pakus)",
+      "score": 38
+    },
+    {
+      "url": "https://lafe.com/blogs/recipes/how-to-make-chivito-uruguayo",
+      "source": "La Fe Foods",
+      "score": 30
+    },
+    {
+      "url": "https://www.mycolombianrecipes.com/a-sandwich-or-hamburger-recipe-neither-a-delicious-uruguayan-chivito/",
+      "source": "My Colombian Recipes (guest post by Gera)",
+      "score": 35,
+      "disqualified": "No ingredient amounts"
+    },
+    {
+      "url": "https://prod.177milkstreet.com/recipes/uruguayan-style-grilled-steak-sandwiches",
+      "source": "Milk Street (Julia Rackow)",
+      "score": 0,
+      "disqualified": "Paywalled; ingredients and steps truncated, and described as a pared-down version"
+    },
+    {
+      "url": "https://myvietkitchen.com/chivito/",
+      "source": "My Viet Kitchen",
+      "score": 0,
+      "disqualified": "Likely AI content farm: no author, Vietnamese-cooking site, formulaic generic text"
+    }
+  ],
+  "searches": [
+    "sites: Chivito",
+    "chivito Uruguayan steak sandwich recipe",
+    "chivito uruguayo receta casera lomo jamón mozzarella huevo",
+    "authentic chivito recipe from Uruguay step by step",
+    "chivito uruguayo receta paso a paso con fotos churrasco de lomo pan tortuga cocinero uruguayo",
+    "chivito recipe Uruguayan cook family homemade step by step photos blog \"from Uruguay\" chivito canadiense",
+    "cocina-uruguaya chivito uruguayo receta",
+    "chivito sandwich recipe Food & Wine OR Bon Appetit OR Food52 Uruguay",
+    "sites: chivito uruguayo"
+  ],
+  "notes": "Weak field: no candidate combines Uruguayan authorship, precise measurements and process photos, and the top four are within 4 points. For cooking, consider AmigoFoods' method (1/8-inch beef, 45-60 second sear, olives and roasted pepper) alongside the winner, whose recipe card omits olives and peppers. The Culture Trip recipe from Uruguayan chef Martin Lavecchia returned HTTP 403 and was not scored.",
+  "verification": {
+    "state": "pass",
+    "checkedAt": "2026-11-30T17:01:10.821Z",
+    "winner": {
+      "state": "pass",
+      "status": 200,
+      "name": "Chivito Recipe",
+      "rating": 5,
+      "ratingCount": 8
+    },
+    "runnerUp": {
+      "state": "pass",
+      "status": 200,
+      "name": "Chivito (Uruguayan Steak Sandwich)"
+    }
+  }
+}

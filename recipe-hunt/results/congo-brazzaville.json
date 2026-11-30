@@ -1,0 +1,180 @@
+{
+  "id": "congo-brazzaville",
+  "country": "Republic of the Congo",
+  "dish": "Liboke",
+  "aliases": [
+    "Liboké",
+    "Maboké",
+    "Maboke",
+    "Liboké de poisson",
+    "Liboke ya mbisi",
+    "Liboké ya malangwa",
+    "Fish in banana leaf"
+  ],
+  "status": "found",
+  "winner": {
+    "url": "https://www.foodmayhem.com/2009/09/liboke-ya-mbisi.html",
+    "title": "Liboke ya Mbisi (Bundle of Fish)",
+    "source": "FoodMayhem (Jessica, with background by her friend Zoe)",
+    "score": 63,
+    "scores": {
+      "authenticity": 16,
+      "precision": 14,
+      "testing": 8,
+      "photos": 12,
+      "efficiency": 8,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Explains the Lingala name, Congo River basin roots, Kinshasa street sellers and the fufu or chikwangue accompaniment. Adapted from Congo Cookbook plus the friend's experience; the author is not from the cuisine, and uses flounder (says freshwater fish is more authentic), olive oil and an oven. The context is DRC, not Brazzaville.",
+      "precision": "12 oz fish, 1/2 cup onion, 1/2 cup tomato, 1 tbsp lemon juice, 1 tbsp olive oil, pinch of cayenne, 1 x 16 oz package of banana leaves; 1 x 3 inch fish pieces; 15 min marinade; 375F for about 25 min. Only doneness cue is 'cooked through'; salt and pepper to taste; no dish size.",
+      "testing": "A professionally trained pastry and culinary chef cooked and photographed it. Little reasoning beyond the fish choice and softening stiff leaves in hot water.",
+      "photos": "Per WebFetch captions and file names (not visually inspected): ingredients, marinating, about six wrapping shots, tied bundle, bundle cut open, plated dish.",
+      "efficiency": "Short, direct method: 15 min marinade, wrap, 25 min bake.",
+      "access": "Frozen banana leaves from Spanish grocers or online (Goya brand named); any fish works."
+    },
+    "why": "It is the only candidate read that combines measured ingredients, an oven temperature and step-by-step wrapping photos, ahead of Global Table Adventure, which has the photos but almost no measurements."
+  },
+  "runnerUp": {
+    "url": "https://globaltableadventure.com/recipe/fish-with-banana-leaves-liboke-de-poisson/",
+    "title": "Fish with Banana Leaves | Liboke de Poisson",
+    "source": "Global Table Adventure (Sasha Martin)",
+    "score": 53,
+    "scores": {
+      "authenticity": 14,
+      "precision": 6,
+      "testing": 6,
+      "photos": 14,
+      "efficiency": 8,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Names the Lingala word and the banana-leaf packet method; a very plain version from an author outside the cuisine, with little regional context.",
+      "precision": "4 fillets, 4 leaves, 1/2 onion, 2 tomatoes; lemon, salt and cayenne to taste. Steam 20 min with no doneness cue; the one visual cue is the leaf turning from dull to shiny.",
+      "testing": "Author cooked it; no real reasoning.",
+      "photos": "Captioned photos for leaf trimming, flame softening, layering, each fold, tying and the served fish.",
+      "efficiency": "Seven short steps, no marinade wait.",
+      "access": "Tilapia or any white fish; foil substitutes for banana leaves."
+    },
+    "why": "Best wrapping photos of the set, but too vague on amounts and doneness."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://www.foodmayhem.com/2009/09/liboke-ya-mbisi.html",
+      "source": "FoodMayhem",
+      "score": 63
+    },
+    {
+      "url": "https://globaltableadventure.com/recipe/fish-with-banana-leaves-liboke-de-poisson/",
+      "source": "Global Table Adventure",
+      "score": 53
+    },
+    {
+      "url": "http://1st-cookingmenu.blogspot.com/2010/07/day-39-congobrazzvilleaf-and-congo.html",
+      "source": "Learn To Cook blog (Alimul)",
+      "score": 52
+    },
+    {
+      "url": "https://africanvibes.com/recipe/liboke-de-poisson/",
+      "source": "African Vibes",
+      "score": 52
+    },
+    {
+      "url": "https://www.africanbites.com/fish-banana-leaf-liboke-de-poisson/",
+      "source": "Immaculate Bites",
+      "score": 50
+    },
+    {
+      "url": "https://www.nkosiagro.com/en/blogs/blog-and-recipes/congolese-liboke-recipe-banana-leaf-parcel",
+      "source": "NKOSI",
+      "score": 43
+    },
+    {
+      "url": "https://evolutionofflavour.com/recipe/libok-de-poisson-traditional-congolese-libok-de-poisson/",
+      "source": "Evolution of Flavour (Marco L'Amour)",
+      "score": 40
+    },
+    {
+      "url": "https://marga.org/food/int/congo/fish.html",
+      "source": "Margarita's International Recipes",
+      "score": 39
+    },
+    {
+      "url": "https://www.pulse.com.gh/story/liboke-de-poisson-fish-in-banana-leaf-recipe-2024080511213364797",
+      "source": "Pulse Ghana (method closely matches the Learn To Cook adaptation of Congo Cookbook; possible copy)",
+      "score": 38
+    },
+    {
+      "url": "https://funtimesmagazine.com/recipes/republic-of-the-congo-liboke/",
+      "source": "FunTimes Magazine",
+      "score": 37
+    },
+    {
+      "url": "https://cupofyum.com/recipes/liboke-ya-malangwa-83861",
+      "source": "Cup of Yum",
+      "score": 34
+    },
+    {
+      "url": "https://afrogistmedia.com/liboke-ya-malangwa-fish-in-banana-leaf",
+      "source": "AfroGist Media",
+      "score": 32
+    },
+    {
+      "url": "https://www.lemondefeminin.com/liboke-de-poisson/",
+      "source": "Le Monde Feminin",
+      "score": 25
+    },
+    {
+      "url": "https://www.newstoriesafrica.com/le-liboke-de-poisson-une-merveille-pour-vos-papilles-p28081",
+      "source": "Newstories Africa",
+      "score": 0,
+      "disqualified": "No ingredient amounts"
+    },
+    {
+      "url": "https://www.nkenne.com/blog/liboke-banana-leaf-magic",
+      "source": "NKENNE",
+      "score": 0,
+      "disqualified": "No ingredient amounts"
+    },
+    {
+      "url": "https://www.atravel.blog/post/liboke-recipe",
+      "source": "A Travel Blog",
+      "score": 0,
+      "disqualified": "Site states its content is AI-generated"
+    }
+  ],
+  "searches": [
+    "sites: Liboke",
+    "sites: liboke de poisson",
+    "sites: fish steamed in banana leaves Congo",
+    "Liboke de poisson recette congolaise Congo-Brazzaville feuilles de bananier",
+    "Liboke recipe Congolese fish in banana leaves",
+    "liboke de poisson recette traditionnelle Brazzaville maboke ngolo",
+    "Chef Lola OR Immaculate Bites OR \"African Food Network\" liboke fish recipe Congo Brazzaville",
+    "liboké de poisson recette ingrédients 1 kg poisson étapes photos cuisine africaine 196 flavors liboke",
+    "\"liboke\" fish recipe step by step photos blog Congolese mum banana leaf catfish",
+    "recette maboke de poisson Congo-Brazzaville photos étape par étape blog feuilles de marantacées",
+    "liboke ya mbisi recipe Congolese chef, fish marinated wrapped marantaceae leaves, process photos",
+    "196 flavors OR Saveur liboke Congo fish banana leaf parcel recipe",
+    "liboke de poisson recette marmiton OR 750g OR cuisineaz poisson feuille de bananier congolais photos des étapes",
+    "Congolese liboke de poisson recipe grams, tested, why banana leaves, food writer Saveur Food52 Great British Chefs",
+    "Zola Nene Congolese liboke de poisson maboke recipe"
+  ],
+  "notes": "The winner only narrowly clears 60. None of the candidates read is from a test kitchen or a verified Republic of the Congo cook, and none gives a real doneness cue beyond flaking or 'cooked through'; use a thermometer or open one packet to check. The winner is a 2009 DRC-focused post. Consider borrowing African Vibes' fuller seasoning list and 'fish flakes easily' cue. Immaculate Bites' process photos could not be verified (WebFetch returned 403), so its photo score is low; even full photo credit would leave it below the winner. Possibly useful pages that could not be read and were not scored: Congo Cookbook (the source several versions adapt; no structured data and WebFetch returned no content), Afrik's two recipes including Gisèle Mbeku's (403), Atlas Culinaire's Republic of the Congo page (402), and Zola Nene's version on Gourmet Guys (526).",
+  "verification": {
+    "state": "warn",
+    "reason": "page loads but has no Recipe structured data",
+    "checkedAt": "2026-11-30T16:05:15.635Z",
+    "winner": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    },
+    "runnerUp": {
+      "state": "pass",
+      "status": 200,
+      "name": "Fish with Banana Leaves | Liboke de Poisson"
+    }
+  }
+}

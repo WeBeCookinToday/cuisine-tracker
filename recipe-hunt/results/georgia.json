@@ -1,0 +1,173 @@
+{
+  "id": "georgia",
+  "country": "Georgia",
+  "dish": "Chakhokhbili",
+  "aliases": [
+    "ჩახოხბილი",
+    "чахохбили",
+    "chakhokbili",
+    "Georgian chicken with herbs",
+    "Georgian chicken stew with tomatoes and herbs"
+  ],
+  "status": "found",
+  "winner": {
+    "url": "https://petersfoodadventures.com/chakhokhbili/",
+    "title": "Chakhokhbili - Georgian Chicken",
+    "source": "Peter's Food Adventures (Peter)",
+    "score": 72,
+    "scores": {
+      "authenticity": 18,
+      "precision": 19,
+      "testing": 11,
+      "photos": 13,
+      "efficiency": 7,
+      "access": 4
+    },
+    "evidence": {
+      "authenticity": "Bone-in chicken, onions, butter, tomatoes, blue fenugreek, ground coriander, ajika, cilantro, no added water. Author says he ate it in Tbilisi; states no Georgian heritage and gives little history. Says roasting the tomatoes and frying in oil (instead of dry-frying) depart from tradition. Cilantro is the only herb.",
+      "precision": "4 lb (2 kg) chicken and 2 lb (1 kg) tomatoes by weight, 4 medium onions, spoon measures for spices; oven 400F; cues: golden and crispy, onions soft and starting to caramelize, tomatoes break down into rich sauce, chicken 165F. Heavy pot or Dutch oven with no size.",
+      "testing": "Explains why to pat chicken dry, why oil is needed in an enamel pan, why no water or stock, why roast tomatoes, and why the last simmer is uncovered.",
+      "photos": "WebFetch listed 8 distinct stage photos: roasting tomatoes, searing, frying chicken, slicing onions, chicken with onions, adding tomato, simmering, herb paste in mortar.",
+      "efficiency": "Six clear steps, 75 minutes stated. The optional 30-minute tomato roast adds time unless overlapped; canned tomatoes skip it.",
+      "access": "Blue fenugreek and ajika are specialty items. Khmeli suneli suggested for the fenugreek (author prefers the real thing); chili pepper in place of ajika."
+    },
+    "why": "It edges Djurenko by one point because it gives far better weights, spice measures and doneness cues while still showing the key stages in photos."
+  },
+  "runnerUp": {
+    "url": "https://www.djurenko.com/en/recipes/main-dishes/chicken-chakhokhbili.html",
+    "title": "Georgian Chicken Chakhokhbili in Thick Tomato Sauce",
+    "source": "Soulful recipes by Sergey Djurenko",
+    "score": 71,
+    "scores": {
+      "authenticity": 20,
+      "precision": 12,
+      "testing": 12,
+      "photos": 14,
+      "efficiency": 8,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Classic form: chicken browned with little fat, onion, peeled tomatoes, no added liquid, garlic, chili and cilantro; covers the pheasant origin and says old Georgian cookbooks used only onion. Author does not state a Georgian connection; no Georgian spices named.",
+      "precision": "0.5 kg onions and 0.5 kg tomatoes, but 'Chicken 1' with no weight and 'salt, spices to taste'; times 20 and 10 minutes; cues: golden chicken, onion softened and turning golden, thick sauce; no pan size.",
+      "testing": "Explains why initial browning matters, why a little butter beats dry browning for most cooks, why no liquid is needed, and why not to use a garlic gadget.",
+      "photos": "7 step images in structured data; WebFetch counted 8 stage photos plus 2 serving shots.",
+      "efficiency": "Tomatoes are prepared while chicken and onion brown; 90 minutes stated.",
+      "access": "All ordinary US grocery items."
+    },
+    "why": "Best process photos and a faithful method, but the vague quantities cost it against the winner."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://petersfoodadventures.com/chakhokhbili/",
+      "source": "Peter's Food Adventures",
+      "score": 72
+    },
+    {
+      "url": "https://www.djurenko.com/en/recipes/main-dishes/chicken-chakhokhbili.html",
+      "source": "Sergey Djurenko",
+      "score": 71
+    },
+    {
+      "url": "https://mission-food.com/chakhokhbili-georgian-braised-chicken/",
+      "source": "Mission Food Adventure (Victoria)",
+      "score": 68
+    },
+    {
+      "url": "https://darragoldstein.com/chicken-with-herbs-chakhokhbili/",
+      "source": "Darra Goldstein (The Georgian Feast)",
+      "score": 64
+    },
+    {
+      "url": "https://polinachesnakova.com/blog/2016/6/15/chakhokbili",
+      "source": "Polina Chesnakova",
+      "score": 64
+    },
+    {
+      "url": "https://georgianrecipes.com/recipes/chakhokhbili/",
+      "source": "georgianrecipes.com (Irma Iantbelidze)",
+      "score": 56
+    },
+    {
+      "url": "https://simplyhomecooked.com/chakhokhbili/",
+      "source": "Simply Home Cooked",
+      "score": 56
+    },
+    {
+      "url": "https://georgianeats.com/recipes/chakhokhbili/",
+      "source": "Georgian Eats",
+      "score": 53,
+      "disqualified": "No named author ('The Georgian Eats Team') and no process photos; possible generic content site"
+    },
+    {
+      "url": "https://www.havocinthekitchen.com/chakhokhbili-georgian-chicken-stew/",
+      "source": "Havoc in the Kitchen (Ben)",
+      "score": 52
+    },
+    {
+      "url": "https://georgia.travel/chakhokhbili",
+      "source": "Georgia Travel (official tourism site)",
+      "score": 50
+    },
+    {
+      "url": "https://cook4yourself.com/georgian/chakhokhbili-georgian-chicken-stew/",
+      "source": "Cook4yourself",
+      "score": 46
+    },
+    {
+      "url": "https://lifehacker.ru/recipe/chaxoxbili/",
+      "source": "Lifehacker.ru (Irina Sakharova), Russian",
+      "score": 43
+    },
+    {
+      "url": "https://ivertubani.com/blog/chakhokhbili-georgian-chicken-with-tomatoes",
+      "source": "Ivertubani",
+      "score": 38,
+      "disqualified": "No named author, one styled image, generic text"
+    },
+    {
+      "url": "https://www.177milkstreet.com/recipes/georgian-chicken-stew?token=30",
+      "source": "Milk Street (Julia Rackow)",
+      "score": 30,
+      "disqualified": "Paywall truncates ingredients and steps; Instant Pot riff with mustard and fennel seed"
+    },
+    {
+      "url": "https://prod.177milkstreet.com/recipes/georgian-style-braised-chicken-tomatoes-herbs",
+      "source": "Milk Street (Rose Hattabaugh)",
+      "score": 30,
+      "disqualified": "Paywall truncates ingredients and steps; self-described riff with 450F oven"
+    }
+  ],
+  "searches": [
+    "node scripts/recipe-hunt.mjs sites \"Chakhokhbili\"",
+    "Chakhokhbili recipe Georgian chicken stew",
+    "ჩახოხბილი რეცეპტი",
+    "чахохбили из курицы классический рецепт по-грузински",
+    "authentic chakhokhbili recipe Georgian cook blue fenugreek khmeli suneli step by step photos",
+    "chakhokhbili recipe Saveur OR \"Food & Wine\" OR Food52 OR \"Bon Appetit\" Georgian chicken herbs tomatoes",
+    "Chakhokhbili recipe Carla Capalbo OR Darra Goldstein Georgian chicken tomato herbs",
+    "chakhokhbili recipe Georgian grandmother no oil dry fry chicken step-by-step photos blog",
+    "chakhokhbili chicken recipe momsdish OR natashaskitchen OR \"olga's flavor factory\" Georgian chicken stew process photos",
+    "чахохбили пошаговый рецепт с фото граммы шеф-повар грузинский уцхо-сунели без воды гастроном",
+    "Georgian chakhokhbili recipe by Georgian author Tamar OR Nino chicken stew grams utskho suneli",
+    "chakhokhbili 196 flavors OR \"caucasus\" food blog traditional recipe with step photos blue fenugreek marigold chicken",
+    "Olia Hercules chakhokhbili recipe Kaukasis chicken stew"
+  ],
+  "notes": "No test-kitchen version found apart from two paywalled Milk Street riffs; the sites search returned nothing. The top two are close. Darra Goldstein's recipe (The Georgian Feast) is the most authoritative if authenticity matters most, but it has only four time-based steps and no process photos. Three pages could not be read and were not scored: House of Nash Eats (403), delicious. magazine's Olia Hercules guinea fowl version (403) and Bois de Jasmin (511). Blue fenugreek (utskho suneli) and ajika will likely need an online or specialty-store order.",
+  "verification": {
+    "state": "pass",
+    "checkedAt": "2026-11-30T17:00:58.303Z",
+    "winner": {
+      "state": "pass",
+      "status": 200,
+      "name": "Chakhokhbili - Georgian Chicken"
+    },
+    "runnerUp": {
+      "state": "pass",
+      "status": 200,
+      "name": "Georgian Chicken Chakhokhbili in Thick Tomato Sauce",
+      "rating": 5,
+      "ratingCount": 9
+    }
+  }
+}

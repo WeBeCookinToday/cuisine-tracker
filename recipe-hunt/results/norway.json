@@ -1,0 +1,163 @@
+{
+  "id": "norway",
+  "country": "Norway",
+  "dish": "Farikal",
+  "aliases": [
+    "Fårikål",
+    "Får i kål",
+    "Norwegian lamb and cabbage stew",
+    "Lamb in cabbage"
+  ],
+  "status": "found",
+  "winner": {
+    "url": "https://scandinaviancookbook.com/farikal-national-dish-of-norway/",
+    "title": "Fårikål (Norwegian National Dish)",
+    "source": "Scandinavian Cookbook (Silvia Lawrence)",
+    "score": 70,
+    "scores": {
+      "authenticity": 22,
+      "precision": 13,
+      "testing": 9,
+      "photos": 12,
+      "efficiency": 9,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Author describes herself as half Norwegian, living in northern Norway. Classic layered lamb, cabbage, whole peppercorns, salt and water, with optional flour. Explains the name, the autumn sheep roundup, the feast day and the national-dish votes.",
+      "precision": "3 lb lamb, 1 head white cabbage (no weight), 5 tsp peppercorns, 3 tsp salt, 1 1/2 cups water; one doneness cue (lamb gently falls away from the bone, 2-3 hours); 'large pot' with no size.",
+      "testing": "No test kitchen. Gives some reasons and tips: keep the core on the wedges so they hold together, little water because the cabbage releases liquid, optional flour to thicken, tea infuser for the peppercorns. 5.0 rating from 10 ratings.",
+      "photos": "Four process photos by alt text: slicing cabbage, layering lamb and cabbage, cabbage in the pot, cooking in the pot; plus finished shots.",
+      "efficiency": "Six short steps, about 10 min prep and 150 min cook, realistic.",
+      "access": "All at a US grocery; says leg of lamb or whatever cut is available can replace neck, shoulder, breast and flank."
+    },
+    "why": "It is the only strong candidate with confirmed process photos, which outweighs North Wild Kitchen's better weights."
+  },
+  "runnerUp": {
+    "url": "https://northwildkitchen.com/farikal-norwegian-lamb-cabbage-stew/",
+    "title": "Fårikål (Norwegian Lamb & Cabbage Stew)",
+    "source": "North Wild Kitchen (Nevada Berg)",
+    "score": 66,
+    "scores": {
+      "authenticity": 22,
+      "precision": 18,
+      "testing": 9,
+      "photos": 4,
+      "efficiency": 9,
+      "access": 4
+    },
+    "evidence": {
+      "authenticity": "Author specializes in Norwegian cooking; traditional layered method with flour; history of the name, the autumn season and the national-dish status.",
+      "precision": "2 kg (4 1/2 lb) lamb, 2 kg cabbage, 60 g flour, 4 dl water, 5 tsp peppercorns, 3 tsp salt; one doneness cue (meat pulls easily from the bone, about 2 hours); 'large casserole pot' with no size.",
+      "testing": "Brief reasons: flour thickens, no extra water because the cabbage releases liquid, mutton tastes stronger; about 1:4 meat to cabbage by volume.",
+      "photos": "Seven images, all with the dish name as alt text; none could be confirmed as a process stage.",
+      "efficiency": "Few steps, no waste, realistic time.",
+      "access": "Ordinary ingredients; lists neck, shoulder or shank; flour can be omitted."
+    },
+    "why": "More precise than the winner, but process photos could not be confirmed."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://scandinaviancookbook.com/farikal-national-dish-of-norway/",
+      "source": "Scandinavian Cookbook",
+      "score": 70
+    },
+    {
+      "url": "https://northwildkitchen.com/farikal-norwegian-lamb-cabbage-stew/",
+      "source": "North Wild Kitchen",
+      "score": 66
+    },
+    {
+      "url": "https://www.visitnorway.com/things-to-do/food-and-drink/the-norwegian-cookbook/farikal",
+      "source": "Visit Norway (recipe credited to Matprat)",
+      "score": 63
+    },
+    {
+      "url": "https://daytonadanielsen.com/farikal-lamb-and-cabbage-stew-norways-national-dish/",
+      "source": "Outside Oslo (Daytona Danielsen)",
+      "score": 63
+    },
+    {
+      "url": "https://www.matprat.no/oppskrifter/tradisjon/farikal/",
+      "source": "MatPrat (Norwegian-language; 4.74 from 823 ratings)",
+      "score": 62
+    },
+    {
+      "url": "https://nordicnibbler.blogspot.com/2010/09/farikal-recipe.html",
+      "source": "Nordic Nibbler",
+      "score": 62
+    },
+    {
+      "url": "https://www.tine.no/oppskrifter/middag-og-hovedretter/kjott/farikal",
+      "source": "TINE Kjøkken (Norwegian-language)",
+      "score": 56
+    },
+    {
+      "url": "https://www.klikk.no/mat/spise/perfekt-farikal-oppskrift-3710505",
+      "source": "Klikk.no (Norwegian-language; salt and pepper amounts not given)",
+      "score": 55
+    },
+    {
+      "url": "https://thedomesticman.com/2017/05/09/farikal-norwegian-lamb-and-cabbage-stew/",
+      "source": "The Domestic Man (adds beef stock, potatoes in pot, broils the lamb)",
+      "score": 52
+    },
+    {
+      "url": "https://panda-fish-cx65.squarespace.com/blog/2020/farikal-norwegian-lamb-cabbage-stew",
+      "source": "Louche Gastronomique (adapted: stock, green peppercorns, oven)",
+      "score": 51
+    },
+    {
+      "url": "https://a-single-serving.com/2015/02/24/farikal-norwegian-lamb-and-cabbage-stew/",
+      "source": "A Single Serving (adapted from Andreas Viestad)",
+      "score": 47
+    },
+    {
+      "url": "https://www.falstaff.com/en/recipes/cooking/norwegian-lamb-stew-farikal",
+      "source": "Falstaff (Erik and Helle Valebrokk)",
+      "score": 47
+    },
+    {
+      "url": "https://www.food.com/recipe/f-rik-l-norwegian-lamb-and-cabbage-stew-189134",
+      "source": "Food.com (user recipe; structured data has no simmering step)",
+      "score": 41
+    },
+    {
+      "url": "https://seemagetsbaked.com/recipe/farikal/",
+      "source": "See Mage Get Baked (Seema Pankhania)",
+      "score": 0,
+      "disqualified": "No readable ingredient amounts, and the method closely repeats North Wild Kitchen's text."
+    }
+  ],
+  "searches": [
+    "sites: Farikal",
+    "sites: lamb and cabbage stew",
+    "sites: fårikål",
+    "Fårikål recipe Norwegian lamb and cabbage stew",
+    "fårikål oppskrift lam kål hel pepper matprat",
+    "farikal recipe step by step photos Norwegian grandmother national dish",
+    "North Wild Kitchen fårikål Norwegian lamb and cabbage recipe",
+    "matprat.no fårikål oppskrift trinn for trinn",
+    "Norwegian fårikål recipe tested why bone-in lamb shoulder peppercorns \"farikal\" food blog Norway tips",
+    "trines matblogg fårikål oppskrift bilder steg for steg",
+    "\"fårikål\" recipe Serious Eats OR \"Saveur\" OR \"Arne Brimi\" OR \"Andreas Viestad\" Norwegian lamb cabbage",
+    "Arctic Grub OR \"My Little Norwegian Kitchen\" fårikål recipe lamb cabbage step-by-step"
+  ],
+  "notes": "Serious Eats, NYT Cooking, ATK and BBC Good Food returned no fårikål recipe. Food52's one-pot version returned HTTP 429, so it was not read or scored. In the winner, the optional thickening step omits the word 'flour' and says a couple of tablespoons, while the ingredient list says 4-5 tbsp. No recipe read gives a pot size; use a large heavy lidded pot. Bone-in lamb shoulder or neck is the closest to the traditional cut.",
+  "verification": {
+    "state": "pass",
+    "checkedAt": "2026-11-30T16:05:27.967Z",
+    "winner": {
+      "state": "pass",
+      "status": 200,
+      "name": "Fårikål (Norwegian National Dish)",
+      "rating": 5,
+      "ratingCount": 10
+    },
+    "runnerUp": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    }
+  }
+}

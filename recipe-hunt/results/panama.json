@@ -1,0 +1,242 @@
+{
+  "id": "panama",
+  "country": "Panama",
+  "dish": "Arroz con Pollo",
+  "aliases": [
+    "Arroz con pollo panameño",
+    "Arroz con pollo estilo panameño",
+    "Panamanian chicken and rice"
+  ],
+  "status": "found",
+  "winner": {
+    "url": "https://www.goodmorningamerica.com/food/story/dinner-traditional-panamanian-arroz-con-pollo-80143981",
+    "title": "What's for dinner? Traditional Panamanian arroz con pollo",
+    "source": "Good Morning America (recipe by Marisel Salazar)",
+    "score": 60,
+    "scores": {
+      "authenticity": 19,
+      "precision": 18,
+      "testing": 9,
+      "photos": 2,
+      "efficiency": 7,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Food writer and recipe developer sharing her family's Panamanian version (search results give Panama City as her birthplace); shredded chicken, manzanilla olives, capers, peas and carrots, dark beer, pimientos morrones. Uses parsley rather than culantro, and little regional history.",
+      "precision": "Weights, cups or can sizes for nearly all ingredients (about 2.5 lb chicken, 3 cups rice); 165F for the chicken; cues for rinse water running clear, rice pale yellow (5-8 min), tomato paste sticking, liquid evaporated, grains split open and not sticky. Pot type named but no size; '1 large onion'; adobo a 'dash'.",
+      "testing": "Recipe developer; a few reasons and fixes (avoid stainless steel because rice sticks, add liquid if grains stay closed). No test-kitchen process or detailed explanation.",
+      "photos": "One hero photo only.",
+      "efficiency": "Poaching liquid is reused for the rice; sensible order with realistic step times.",
+      "access": "Sazon, adobo, saffron, manzanilla olives, capers, pimientos and dark beer are all sold in the US; stock or water allowed if poaching liquid runs short."
+    },
+    "why": "It is the most precise of the Panamanian-authored versions, with real doneness cues, ahead of the Chef It Yourself post, which has process photos but is a personal composite with less established Panamanian roots."
+  },
+  "runnerUp": {
+    "url": "https://chefyourself.wordpress.com/2010/06/06/the-latinas-in-the-house-want-arroz-con-pollo/",
+    "title": "The Latinas in the house want… Arroz con Pollo!",
+    "source": "Chef It Yourself (Anamaris)",
+    "score": 58,
+    "scores": {
+      "authenticity": 13,
+      "precision": 16,
+      "testing": 8,
+      "photos": 9,
+      "efficiency": 7,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Tagged Panama and notes Panamanians like olives, capers and raisins, but it is the author's own composite of versions she liked; no stated Panamanian background; cilantro, not culantro.",
+      "precision": "Cups and counts (8 thighs, 3 cups rice, 4 cups liquid); cues 'very tender', liquid almost evaporated; 25 min braise, 30 min steam; heavy pan with no size; no chicken weight.",
+      "testing": "Says she perfected it over many versions; explains skin-on chicken, why a robust beer, and the role of raisins and capers.",
+      "photos": "Four process photos by caption (seasoned chicken, stewing, rice, toppings) plus finished shots.",
+      "efficiency": "Braising liquid cooks the rice; the pan is rinsed and the pepper cooked separately.",
+      "access": "All US grocery items."
+    },
+    "why": "Best photos among the Panamanian-style candidates, but weaker authenticity than the winner."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://www.goodmorningamerica.com/food/story/dinner-traditional-panamanian-arroz-con-pollo-80143981",
+      "source": "Good Morning America (Marisel Salazar)",
+      "score": 60
+    },
+    {
+      "url": "https://chefyourself.wordpress.com/2010/06/06/the-latinas-in-the-house-want-arroz-con-pollo/",
+      "source": "Chef It Yourself",
+      "score": 58
+    },
+    {
+      "url": "https://www.americastestkitchen.com/recipes/8990-arroz-con-pollo-rice-with-chicken",
+      "source": "America's Test Kitchen (Morgan Bolling), general Latin American style, not Panamanian",
+      "score": 57
+    },
+    {
+      "url": "https://www.mercadocalabajio.com/2018/05/arroz-con-pollo-panameno-receta.html",
+      "source": "Mercado Calabajío (Carlos Dube), about 20 step photos, uses coriander seed and a pressure cooker",
+      "score": 56
+    },
+    {
+      "url": "https://www.appeal-democrat.com/your-neighbors-favorite-recipe-panamanian-style-chicken-and-rice/article_41967100-5f58-5ac0-9420-301dc234bb20.html",
+      "source": "Appeal-Democrat (Patricia Trawnizek, born and raised in Panama City)",
+      "score": 47
+    },
+    {
+      "url": "https://www.chefgosselin.com/archives/901",
+      "source": "Chef Gosselin (credited to a Panamanian cook); a step returning the chicken is missing",
+      "score": 39
+    },
+    {
+      "url": "https://herenciaculinaria.blogspot.com/2009/11/arroz-con-pollo-panameno.html",
+      "source": "Cocina en Casa (Heylin)",
+      "score": 39
+    },
+    {
+      "url": "https://shop.iberiafoods.com/blogs/recipes/arroz-con-pollo-panameno-pa",
+      "source": "Mercado Iberia brand recipe",
+      "score": 39
+    },
+    {
+      "url": "https://distribuidoradiasa.com/arroz-con-pollo-6/",
+      "source": "DIASA brand recipe",
+      "score": 38
+    },
+    {
+      "url": "https://en.recetaspanama.com/recetas/main-course/panamanian-chicken-and-rice",
+      "source": "Panama Recipes",
+      "score": 35
+    },
+    {
+      "url": "https://gastronomiapanamena.blogspot.com/2024/11/arroz-con-pollo-panameno.html",
+      "source": "Gastronomía Panameña blog",
+      "score": 37
+    },
+    {
+      "url": "https://cookpad.com/pa/recetas/137771",
+      "source": "Cookpad (MarionaVelarde)",
+      "score": 32
+    },
+    {
+      "url": "https://cookpad.com/pa/recetas/14421542",
+      "source": "Cookpad (Eida Chiru)",
+      "score": 30
+    },
+    {
+      "url": "https://cookpad.com/cr/recetas/24430772",
+      "source": "Cookpad (Montse Casellas), step photos but almost no amounts",
+      "score": 38
+    },
+    {
+      "url": "http://micomidapty.blogspot.com/2017/08/arroz-con-pollo-al-estilo-panameno.html",
+      "source": "Mi Comida PTY",
+      "score": 32
+    },
+    {
+      "url": "https://clubelsabor.medcom.com.pa/tips-de-cocina/12",
+      "source": "Club El Sabor (Medcom)",
+      "score": 31
+    },
+    {
+      "url": "https://globaltableadventure.com/recipe/arroz-con-pollo/",
+      "source": "Global Table Adventure (Sasha Martin), generic Latin version",
+      "score": 36
+    },
+    {
+      "url": "https://texascooppower.com/recipes/arroz-con-pollo-estilo-panameo/",
+      "source": "Texas Co-op Power",
+      "score": 34
+    },
+    {
+      "url": "https://thegiftedgabber.com/how-to-make-panamanian-arroz-con-pollo/",
+      "source": "The Gifted Gabber; boiled rice mixed with chicken and tomato sauce",
+      "score": 31
+    },
+    {
+      "url": "https://www.eatdarlingeat.net/post/panamanian-arroz-con-pollo",
+      "source": "Eat Darling Eat (Pacell McCobb)",
+      "score": 30
+    },
+    {
+      "url": "http://greensbean.blogspot.com/2013/04/panamanian-arroz-con-pollo.html",
+      "source": "Green Bean blog",
+      "score": 0,
+      "disqualified": "no ingredient amounts apart from the broth"
+    },
+    {
+      "url": "http://slowfoodpanama.blogspot.com/2013/03/tradicion-y-re-interpretacion-arroz-con.html",
+      "source": "Slow Food Panama",
+      "score": 0,
+      "disqualified": "traditional recipe is a repost of the Cocina en Casa original"
+    },
+    {
+      "url": "http://arrossisimo.blogspot.com/2014/11/arroz-con-pollo-al-estilo-panameno.html",
+      "source": "Arrossisimo",
+      "score": 0,
+      "disqualified": "copy of another blog's recipe"
+    },
+    {
+      "url": "https://mikastable.com/arroz-con-pollo-panameno/",
+      "source": "Mika's Table",
+      "score": 0,
+      "disqualified": "generic text; photo captions describe Cuban chicken and rice; suspected content farm"
+    },
+    {
+      "url": "https://www.larecetaquebuscas.com/2026/05/arroz-con-pollo-panameno.html",
+      "source": "La Receta Que Buscas",
+      "score": 0,
+      "disqualified": "no named author, generic text; suspected content farm"
+    },
+    {
+      "url": "https://mirecetadehoy.com/arroz-con-pollo-panameno/",
+      "source": "Mi Receta de Hoy",
+      "score": 0,
+      "disqualified": "generic text; suspected content farm"
+    },
+    {
+      "url": "https://rapirecetas.com/arroz-con-pollo-panameno/",
+      "source": "Rapirecetas",
+      "score": 0,
+      "disqualified": "generic text; suspected content farm"
+    },
+    {
+      "url": "https://easyrecetas.com/receta/arroz-con-pollo-panameno/",
+      "source": "Easyrecetas",
+      "score": 0,
+      "disqualified": "generic text, no real author; suspected content farm"
+    }
+  ],
+  "searches": [
+    "sites: Arroz con Pollo",
+    "sites: Panamanian chicken and rice",
+    "Panamanian arroz con pollo recipe",
+    "arroz con pollo panameño receta culantro achiote",
+    "Panama arroz con pollo recipe Panamanian grandmother chicken rice culantro alcaparrado",
+    "\"arroz con pollo\" Panamanian style recipe shredded chicken blog from Panama step by step photos",
+    "receta arroz con pollo panameño paso a paso con fotos pollo desmenuzado alcaparrado culantro cocinera panameña",
+    "\"Panamanian\" rice with chicken recipe my mom from Panama blog step-by-step \"culantro\" \"pimientos\" potato salad",
+    "receta arroz con pollo panameño La Prensa OR \"Panamá América\" OR \"Cuquita\" chef panameño ingredientes libras de arroz",
+    "arroz con pollo Panama recipe food blogger from Panama peas carrots olives raisins \"step by step\"",
+    "Panamanian arroz con pollo 196 flavors OR international cuisine recipe Panama chicken rice achiote culantro ají dulce history",
+    "Panama Cooking school OR expat blog \"arroz con pollo\" Panamanian recipe with photos of each step culantro ají chombo beer",
+    "\"Panamanian arroz con pollo\" Marisel Salazar OR \"Quericavida\" OR \"Sense & Edibility\" OR \"Delish D'Lites\" recipe",
+    "Marisel Salazar food writer Panamanian arroz con pollo family recipe",
+    "Marisel Salazar born in Panama food writer cookbook author biography",
+    "receta panameña arroz con pollo blog cocinera de Panamá \"libra de arroz\" paso a paso fotos \"ají criollo\" \"culantro\" mi abuela"
+  ],
+  "notes": "Borderline win: exactly at the 60 threshold. No strong test-kitchen or Panamanian-authority recipe with process photos turned up. The winner uses parsley; many Panamanian versions use culantro (US sub: cilantro, or buy culantro/recao at Latin markets). The Good Morning America page has no Recipe structured data, so it was read with WebFetch; the abcnews.com and 'whats-for-dinner' URLs carry the same article. Food52's 'Arroz Con Pollo Panameño' and 'Olga's Panamanian Chicken and Rice' returned HTTP 429 and were not read; they may be worth a manual look.",
+  "verification": {
+    "state": "warn",
+    "reason": "page loads but has no Recipe structured data",
+    "checkedAt": "2026-11-30T16:05:32.621Z",
+    "winner": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    },
+    "runnerUp": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    }
+  }
+}

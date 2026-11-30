@@ -1,0 +1,192 @@
+{
+  "id": "singapore",
+  "country": "Singapore",
+  "dish": "Hainanese Chicken Rice",
+  "aliases": [
+    "Hainan Chicken Rice",
+    "Singapore Chicken Rice",
+    "海南鸡饭",
+    "Nasi Ayam Hainan"
+  ],
+  "status": "found",
+  "winner": {
+    "url": "https://thewoksoflife.com/hainanese-chicken-rice/",
+    "title": "Hainanese Chicken Rice",
+    "source": "The Woks of Life (Judy Leung)",
+    "score": 81,
+    "scores": {
+      "authenticity": 20,
+      "precision": 18,
+      "testing": 15,
+      "photos": 15,
+      "efficiency": 8,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Whole chicken poached at a bare simmer and chilled in ice, rice toasted in rendered chicken fat and cooked in the poaching stock, with ginger-garlic, chili and sweet dark soy sauces. Author was born in Shanghai and writes a well-known Chinese cooking blog; brief origin notes (Hainanese cooks, Singapore, spread to Malaysia and Thailand). No pandan.",
+      "precision": "3-3.5 lb (1.5 kg) chicken, about 10-11 min per lb, 3 cups rice with 4 cups stock on the stovetop, ginger by inch or slice, chicken fat 2 oz. Cues: barely moving water, thigh juices run clear, sauce consistency. No internal temperature and no pot size beyond 'large stockpot'.",
+      "testing": "Page says it was re-tested and updated after the 2015 original; explains draining the cavity mid-poach, breast-side-up water level, simmer not boil, ice bath; 4.97 rating from 54.",
+      "photos": "WebFetch counted 22 process photos (7 chicken, 7 rice, 8 sauces) by alt text, plus 2 carving photos.",
+      "efficiency": "Rice and sauces made while the chicken cools and stock reduces; stated total 2 h 35 min is realistic.",
+      "access": "All items at a US grocery; granulated sugar given for rock sugar, any medium-hot red chili works."
+    },
+    "why": "It beat Omnivore's Cookbook by cooking the rice in the poaching stock (not store-bought broth) and by showing about twice as many process photos."
+  },
+  "runnerUp": {
+    "url": "https://omnivorescookbook.com/hainanese-chicken-rice/",
+    "title": "Hainanese Chicken Rice (海南鸡饭)",
+    "source": "Omnivore's Cookbook (Maggie Zhu)",
+    "score": 77,
+    "scores": {
+      "authenticity": 16,
+      "precision": 20,
+      "testing": 15,
+      "photos": 12,
+      "efficiency": 9,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Bare-simmer poach, ice bath, sesame oil, chicken-fat rice, chili and ginger-scallion sauces; but the rice defaults to store-bought broth to save time and there is no pandan. Beijing-born author who first had the dish properly in Singapore.",
+      "precision": "3-4 lb chicken, salt and poach time by bird size, thigh 165F, 10 cups water, 4-quart pot for a 3 lb bird (footnote), 2 rice-cooker cups rice to 1 3/4 cups broth. No grams.",
+      "testing": "Redeveloped November 2026 with a new poaching method; explains salting, bare simmer, thermometer and ice bath; 4.6 from 5 ratings.",
+      "photos": "11 step photos by alt text (3 unlabeled).",
+      "efficiency": "Store broth lets rice start while the chicken poaches; long soup simmer is optional. 2 h total.",
+      "access": "Everything at a US grocery; regular soy accepted for sweet soy."
+    },
+    "why": "The most exact on doneness (thermometer, time by weight), but it gives up the traditional poaching-stock rice by default."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://thewoksoflife.com/hainanese-chicken-rice/",
+      "source": "The Woks of Life",
+      "score": 81
+    },
+    {
+      "url": "https://omnivorescookbook.com/hainanese-chicken-rice/",
+      "source": "Omnivore's Cookbook",
+      "score": 77
+    },
+    {
+      "url": "https://www.seriouseats.com/hainanese-chicken-rice-set-recipe",
+      "source": "Serious Eats (Yvonne Ruperti)",
+      "score": 73
+    },
+    {
+      "url": "https://adamliaw.com/recipe/hainanese-chicken-rice",
+      "source": "Adam Liaw",
+      "score": 73
+    },
+    {
+      "url": "https://www.hungryhuy.com/hainanese-chicken-rice/",
+      "source": "Hungry Huy",
+      "score": 72
+    },
+    {
+      "url": "https://theburningkitchen.com/chicken-rice-recipe/",
+      "source": "The Burning Kitchen",
+      "score": 72
+    },
+    {
+      "url": "https://cooking.nytimes.com/recipes/1026457-hainan-chicken-rice",
+      "source": "NYT Cooking (Kevin Pang)",
+      "score": 70
+    },
+    {
+      "url": "https://www.broadsheet.com.au/national/food-and-drink/article/hainanese-chicken-rice-agak-agak-everyday-recipes-singapore-shu-han-lee",
+      "source": "Broadsheet (Shu Han Lee, Agak Agak)",
+      "score": 67
+    },
+    {
+      "url": "https://rasamalaysia.com/?p=9289",
+      "source": "Rasa Malaysia",
+      "score": 62
+    },
+    {
+      "url": "https://noobcook.com/hainanese-chicken-rice/2/",
+      "source": "Noob Cook",
+      "score": 62
+    },
+    {
+      "url": "https://www.nyonyacooking.com/recipes/hainanese-chicken-rice~rkzGOwjvGc-7",
+      "source": "Nyonya Cooking",
+      "score": 61
+    },
+    {
+      "url": "https://www.scmp.com/cooking/recipe/how-make-hainan-chicken-rice/article/3051460",
+      "source": "SCMP (Susan Jung)",
+      "score": 60
+    },
+    {
+      "url": "https://www.whenavagabondcooks.com/hainanese-chicken-rice/",
+      "source": "When A Vagabond Cooks",
+      "score": 59
+    },
+    {
+      "url": "https://www.womensweekly.com.sg/food/hainanese-chicken-rice-recipe",
+      "source": "Singapore Women's Weekly (Chef Ambrose Poh)",
+      "score": 54
+    },
+    {
+      "url": "https://cooking.nytimes.com/recipes/1018094-hainanese-chicken-with-rice",
+      "source": "NYT Cooking (Mark Bittman)",
+      "score": 49
+    },
+    {
+      "url": "https://www.bbcgoodfood.com/recipes/hainanese-chicken-rice",
+      "source": "BBC Good Food",
+      "score": 43
+    },
+    {
+      "url": "https://177milkstreet.com/recipes/hainanese-chicken-rice?token=688",
+      "source": "Milk Street",
+      "score": 0,
+      "disqualified": "Paywalled: only 3 ingredient lines and 1 step readable, so no full amounts"
+    },
+    {
+      "url": "https://sgpnoodles.substack.com/p/chicken-rice-part-ii",
+      "source": "Singapore Noodles (Pamelia Chia)",
+      "score": 0,
+      "disqualified": "Full recipe is for paid subscribers; no ingredient amounts visible"
+    },
+    {
+      "url": "https://seemagetsbaked.com/recipe/hainanese-chicken-rice-singapore/",
+      "source": "Seema Gets Baked",
+      "score": 0,
+      "disqualified": "Ingredient amounts unreadable in structured data"
+    }
+  ],
+  "searches": [
+    "sites: Hainanese Chicken Rice",
+    "sites: Singapore chicken rice",
+    "Hainanese chicken rice recipe authentic Singapore",
+    "海南鸡饭 食谱 新加坡",
+    "Singapore chicken rice recipe step by step chilli sauce ginger sauce pandan poached chicken Singaporean food blog",
+    "ieatishootipost Hainanese chicken rice recipe Leslie Tay",
+    "Serious Eats OR America's Test Kitchen Hainanese chicken rice recipe tested",
+    "Hainanese chicken rice recipe Singaporean mum nyonya cooking OR noob cook OR \"what to cook today\" grams step photos",
+    "RecipeTin Eats Hainanese chicken rice",
+    "Hainanese chicken rice recipe Singapore chef home cook \"chicken rice\" ginger sauce dark soy step-by-step photos thermometer",
+    "\"chicken rice\" recipe ieatishootipost OR \"Spice N' Pans\" OR \"The MeatMen\" Singapore Hainanese chicken rice homemade",
+    "Kevin Pang Hainan chicken rice recipe New York Times video Singapore testing"
+  ],
+  "notes": "The winner has no pandan and no thermometer temperature: add knotted pandan leaves to the rice for the Singapore flavor, and check the thigh with a thermometer. For a closer Singapore/Hainanese family version with fewer photos, see Adam Liaw (73), whose grandfather came from Hainan. Serious Eats (73) has step images but uses store-bought chili sauce and has no ginger sauce; its structured data gives no amounts for the rice garlic and ginger, and WebFetch could not open the page to check.",
+  "verification": {
+    "state": "pass",
+    "checkedAt": "2026-11-30T16:05:33.644Z",
+    "winner": {
+      "state": "pass",
+      "status": 200,
+      "name": "Hainanese Chicken Rice",
+      "rating": 4.97,
+      "ratingCount": 54
+    },
+    "runnerUp": {
+      "state": "pass",
+      "status": 200,
+      "name": "Hainanese Chicken Rice (海南鸡饭)",
+      "rating": 4.6,
+      "ratingCount": 5
+    }
+  }
+}

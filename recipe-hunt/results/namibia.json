@@ -1,0 +1,156 @@
+{
+  "id": "namibia",
+  "country": "Namibia",
+  "dish": "Potjiekos",
+  "aliases": [
+    "potjie",
+    "potjie kos",
+    "Namibian potjie",
+    "pot food (Afrikaans: potjiekos)"
+  ],
+  "status": "found",
+  "winner": {
+    "url": "https://www.theintrepideater.com/south-african-lamb-potjiekos/",
+    "title": "South African Lamb Potjiekos",
+    "source": "The Intrepid Eater (no byline in page body; site appears to be Adam Berkelmans)",
+    "score": 74,
+    "scores": {
+      "authenticity": 18,
+      "precision": 18,
+      "testing": 11,
+      "photos": 14,
+      "efficiency": 8,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Cooked over wood coals in a #3 potjie, layered and never stirred after the liquid goes in; explains the name, Dutch and Voortrekker roots and braai context. Not a Namibian or South African author; eggplant, peas and chard are the author's vegetable choices.",
+      "precision": "Metric and US amounts for meat (1 kg bone-in lamb), spices, broth (750 ml), peas and greens; carrots, russets, onions and eggplant given by count only. Pot size #3. Cues: oil smoking slightly, meat browned, steam from lid or bubbling sound, sauce thickened; times per stage. No temperatures and no clear meat doneness test.",
+      "testing": "Explains why not to stir, why to add only a few coals at a time, why to top up liquid down the sides, lid handling and vegetable order by cooking time. No test-kitchen process or ratings seen.",
+      "photos": "WebFetch counted 16 process photos: fire, coals, browning, spices, broth, vegetables, greens, reduction, finished dish.",
+      "efficiency": "Clear sequence with about 4 hours of cooking after the fire; realistic. 20-40 minute uncovered reduction adds time.",
+      "access": "All ingredients are standard US grocery items; broth alternatives given (lamb, beef or vegetable). Equipment (potjie and wood fire) has no stovetop or oven alternative."
+    },
+    "why": "It has far more process photos, a stated pot size and clearer heat-management reasoning than the Namibian-authored runner-up."
+  },
+  "runnerUp": {
+    "url": "https://www.esterkocht.com/lamb-potjie-recipe/",
+    "title": "Namibian Lamb Potjie Recipe",
+    "source": "Ester Kocht (Ester, a Namibian-born food blogger)",
+    "score": 61,
+    "scores": {
+      "authenticity": 17,
+      "precision": 13,
+      "testing": 8,
+      "photos": 10,
+      "efficiency": 8,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Author is originally from Namibia and tags the recipe Namibian; mentions the three-legged pot over fire, but the method is a stovetop saucepan with stirring, unlike layered potjiekos.",
+      "precision": "Grams for lamb (600 g), ginger and tomatoes, ml for water; 1 onion, 2 large carrots, 1 bell pepper by count. No pot size or temperatures; cues limited to golden crust, soft, boil.",
+      "testing": "Short tips: do not crowd the pot when browning, stir and add water to stop burning, uncover to reduce. No testing evidence.",
+      "photos": "About five cooking-stage images (browning, vegetable prep, step collage, 90-minute shot).",
+      "efficiency": "Simple 140 minute recipe with prep overlapping browning.",
+      "access": "All at a US grocery; any lamb cut allowed in place of neck chops."
+    },
+    "why": "Best Namibian-authored option and the one to use on a home stove, but less precise and not cooked the layered potjie way."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://www.theintrepideater.com/south-african-lamb-potjiekos/",
+      "source": "The Intrepid Eater",
+      "score": 74
+    },
+    {
+      "url": "https://www.esterkocht.com/lamb-potjie-recipe/",
+      "source": "Ester Kocht",
+      "score": 61
+    },
+    {
+      "url": "https://lovetovisitsouthafrica.com/potjiekos-recipe-south-africa/",
+      "source": "Love South Africa",
+      "score": 60,
+      "disqualified": "No named author or bio, only two stock images (Unsplash, Wikimedia), AI-like prose and conflicting oven temperatures; treated as a content-farm page"
+    },
+    {
+      "url": "https://thedomesticman.com/2017/08/22/potjiekos-south-african-stew/",
+      "source": "The Domestic Man (Russ)",
+      "score": 55
+    },
+    {
+      "url": "https://www.dailymaverick.co.za/article/2024-05-22-beef-oxtail-pinotage-potjie-a-karoo-take-on-boeuf-bourguignon/",
+      "source": "Daily Maverick (Tony Jackman)",
+      "score": 55
+    },
+    {
+      "url": "https://www.tastesfromtheroad.com/post/potjiekos-from-namibia",
+      "source": "Tastes from the Road (Ben Pierce Jones)",
+      "score": 49
+    },
+    {
+      "url": "https://www.namibian.com.na/from-the-veld-to-the-pot/",
+      "source": "The Namibian (gemsbok potjie column)",
+      "score": 47
+    },
+    {
+      "url": "https://www.citizen.co.za/lifestyle/food-and-drink/recipes/cape-style-lamb-potjiekos-recipe/",
+      "source": "The Citizen (Ilse van der Merwe)",
+      "score": 47
+    },
+    {
+      "url": "https://www.cooksister.com/easyrecipe-print/48071-0/",
+      "source": "Cooksister (Jeanne Horak-Druiff)",
+      "score": 46
+    },
+    {
+      "url": "https://www.sbs.com.au/food/recipe/oxtail-potjiekos/k1uvtp2ge",
+      "source": "SBS Food",
+      "score": 45
+    },
+    {
+      "url": "https://taste.co.za/recipes/lamb-knuckle-potjie-grandmas-pot-bread/",
+      "source": "Woolworths TASTE (Mogau Seshoene)",
+      "score": 40
+    },
+    {
+      "url": "https://wandercapetown.com/recipe/oxtail-potjie/",
+      "source": "Wander Cape Town",
+      "score": 37
+    },
+    {
+      "url": "https://tastesofmore.blogspot.com/2012/09/lion-sands-gemsbok-potjie-with.html",
+      "source": "Taste of More (Lion Sands lodge recipe)",
+      "score": 36
+    }
+  ],
+  "searches": [
+    "sites: Potjiekos",
+    "Namibian potjiekos recipe",
+    "potjiekos recipe",
+    "potjiekos resep beesvleis potjie",
+    "traditional Namibian potjie recipe game meat oryx kudu potjiekos Namibia chef",
+    "potjiekos recipe step by step photos lamb cast iron pot layers authentic South African food blogger",
+    "potjie recipe Jan Braai OR \"braai\" potjiekos lamb knuckles grams detailed method",
+    "Namibia potjie resep wildsvleis gemsbok potjiekos Namibies",
+    "196 flavors potjiekos OR Jan Braai potjie recipe",
+    "oxtail potjie recipe South African with process photos tips why layering Dutch oven method food blog",
+    "cooksister potjie recipe lamb potjiekos Jeanne Horak"
+  ],
+  "notes": "The winner is a South African-style recipe by a non-local author and is written only for a potjie over coals; for stovetop cooking in a Dutch oven it must be adapted, or use the runner-up (Namibian author). Serious Eats, NYT Cooking, ATK and BBC Good Food returned no matches. No strong Namibian-authored layered-potjie recipe was found: The Namibian's gemsbok recipe is brief. Pages from africanoverlandtours.com, guns.com, news24.com and chef.co.za returned HTTP 403 to the reader and were not used.",
+  "verification": {
+    "state": "warn",
+    "reason": "page loads but has no Recipe structured data",
+    "checkedAt": "2026-11-30T17:01:08.295Z",
+    "winner": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    },
+    "runnerUp": {
+      "state": "pass",
+      "status": 200,
+      "name": "Namibian Lamb Potjie Recipe"
+    }
+  }
+}
