@@ -1,0 +1,191 @@
+{
+  "id": "new-zealand",
+  "country": "New Zealand",
+  "dish": "Hangi",
+  "aliases": [
+    "Hāngī",
+    "Māori earth oven",
+    "Oven hāngī",
+    "Hāngī kono",
+    "Umu"
+  ],
+  "status": "none-found",
+  "winner": {
+    "url": "https://christalllowe.com/blog/2020/7/22/recipe-oven-cooked-hangi-kono-matariki-special-feature",
+    "title": "Oven cooked Hāngī kono",
+    "source": "Christall Lowe (author's own site; author of the cookbook Kai)",
+    "score": 57,
+    "scores": {
+      "authenticity": 19,
+      "precision": 13,
+      "testing": 9,
+      "photos": 4,
+      "efficiency": 8,
+      "access": 4
+    },
+    "evidence": {
+      "authenticity": "Oven adaptation of her family's hāngī based on her Nana's method, tied to Matariki and the family's 40-year-old pit; meat, kūmara, potato, pumpkin and bread stuffing steamed in cabbage-leaf baskets. No earth oven and no smoke element. The page names no iwi.",
+      "precision": "Weights for chops (4 x 150 g pork, 4 x 150 g lamb) and vegetables (400 g each of kūmara, potato, pumpkin), 3 cm chunks, 200°C for 1 h then 160°C for 2 h, 1/2 cup water. No doneness cue on any step, 'large roasting dish' with no size, cabbage and onion unsized, meat salt unmeasured.",
+      "testing": "Family method from an author whose Kai cookbook won an Ockham award (per RNZ); the post says the recipe first ran in Stuff. Almost no reasoning for ratios, temperatures or water.",
+      "photos": "3 images in the post (top, before the recipe, after the recipe), none placed between steps. Image content was not visually confirmed.",
+      "efficiency": "30 min prep and 3 h cook; stuffing and parcels are simple with no wasted steps.",
+      "access": "All at a US grocery. Kūmara (use a US sweet potato, ideally a white- or purple-skinned one) has no substitute stated on the page; other root vegetables are allowed."
+    },
+    "why": "It is the only authentic Māori-authored version found that gives weights for the meat and vegetables, which puts it just ahead of the same author's Kai Feast rongoā version."
+  },
+  "runnerUp": {
+    "url": "https://www.thesagejournal.com/stories/recipe-oven-cooked-hangi-with-native-rongoa-by-christall-lowe-copy/",
+    "title": "Oven-cooked hāngī with native rongoā",
+    "source": "Christall Lowe, from Kai Feast (published on The Sage Journal)",
+    "score": 55,
+    "scores": {
+      "authenticity": 20,
+      "precision": 11,
+      "testing": 10,
+      "photos": 2,
+      "efficiency": 8,
+      "access": 4
+    },
+    "evidence": {
+      "authenticity": "Her Nana's oven hāngī with pork, lamb and chicken, native tarata, kawakawa and matipo leaves, and greens including pūhā and watercress.",
+      "precision": "Counts only (4-6 chops, 2 kūmara, 1/4 pumpkin); 200°C 1 h then 150°C 2 h, 1 cup water; no doneness cue beyond serving steaming hot; no dish size.",
+      "testing": "Published cookbook recipe; explains that the hot first hour chars the leaves for a smoky flavour.",
+      "photos": "Two photos captioned as the finished oven hāngī; no step photos seen.",
+      "efficiency": "Single-dish layering, 3 h cook.",
+      "access": "Native leaves are marked optional and common greens are offered."
+    },
+    "why": "Better flavour logic and more traditional greens than the winner, but quantities are much looser."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://christalllowe.com/blog/2020/7/22/recipe-oven-cooked-hangi-kono-matariki-special-feature",
+      "source": "Christall Lowe",
+      "score": 57
+    },
+    {
+      "url": "https://www.thesagejournal.com/stories/recipe-oven-cooked-hangi-with-native-rongoa-by-christall-lowe-copy/",
+      "source": "The Sage Journal (Christall Lowe)",
+      "score": 55
+    },
+    {
+      "url": "https://saucemag.co.nz/culture/recipes-christall-lowe",
+      "source": "Sauce magazine (Christall Lowe), same rongoā recipe",
+      "score": 54
+    },
+    {
+      "url": "https://www.nzherald.co.nz/the-listener/life/hangi-time-christall-lowe-celebrates-food-and-recipes-from-the-maunga-to-the-moana/VAEIV5PO7ZFI7MHZCBZH7A4BEE",
+      "source": "NZ Listener (Christall Lowe), same rongoā recipe, premium paywall",
+      "score": 53
+    },
+    {
+      "url": "https://www.cuisine.co.nz/recipe/oven-cooked-hangi-kono/",
+      "source": "Cuisine (Christall Lowe), kono recipe without weights",
+      "score": 51
+    },
+    {
+      "url": "https://www.myfoodbag.co.nz/explore/?p=6958",
+      "source": "My Food Bag (Stacey Morrison's chicken hāngī parcels)",
+      "score": 48,
+      "disqualified": "Inspired-by weeknight version: pan-fried chicken, broccolini and store-bought Béarnaise, 1 h bake"
+    },
+    {
+      "url": "https://www.cuisine.co.nz/recipe/hangi/",
+      "source": "Cuisine (Kasey and Karena Bird)",
+      "score": 45,
+      "disqualified": "Restaurant-style stove-top reinterpretation: pressure-cooked and wok-smoked pork belly with red wine jus"
+    },
+    {
+      "url": "https://www.paknsave.co.nz/recipes/oven-baked-nz-hangi",
+      "source": "Pak'nSave",
+      "score": 42
+    },
+    {
+      "url": "https://www.pams.co.nz/recipes/oven-cooked-hangi",
+      "source": "Pams",
+      "score": 40
+    },
+    {
+      "url": "https://nzherald.co.nz/eatwell/recipes/oven-hangi/ABEUTR6N67GU5SHU7UTLQTGH4I",
+      "source": "NZ Herald (Amanda Laird / Babiche Martens)",
+      "score": 38
+    },
+    {
+      "url": "https://heartfoundation.org.nz/wellbeing/healthy-recipes/oven-style-hangi",
+      "source": "Heart Foundation New Zealand",
+      "score": 38
+    },
+    {
+      "url": "https://www.kidshealth.org.nz/keeping-kids-healthy/recipes/oven-style-hangi",
+      "source": "KidsHealth NZ",
+      "score": 38
+    },
+    {
+      "url": "https://www.agonline.co.nz/recipes/matariki-magic-delicious-oven-hangi-te-umu-hangi-reka",
+      "source": "AgOnline",
+      "score": 37
+    },
+    {
+      "url": "https://www.agonline.co.nz/recipes/maori-oven-hangi-done-foil-containers",
+      "source": "AgOnline",
+      "score": 36
+    },
+    {
+      "url": "https://supervalue.co.nz/recipes/oven-made-hangi",
+      "source": "SuperValue",
+      "score": 33
+    },
+    {
+      "url": "https://www.bunnings.co.nz/diy-advice/outdoor-living/bbq-smoking/how-to-hangi",
+      "source": "Bunnings NZ pit hāngī guide",
+      "score": 0,
+      "disqualified": "No ingredient amounts"
+    },
+    {
+      "url": "https://britomart.org/how-to-hangi",
+      "source": "Britomart (hāngī master Rewi Spraggon)",
+      "score": 0,
+      "disqualified": "No ingredient amounts"
+    },
+    {
+      "url": "https://newworld.co.nz/recipes/main-meal/oven-hangi",
+      "source": "New World",
+      "score": 0,
+      "disqualified": "Redirects to the recipe finder; no recipe on the page"
+    }
+  ],
+  "searches": [
+    "sites: Hangi",
+    "sites: hāngī",
+    "Hangi recipe New Zealand traditional Māori earth oven",
+    "oven hangi recipe at home pork chicken kumara pumpkin cabbage stuffing foil",
+    "hāngī kai recipe Māori how to lay a hāngī",
+    "oven hāngī recipe Māori chef liquid smoke mānuka cabbage leaves muslin",
+    "how to make a hangi step by step photos rocks pit timing meat quantities",
+    "Christall Lowe oven hāngī recipe Kai cabbage stuffing RNZ",
+    "196 flavors hangi recipe earth oven Maori at home step by step",
+    "hangi recipe NZ Pork OR Beef + Lamb New Zealand oven hangi step photos",
+    "Māori Television \"make your own hāngī\" guide OR Te Ao Māori News hāngī how-to recipe quantities cooking time",
+    "RecipeTin Eats OR Annabel Langbein OR Chelsea OR Stuff oven hangi recipe smoky pork kumara stuffing",
+    "Monique Fiso OR Rewi Spraggon oven hāngī recipe at home",
+    "hangi recipe for Americans backyard pit hangi guide pounds of meat rocks burlap step by step photos blog",
+    "te hāngī recipe teaonews OR rnz \"oven hāngī\" Māori cook kawakawa watercress recipe 200°C foil",
+    "kiwi food blog \"oven hangi\" step by step pictures our whānau recipe tips cabbage leaves stuffing"
+  ],
+  "notes": "No recipe reached 60: the home oven versions read lack step photos and mostly lack real doneness cues (Pak'nSave gives a 71°C pork temperature but is a roast rather than a steamed hāngī), and the pit guides give no food amounts. Serious Eats, NYT Cooking, ATK and BBC Good Food returned nothing. If cooking it anyway, use the Christall Lowe kono recipe, add your own meat thermometer check, and expect no smoke flavour (her rongoā version relies on charred leaves for that). For a real pit hāngī, the Bunnings and Britomart guides cover the method. Rongoā leaves (tarata, kawakawa, matipo) are generally not available in US groceries and are optional.",
+  "verification": {
+    "state": "warn",
+    "reason": "page loads but has no Recipe structured data",
+    "checkedAt": "2026-11-30T16:05:26.632Z",
+    "winner": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    },
+    "runnerUp": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    }
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "id": "liberia",
+  "country": "Liberia",
+  "dish": "Pepper Soup",
+  "aliases": [
+    "Liberian pepper soup",
+    "peppe soup",
+    "pepper soup and fufu",
+    "dumboy and pepper soup"
+  ],
+  "status": "found",
+  "winner": {
+    "url": "https://www.seriouseats.com/nigerian-pepper-soup-5323040",
+    "title": "Nigerian Pepper Soup",
+    "source": "Serious Eats (Ozoz Sokoh)",
+    "score": 72,
+    "scores": {
+      "authenticity": 16,
+      "precision": 20,
+      "testing": 15,
+      "photos": 11,
+      "efficiency": 8,
+      "access": 2
+    },
+    "evidence": {
+      "authenticity": "Traditional West African method with a toasted whole-spice mix (grains of Selim, calabash nutmeg, alligator pepper, uziza), ground crayfish, scent leaf and red palm oil on the side. This is the Nigerian version, not the Liberian one, so points are docked.",
+      "precision": "Chicken given as about 2 lb / 905 g in 2-inch pieces, 2 quarts (1.9 L) water, salt in grams with a table-salt conversion, counted spice seeds; cues include toast until fragrant (about 5 min), grind to a crumbly coarse powder, simmer until tender but not falling off the bone (about 45 min). Pot size only 'large stockpot'.",
+      "testing": "Serious Eats editorial recipe with weights, notes on salt and ingredients, and a timing caveat for how the meat is cut. The long explanatory article was not read (WebFetch cannot fetch the site).",
+      "photos": "All 4 recipe steps have an image in the structured data; the images themselves were not viewed.",
+      "efficiency": "Stated 15 min prep and 75 min cook; spice mix, then a one-pot simmer and a 10 min rest. The spices could be toasted ahead; no wasted steps.",
+      "access": "Urheri, erhe, gbafilo, umilo, uziza, ground crayfish and scent leaf need an African grocer or mail order. The ingredient list points to notes for crayfish, lemongrass and scent leaf, but the note text was not returned, so substitutions are unconfirmed."
+    },
+    "why": "It is far more precise, better tested and better illustrated than any Liberian-labelled recipe that loaded, and beat the NYT fish version mainly on step photos."
+  },
+  "runnerUp": {
+    "url": "https://cooking.nytimes.com/recipes/1020281-fish-pepper-soup",
+    "title": "Fish Pepper Soup",
+    "source": "NYT Cooking (Yewande Komolafe)",
+    "score": 61,
+    "scores": {
+      "authenticity": 15,
+      "precision": 19,
+      "testing": 13,
+      "photos": 2,
+      "efficiency": 9,
+      "access": 3
+    },
+    "evidence": {
+      "authenticity": "Traditional spice blend and herbs with a whole-fish stock; framed around Lagos, so Nigerian rather than Liberian.",
+      "precision": "Fish 1.5 to 2 lb each, onions about 1.5 lb, about 4 quarts water; cues: bones broken down and vegetables softened, seeds crackle (4 to 5 min), fish just cooked (about 4 min). Skillet is 'small'; no pot size.",
+      "testing": "NYT Cooking tested recipe; 4 stars from 132 ratings; little reasoning visible in the returned data.",
+      "photos": "No step images in the structured data.",
+      "efficiency": "Spices are toasted while the stock simmers; stock can be made a day ahead; stated 1.5 hours.",
+      "access": "Offers black cardamom for selim pods and Thai or African basil for scent leaf; calabash nutmeg, gbafilo and uziza have no listed substitute."
+    },
+    "why": "A strong fish version, but it has no process photos and is also Nigerian."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://www.seriouseats.com/nigerian-pepper-soup-5323040",
+      "source": "Serious Eats (Ozoz Sokoh)",
+      "score": 72
+    },
+    {
+      "url": "https://cooking.nytimes.com/recipes/1020281-fish-pepper-soup",
+      "source": "NYT Cooking (Yewande Komolafe)",
+      "score": 61
+    },
+    {
+      "url": "https://www.africanbites.com/goat-pepper-soup/",
+      "source": "Immaculate Bites (goat pepper soup, not labelled Liberian in the recipe data)",
+      "score": 46
+    },
+    {
+      "url": "https://www.familycookbookproject.com/recipe/2646391/liberian-pepper-soup.html",
+      "source": "Family Cookbook Project (The Great Liberian Meals Project)",
+      "score": 43
+    },
+    {
+      "url": "https://allafricandishesng.blogspot.com/2016/05/liberian-pepper-soup.html",
+      "source": "All African Dishes blog",
+      "score": 37
+    },
+    {
+      "url": "https://www.familycookbookproject.com/recipe/2518068/liberian-pepper-soup.html",
+      "source": "Family Cookbook Project (Calvary Christian Fellowship cookbook)",
+      "score": 36
+    },
+    {
+      "url": "https://www.africanfoods.co.uk/liberian-pepper-soup-and-fufu.html",
+      "source": "African Foods (Ibeethechef)",
+      "score": 33
+    },
+    {
+      "url": "https://funtimesmagazine.com/recipes/liberia-pepper-soup/",
+      "source": "FunTimes Magazine",
+      "score": 32
+    },
+    {
+      "url": "https://cookingupdate.com/how-to-cook-liberian-pepper-soup/",
+      "source": "CookingUpdate (James Kendall)",
+      "score": 25,
+      "disqualified": "Signs of AI-generated content: formulaic prose, FAQ contradicts the recipe, no photos"
+    },
+    {
+      "url": "https://myconsciouseating.com/liberian-pepper-soup-recipe/",
+      "source": "My Conscious Eating",
+      "score": 22,
+      "disqualified": "Appears to be generic AI-style content ('ethnic spices', 'universal spices'), no sign of testing"
+    },
+    {
+      "url": "https://yumnia.com/recipe/liberian-pepper-soup",
+      "source": "Yumnia",
+      "score": 22,
+      "disqualified": "No human author, generic generated-style text, no photos"
+    },
+    {
+      "url": "https://foodieatlas.com/liberia/pepper-soup/",
+      "source": "FoodieAtlas",
+      "score": 30,
+      "disqualified": "No human author, generic content-farm recipe (allspice, paprika, parsley)"
+    },
+    {
+      "url": "https://www.pantryrecipefinder.com/recipes/liberian-pepper-soup",
+      "source": "Pantry Recipe Finder",
+      "score": 0,
+      "disqualified": "Aggregator copy of the Wikibooks recipe"
+    },
+    {
+      "url": "https://app.samsungfood.com/recipes/101ba6115c7ab449aabd709321cebbd61e9028ed3f2",
+      "source": "Samsung Food (from crisprecipe.com)",
+      "score": 0,
+      "disqualified": "Aggregator copy with no method steps"
+    },
+    {
+      "url": "https://www.africanbites.com/liberian-chicken-gravy/",
+      "source": "Immaculate Bites",
+      "score": 0,
+      "disqualified": "A different dish (Liberian chicken gravy)"
+    }
+  ],
+  "searches": [
+    "sites: Liberian pepper soup",
+    "sites: pepper soup",
+    "Liberian pepper soup recipe",
+    "traditional Liberian pepper soup with goat meat and fish, Liberian cook",
+    "Liberian fish pepper soup recipe step by step Liberian kitchen blog",
+    "Liberian \"peppe soup\" OR \"pepper soup\" goat recipe Monrovia home cook",
+    "Liberian pepper soup recipe with photos \"my Liberian mom\" OR \"Liberian grandmother\" pepper soup",
+    "West African pepper soup Liberian style tested recipe Saveur OR \"Food52\" OR \"196 flavors\" Liberia",
+    "Immaculate Bites OR \"Chef Lola\" OR \"Low Carb Africa\" goat meat pepper soup recipe West African Liberia",
+    "Liberian chicken pepper soup recipe Liberian food blogger how to make"
+  ],
+  "notes": "The winner and runner-up are NIGERIAN pepper soups. No Liberian-specific recipe that loaded came close to 60. Liberian home versions tend to be simpler: mixed meats and seafood (goat, chicken, beef, smoked turkey, fish, shrimp, crab), habaneros, bouillon (Maggi) cubes, and often okra, bitter balls or kittley, eaten with fufu, dumboy or rice. To lean Liberian, use the Serious Eats technique and borrow those ingredients from the Family Cookbook Project entry (The Great Liberian Meals Project) or the African Foods page. Liberian Tribune and Crisprecipe (HTTP 403), Liberia World News (HTTP 500), Wikibooks (HTTP 429 from the script) and an OjaExpress blog post (did not resolve) could not be verified with the script and were not scored.",
+  "verification": {
+    "state": "pass",
+    "checkedAt": "2026-11-30T16:05:24.861Z",
+    "winner": {
+      "state": "pass",
+      "status": 200,
+      "name": "Nigerian Pepper Soup"
+    },
+    "runnerUp": {
+      "state": "pass",
+      "status": 200,
+      "name": "Fish Pepper Soup",
+      "rating": 4,
+      "ratingCount": 132
+    }
+  }
+}

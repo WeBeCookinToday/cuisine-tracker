@@ -1,0 +1,230 @@
+{
+  "id": "oman",
+  "country": "Oman",
+  "dish": "Shuwa",
+  "aliases": [
+    "Omani shuwa",
+    "Shiwa",
+    "Chauwa",
+    "الشوا العماني",
+    "الشواء العماني"
+  ],
+  "status": "found",
+  "winner": {
+    "url": "https://www.middleeasteye.net/discover/how-make-spicy-slow-cooked-lamb-shuwa-recipe",
+    "title": "How to make spicy slow-cooked lamb shuwa",
+    "source": "Middle East Eye (Dina Macki)",
+    "score": 64,
+    "scores": {
+      "authenticity": 22,
+      "precision": 12,
+      "testing": 10,
+      "photos": 7,
+      "efficiency": 8,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "By Dina Macki, British-Omani author of the Omani cookbook Bahari. Explains the Eid tradition, banana leaves and pit cooking, family spice heritage and communal serving. Toasted whole-spice paste, but the oven version seals in foil, not banana leaves.",
+      "precision": "Spoon and ml amounts for most items; '1 leg of lamb or 1 sheep shoulder' with no weight; '2 fresh limes'. 140C/275F for about 5 hours; cues for toasting the spices (smoking, fragrant) and for the meat (falls away when the crust is torn). No roasting tray size, no internal temperature.",
+      "testing": "Article credits testing and refinement over the years for the oven method; warns that overtoasted spices turn bitter. Little other reasoning.",
+      "photos": "Captioned photos of grinding the spice mix and of the slow cooking, one uncaptioned mid-recipe photo, plus finished-dish and serving shots. No full step sequence.",
+      "efficiency": "Short, direct method; marinate 12-24 hours, then unattended roast. The intro mentions up to 48 hours, which does not match the recipe's range.",
+      "access": "All supermarket spices; 60 g shop-bought baharat offered as an alternative; no banana leaves required."
+    },
+    "why": "It beat the Oman Observer chef's recipe on authorship (a recognized Omani food writer) and process photos, although that one is more precise."
+  },
+  "runnerUp": {
+    "url": "https://www.omanobserver.om/article/29500/Features/shuwa-pit-roasted-lamb-wrapped-in-banana-leaves",
+    "title": "SHUWA (Pit Roasted Lamb Wrapped in Banana Leaves)",
+    "source": "Oman Observer (Chef Gaspare Greco, Anantara Al Jabal Al Akhdar)",
+    "score": 61,
+    "scores": {
+      "authenticity": 18,
+      "precision": 19,
+      "testing": 10,
+      "photos": 1,
+      "efficiency": 8,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Executive chef of a resort in Oman (Canadian, not Omani); explains Eid, wedding and communal pit tradition; keeps banana-leaf wrapping.",
+      "precision": "Volumes for all paste spices, 5-6 lb bone-in small cuts, 9x11 inch dish, 350F for 2.5-3.5 hours, cues: seeds fragrant, meat falling off the bone, spice crust.",
+      "testing": "Professional chef; a few reasons (apply paste thinly so it dries and hardens into a crust). Overnight rests not explained.",
+      "photos": "One finished-dish photo only.",
+      "efficiency": "Parallel-friendly, but the paste rests overnight on its own before it goes on the meat, adding a day.",
+      "access": "Supermarket spices; banana leaves sold frozen."
+    },
+    "why": "The most precise oven recipe found, with banana leaves, but it has no process photos and a non-Omani author."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://www.middleeasteye.net/discover/how-make-spicy-slow-cooked-lamb-shuwa-recipe",
+      "source": "Middle East Eye (Dina Macki)",
+      "score": 64
+    },
+    {
+      "url": "https://www.omanobserver.om/article/29500/Features/shuwa-pit-roasted-lamb-wrapped-in-banana-leaves",
+      "source": "Oman Observer (Chef Gaspare Greco)",
+      "score": 61
+    },
+    {
+      "url": "https://www.abowlofsugar.com/post/slow-roasted-lamb-wrapped-in-banana-leaves-shuwa",
+      "source": "A Bowl of Sugar (links to Felicia Campbell's The Food of Oman)",
+      "score": 59
+    },
+    {
+      "url": "https://festival.si.edu/blog/omani-recipe-slow-cooked-lamb-shuwa",
+      "source": "Smithsonian Folklife Festival (Kathryn Casey, with Omani cook Mommin Al Rawahi)",
+      "score": 58
+    },
+    {
+      "url": "https://www.middleeasteye.net/discover/how-to-make-lamb-oman-shuwa-dine-discover",
+      "source": "Middle East Eye, Dine & Discover (Dina Macki)",
+      "score": 54
+    },
+    {
+      "url": "https://gulfnews.com/food/famed-omani-shuwa-recipe-that-takes-slow-cooking-to-an-elevated-level-1.1620825063835",
+      "source": "Gulf News (Dina, DinewithDina)",
+      "score": 54
+    },
+    {
+      "url": "https://spiceandginger.com/en/food-stories/shuwa-the-national-dish-of-oman",
+      "source": "Spice & Ginger (Elkje Van Beversluys)",
+      "score": 54
+    },
+    {
+      "url": "https://www.myspicykitchen.net/oman-shuwa/",
+      "source": "MySpicyKitchen (Usha Rao, adapted from Cooking with Thas)",
+      "score": 52
+    },
+    {
+      "url": "https://chefmimiblog.com/lamb-shuwa/",
+      "source": "Chef Mimi (adapted from Greg Malouf)",
+      "score": 52
+    },
+    {
+      "url": "https://www.sayidaty.net/node/185246",
+      "source": "Sayidaty (Maggi recipe, Arabic)",
+      "score": 52
+    },
+    {
+      "url": "https://thasneen.com/shuwa-slow-cooked-lamb-served-over-aromatic-basmati-rice-omani-delicacy/",
+      "source": "Cooking with Thas (guest post by Rahna Ajmal)",
+      "score": 50
+    },
+    {
+      "url": "https://tootingfamilykitchen.com/8-oman-a-traditional-omani-lamb-shuwa/",
+      "source": "Tooting Family Kitchen (barbecue version)",
+      "score": 50
+    },
+    {
+      "url": "https://www.toptanoor.com/blogs/news/omani-shuwa",
+      "source": "Top Tanoor (oven retailer)",
+      "score": 42
+    },
+    {
+      "url": "https://www.greatbritishchefs.com/recipes/shuwa-recipe-fragrant-rice",
+      "source": "Great British Chefs (Greg Malouf)",
+      "score": 43
+    },
+    {
+      "url": "https://nationaldishrecipes.com/national-dish-oman-shuwa-recipe/",
+      "source": "National Dish Recipes",
+      "score": 34
+    },
+    {
+      "url": "https://www.arabizitranslations.com/blog/that-translator-can-cook-shuwa",
+      "source": "Arabizi Translations",
+      "score": 46,
+      "disqualified": "Translated adaptation of the Maggi recipe (credited), not the original"
+    },
+    {
+      "url": "https://omanobserver.om/omani-shuwa",
+      "source": "Oman Observer (2019, no recipe author)",
+      "score": 28,
+      "disqualified": "No amounts for most spices; text closely matches the Cooking with Thas recipe"
+    },
+    {
+      "url": "https://www.remitly.com/blog/lifestyle-culture/nationaldishes-shuwa-fascinating-facts-oman/",
+      "source": "Remitly blog",
+      "score": 20,
+      "disqualified": "No amount for the meat, no temperature or time"
+    },
+    {
+      "url": "https://gemmasrecipes.com/2024/05/13/omani-shuwa",
+      "source": "Gemma's Recipes",
+      "score": 18,
+      "disqualified": "Pit-only method with undefined spice mix; generic text, no process photos"
+    },
+    {
+      "url": "https://cookpad.com/eng/recipes/25292086",
+      "source": "Cookpad (Eva Saida)",
+      "score": 20,
+      "disqualified": "No cooking temperature or time; spice mix undefined"
+    },
+    {
+      "url": "https://cookpad.com/ae/%D9%88%D8%B5%D9%81%D8%A7%D8%AA/13328238-%D8%A7%D9%84%D8%B4%D9%88%D8%A7%D8%A1-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D9%86%D9%8A",
+      "source": "Cookpad Arabic (Ruqaia Al-Aamri)",
+      "score": 25,
+      "disqualified": "No ingredient amounts (whole lamb pit method)"
+    },
+    {
+      "url": "https://seemagetsbaked.com/recipe/shuwa/",
+      "source": "Seema Gets Baked",
+      "score": 0,
+      "disqualified": "Method text copies Dina Macki's Middle East Eye recipe; ingredient data is broken"
+    },
+    {
+      "url": "https://foodsadventures.com/2026/08/09/omani-shuwa-slow-roasted-spiced-lamb/",
+      "source": "Foods Adventures",
+      "score": 30,
+      "disqualified": "Appears to be generic content-farm text with no cultural sourcing"
+    },
+    {
+      "url": "https://saturdaykitchenrecipes.com/recipe/shuwa-style-lamb-shoulder-with-potato-salad-and-feta-yoghurt-dip/",
+      "source": "Saturday Kitchen Recipes (Sabrina Ghayour)",
+      "score": 0,
+      "disqualified": "'Shuwa-style' inspired dish on an aggregator site"
+    },
+    {
+      "url": "https://cooking.nytimes.com/recipes/9802-omani-style-lamb",
+      "source": "NYT Cooking (Jason Epstein, Marcia Stegath Dorr)",
+      "score": 0,
+      "disqualified": "Stovetop date-braised lamb, not shuwa"
+    }
+  ],
+  "searches": [
+    "sites: Shuwa",
+    "sites: Omani lamb shuwa",
+    "Omani shuwa recipe",
+    "وصفة الشوا العماني",
+    "shuwa Omani slow-roasted lamb oven recipe banana leaves spice paste",
+    "Omani chef shuwa recipe Dine with Dina Macki bizar shuwa lamb shoulder",
+    "dinewithdina Omani shuwa recipe Dina Macki Bahari website",
+    "Omani shuwa step by step photos home oven lamb shoulder Omani blogger tamarind dried lime marinade recipe grams",
+    "طريقة عمل الشوا العماني بالفرن بورق الموز خلطة البهارات",
+    "shuwa recipe 196 flavors OR \"Great Big Story\" Omani lamb marinade step-by-step photos Eid",
+    "Felicia Campbell \"The Food of Oman\" shuwa recipe",
+    "تبزيرة الشوا العماني المقادير خطوات بالصور",
+    "traditional Omani shuwa recipe from my family goat spice paste step-by-step Omani food blog",
+    "Anissa Helou shuwa Omani lamb recipe Feast",
+    "\"shuwa\" recipe \"1/4 cup cumin seeds\" \"3 tablespoons coriander seeds\" lamb shanks banana leaves Oman Saveur OR \"Milk Street\""
+  ],
+  "notes": "No test-kitchen shuwa exists on Serious Eats, NYT Cooking, ATK or BBC Good Food, and no candidate scored high; every home version adapts the 24-48 hour sand-pit cooking to an oven. The winner gives no lamb weight or pan size and uses foil; for banana leaves and tighter measurements, cross-check the Oman Observer runner-up. Dina Macki's own site pages returned 404; her book Bahari may have a fuller version.",
+  "verification": {
+    "state": "warn",
+    "reason": "page loads but has no Recipe structured data",
+    "checkedAt": "2026-11-30T16:05:30.332Z",
+    "winner": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    },
+    "runnerUp": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    }
+  }
+}

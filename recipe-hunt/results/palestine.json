@@ -1,0 +1,185 @@
+{
+  "id": "palestine",
+  "country": "Palestine",
+  "dish": "Musakhan",
+  "aliases": [
+    "Msakhan",
+    "M'sakhan",
+    "Mussakhan",
+    "Muhammar",
+    "مسخن"
+  ],
+  "status": "found",
+  "winner": {
+    "url": "https://www.seriouseats.com/msakhan-recipe-5219618",
+    "title": "Msakhan (Palestinian Flatbreads With Onion, Sumac, and Spiced Roast Chicken)",
+    "source": "Serious Eats (Reem Kassis)",
+    "score": 90,
+    "scores": {
+      "authenticity": 24,
+      "precision": 23,
+      "testing": 16,
+      "photos": 13,
+      "efficiency": 9,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "By Reem Kassis, Palestinian author of The Palestinian Table. Taboon flatbread, onions cooked slowly in generous olive oil with sumac, spiced roast chicken, pine nuts and/or almonds, bread edges dipped in the onion oil and broiled.",
+      "precision": "Weights for the chicken, onions, salt, sumac, cumin and nuts (9 of 18 ingredients), ml for oil and stock; 1/4-inch dice; 8-inch breads; 150F breast and 175F leg targets; onion cues (softened, golden at edges, then jammy and glazed); broil until edges browned; rimmed baking sheet, medium Dutch oven or large skillet, broiler rack 4 to 6 inches.",
+      "testing": "Serious Eats publication; thermometer targets, Diamond Crystal vs table salt conversion, heat-adjustment guidance, notes that stacking the breads keeps them moist and that broiler strength varies. Longer headnote reasoning was not visible in the structured data.",
+      "photos": "All 6 of 6 steps carry a step image in the structured data. Images were not viewed directly.",
+      "efficiency": "Onions cook while the chicken roasts and rests; stated 75 minutes (15 prep, 60 cook) is realistic if the onions are diced quickly.",
+      "access": "Sumac is the only specialty item and is widely sold; taboon can be replaced with good pita or naan; stock can be store-bought broth or water."
+    },
+    "why": "It beat the Falastin (Ottolenghi site) version on step photos, internal temperatures and onion doneness cues, while keeping a Palestinian author."
+  },
+  "runnerUp": {
+    "url": "https://ottolenghi.co.uk/recipes/chicken-musakhan",
+    "title": "Chicken musakhan",
+    "source": "Ottolenghi (from Sami Tamimi and Tara Wigley's Falastin)",
+    "score": 70,
+    "scores": {
+      "authenticity": 23,
+      "precision": 19,
+      "testing": 13,
+      "photos": 1,
+      "efficiency": 9,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Sami Tamimi's Falastin recipe; headnote calls it the national dish of Palestine and describes him eating it weekly growing up. Red onions in olive oil with sumac and cumin on taboon.",
+      "precision": "Weights for chicken, onions, bread, nuts, yogurt; ml for oil; 2-3 mm slices; 24 cm saute pan; cues for nuts and onions; chicken only 'cooked through' with times, no internal temperature.",
+      "testing": "Published cookbook recipe with alternate times for supremes vs quartered chicken; little explanation of why.",
+      "photos": "Fetched page has no process photos, only the finished dish.",
+      "efficiency": "About an hour with onions cooked while the chicken roasts.",
+      "access": "Any flatbread allowed in place of taboon."
+    },
+    "why": "Strong authorship and gram weights, but no process photos and no chicken temperature."
+  },
+  "companions": [
+    {
+      "part": "taboon bread",
+      "url": "https://www.themediterraneandish.com/taboon-palestinian-flatbread/",
+      "title": "Taboon (Palestinian Flatbread)",
+      "source": "The Mediterranean Dish",
+      "score": 72,
+      "why": "Flour in grams, 500F oven, pebble or cast iron options, dough and bake cues; more precise than the Palestine In A Dish taboon recipe, which has no weights.",
+      "check": "pass"
+    }
+  ],
+  "candidates": [
+    {
+      "url": "https://www.seriouseats.com/msakhan-recipe-5219618",
+      "source": "Serious Eats (Reem Kassis)",
+      "score": 90
+    },
+    {
+      "url": "https://ottolenghi.co.uk/recipes/chicken-musakhan",
+      "source": "Ottolenghi (Falastin)",
+      "score": 70
+    },
+    {
+      "url": "https://thehappyfoodie.co.uk/recipes/chicken-musakhan/",
+      "source": "The Happy Foodie (Sami Tamimi, same Falastin recipe)",
+      "score": 70
+    },
+    {
+      "url": "https://www.greatbritishchefs.com/recipes/chicken-musakhan-recipe",
+      "source": "Great British Chefs (Sami Tamimi and Tara Wigley)",
+      "score": 68
+    },
+    {
+      "url": "https://www.themediterraneandish.com/musakhan-sumac-chicken/",
+      "source": "The Mediterranean Dish (Suzy Karadsheh)",
+      "score": 68
+    },
+    {
+      "url": "https://www.rnz.co.nz/collections/recipes/msakhan-palestinian-grilled-chicken-with-taboon-bread-and-toasted-pine-nuts",
+      "source": "RNZ (adapted from Reem Kassis, The Palestinian Table; includes taboon)",
+      "score": 67
+    },
+    {
+      "url": "https://littlesunnykitchen.com/musakhan/",
+      "source": "Little Sunny Kitchen",
+      "score": 64
+    },
+    {
+      "url": "https://cooking.nytimes.com/recipes/1019936-mussakhan-roast-chicken-with-sumac-and-red-onions",
+      "source": "NYT Cooking (Mayukh Sen, adapted from Yasmin Khan; 5 stars, 2,352 ratings)",
+      "score": 63
+    },
+    {
+      "url": "https://palestineinadish.com/recipes/chicken-musakhan/",
+      "source": "Palestine In A Dish (Wafa Shami)",
+      "score": 62
+    },
+    {
+      "url": "https://www.saveur.com/article/Recipes/Roast-Chicken-With-Sumac-Flatbread/",
+      "source": "Saveur (Nancy Harmon Jenkins)",
+      "score": 61
+    },
+    {
+      "url": "https://moribyan.com/msakhan/",
+      "source": "Moribyan",
+      "score": 57
+    },
+    {
+      "url": "https://vidarbergum.com/recipe/musakhan-palestinian-chicken-with-sumac-onion-flatbread",
+      "source": "Vidar Bergum",
+      "score": 56
+    },
+    {
+      "url": "https://asif.org/en/recipes/musakhan-palestinian-chicken-with-flatbread/",
+      "source": "ASIF (Nadir Abu-Seif)",
+      "score": 56
+    },
+    {
+      "url": "https://www.seriouseats.com/musakhan-chicken-and-potatoes-recipe-11817701",
+      "source": "Serious Eats (Laila Ibrahim)",
+      "score": 50,
+      "disqualified": "Sheet-pan chicken and potato adaptation without the bread; inspired by the dish rather than the dish"
+    },
+    {
+      "url": "https://prod.177milkstreet.com/recipes/sumac-spiced-chicken-musakhan",
+      "source": "Milk Street",
+      "score": 0,
+      "disqualified": "Paywalled; most ingredients and steps are not shown"
+    },
+    {
+      "url": "https://www.themediterraneandish.com/taboon-palestinian-flatbread/",
+      "source": "The Mediterranean Dish (taboon bread companion)",
+      "score": 72
+    },
+    {
+      "url": "https://palestineinadish.com/recipes/taboon-bread-recipe/",
+      "source": "Palestine In A Dish (taboon bread companion)",
+      "score": 62
+    }
+  ],
+  "searches": [
+    "sites: Musakhan",
+    "sites: msakhan",
+    "sites: mussakhan",
+    "Musakhan Palestinian sumac chicken recipe",
+    "مسخن فلسطيني طريقة عمل بالطابون والسماق",
+    "authentic Palestinian musakhan taboon bread Reem Kassis OR Sami Tamimi OR \"Palestine on a Plate\" recipe",
+    "msakhan recipe step by step photos Palestinian blogger taboon onions olive oil sumac",
+    "Wafa Shami musakhan recipe Palestine In A Dish",
+    "Serious Eats Reem Kassis msakhan Palestinian flatbreads onion sumac headnote olive harvest taboon"
+  ],
+  "notes": "The winner pulls chicken breast at 150F and legs at 175F; USDA guidance for poultry is 165F, so cook breasts to 165F if you want to follow that. Home versions use an oven and broiler in place of the clay taboon. Serious Eats refused WebFetch, so its step photos are judged from the structured data. The Mediterranean Dish refused WebFetch (403), so its process photos are unverified (the musakhan page text says step-by-step photos are included).",
+  "verification": {
+    "state": "pass",
+    "checkedAt": "2026-11-30T16:05:32.127Z",
+    "winner": {
+      "state": "pass",
+      "status": 200,
+      "name": "Msakhan (Palestinian Flatbreads With Onion, Sumac, and Spiced Roast Chicken)"
+    },
+    "runnerUp": {
+      "state": "pass",
+      "status": 200,
+      "name": "Chicken musakhan"
+    }
+  }
+}

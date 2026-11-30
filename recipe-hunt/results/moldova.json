@@ -1,0 +1,151 @@
+{
+  "id": "moldova",
+  "country": "Moldova",
+  "dish": "Zeama",
+  "aliases": [
+    "Zeamă",
+    "Zama",
+    "Zeamă de găină cu tăiței de casă",
+    "Zeamă moldovenească",
+    "Молдавская зама"
+  ],
+  "status": "found",
+  "winner": {
+    "url": "https://www.bylena.com/recipe/385/Zeama-traditional-chicken-soup-from-Moldova/",
+    "title": "Zeama, traditional chicken soup from Moldova",
+    "source": "ByLena.com (Elena Butuc)",
+    "score": 71,
+    "scores": {
+      "authenticity": 23,
+      "precision": 14,
+      "testing": 8,
+      "photos": 14,
+      "efficiency": 7,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Author writes 'Where I come from, chicken soup with noodles is also called Zeama/Zama', notes the day after a wedding is called 'La Bors' or 'La Zama', and credits a raw-onion finishing tip to her grandmother. Cut-up chicken (home-raised), celery root, parsnip, homemade noodles, bors; lovage is only an optional mention at the end.",
+      "precision": "1.5 kg chicken, 300 ml bors or lemon juice, 150 g noodles, 2 tbsp salt, 5-litre pot, 10 servings. Vegetables are counts without weights ('1 piece' bell pepper, a small celery root). Cues are limited (skim at the boil, 'until cooked through'); noodles and vegetables are mostly timed. 100 g milk is listed but never used in the steps.",
+      "testing": "Some reasoning: store-bought versus home-raised bird or hen/rooster changes the 1-2 hour simmer, raw onion at the end for flavor, covered rest to blend. No test-kitchen process.",
+      "photos": "18 numbered step photos, one per step, plus a header photo (confirmed with WebFetch; filenames step-1 to step-18).",
+      "efficiency": "Stated 30 min prep, 120 min ready; diced vegetables are prepared during the simmer. A hen at the full 2 hours plus the 15-30 minute rest would run past the stated time.",
+      "access": "Bors (fermented wheat bran) has lemon juice as a stated substitute; other items are ordinary US grocery produce. The noodle recipe is only referred to as being on her site, with no link; 150 g bought noodles would be needed otherwise."
+    },
+    "why": "A Moldovan author with a photo for every step and weights or volumes for the main items (chicken, sour, noodles), where the runner-up leaves chicken and flour unmeasured and offers no substitute for bors."
+  },
+  "runnerUp": {
+    "url": "https://poftadecevabun.ro/retete/zeama-bors-de-gaina-de-tara-cu-taitei-de-casa-si-zdrente-din-ou-moldoveneasca/",
+    "title": "Zeama (bors) de gaina de tara, cu taitei de casa si zdrente din ou - moldoveneasca",
+    "source": "Pofta de ceva bun (Nicola Elena), in Romanian",
+    "score": 62,
+    "scores": {
+      "authenticity": 18,
+      "precision": 10,
+      "testing": 11,
+      "photos": 15,
+      "efficiency": 6,
+      "access": 2
+    },
+    "evidence": {
+      "authenticity": "Recalls grandmother's cooking; farm hen (giblets, neck, back), bors, lovage, homemade noodles. Adds tomato juice, potatoes and egg ribbons, and is framed in Romanian as a 'zeama (bors)' in Moldovan style.",
+      "precision": "Only the liquids have volumes (200 ml tomato juice, 500 ml-1 l bors); no chicken weight, flour 'as much as it takes' (about 100 g in the step). Cues: dough soft but not sticky, noodles float after 5-7 minutes.",
+      "testing": "Explains the first-boil discard for clear broth, why not all the flour goes in at once, tasting after half the bors, and adding herbs off the heat.",
+      "photos": "20 of 20 steps have images in the recipe structured data.",
+      "efficiency": "3 hours stated (20 min prep, 2 h 40 cook); noodles made while vegetables cook.",
+      "access": "Bors and lovage are needed with no substitute offered; assumes a country hen."
+    },
+    "why": "Excellent step photos and more explanation, but much weaker measurements and Romanian-only with no sour substitute."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://www.bylena.com/recipe/385/Zeama-traditional-chicken-soup-from-Moldova/",
+      "source": "ByLena.com (Elena Butuc)",
+      "score": 71
+    },
+    {
+      "url": "https://poftadecevabun.ro/retete/zeama-bors-de-gaina-de-tara-cu-taitei-de-casa-si-zdrente-din-ou-moldoveneasca/",
+      "source": "Pofta de ceva bun (Nicola Elena)",
+      "score": 62
+    },
+    {
+      "url": "https://nomadparadise.com/zeama-chicken-noodle-soup/",
+      "source": "Nomad Paradise (co-founder Doina is from Chisinau)",
+      "score": 57
+    },
+    {
+      "url": "https://bunica.md/bucate-tradiionale-moldovenesti/zeama-cu-gaina-de-casa-si-taieei.html",
+      "source": "bunica.md",
+      "score": 51
+    },
+    {
+      "url": "https://gotovim-doma.ru/recipe/16980-moldavskaya-zama",
+      "source": "Gotovim Doma (user 'Volshebnaya eda')",
+      "score": 51
+    },
+    {
+      "url": "https://m.povar.ru/recipes/moldavskaya_zama-73031.html",
+      "source": "Povar.ru (Darya Vakulova)",
+      "score": 50
+    },
+    {
+      "url": "https://capcasamare.md/zeama-moldoveneasca-de-pui-cu-taitei-de-casa/",
+      "source": "CAP Casa Mare (Chisinau food producer)",
+      "score": 50
+    },
+    {
+      "url": "http://www.amyscookingadventures.com/2025/03/zeama-moldovan-chicken-soup.html",
+      "source": "Amy's Cooking Adventures (adapted from ByLena)",
+      "score": 43
+    },
+    {
+      "url": "https://gsd.protv.md/retete/cum-sa-pregatesti-cea-mai-gustoasa-zeama-moldoveneasca-exact-ca-la-mama-acasa---2524715.html",
+      "source": "ProTV Moldova",
+      "score": 39
+    },
+    {
+      "url": "https://sodelicious.ro/retete/zeama-moldoveneasca-de-pui-cu-taitei/",
+      "source": "SoDelicious (Andrei Gusty)",
+      "score": 35
+    },
+    {
+      "url": "https://prod.177milkstreet.com/recipes/chicken-mushroom-noodle-soup-sauerkraut",
+      "source": "Milk Street (Malcolm Jackson)",
+      "score": 0,
+      "disqualified": "Not zeama: a chicken, mushroom and sauerkraut soup; also paywalled after three ingredients"
+    }
+  ],
+  "searches": [
+    "sites: Zeama",
+    "sites: Moldovan chicken soup",
+    "Zeama Moldovan chicken noodle soup recipe",
+    "zeamă de găină cu tăiței de casă și borș rețetă moldovenească",
+    "zeama recipe",
+    "Olia Hercules zeama Moldovan chicken soup lovage kvas noodles recipe",
+    "rețetă zeamă moldovenească de găină de casă tăiței leuștean borș gramaj pas cu pas",
+    "зама молдавская рецепт куриный суп с домашней лапшой и борщом zeama",
+    "authentic zeama recipe from Moldova my grandmother homemade noodles borsh lovage food blog",
+    "zeamă de pui moldovenească rețetă jamilacuisine OR savoriurbane OR bucataras tăiței de casă borș leuștean",
+    "Moldovan zeama recipe Momsdish OR \"Valentina's Corner\" OR \"Let the Baking Begin\" chicken noodle soup Moldova",
+    "Moldovan zeama soup recipe Food & Wine OR Saveur OR 196 flavors OR Taste of Home sour chicken noodle soup lovage",
+    "зама по-молдавски классический рецепт пошагово с фото домашняя лапша борш любисток",
+    "zeama Moldova recipe sour chicken soup homemade noodles grams step by step photos Moldovan cook",
+    "bylena.com homemade noodles recipe for zeama taitei de casa Elena Butuc"
+  ],
+  "notes": "No test kitchen (Serious Eats, NYT, ATK, BBC Good Food) has zeama. The winner's page has no Recipe structured data (read returns 200; content was taken via WebFetch, whose wording is paraphrased). Its noodle recipe is not linked: buy 150 g thin egg noodles, or use the dough in the Amy's candidate (3.5 oz flour, 1 egg, pinch of salt), which is adapted from this recipe. It lists 100 g milk that no step uses (possibly for the noodles; unconfirmed). Sour element: bors acru, or lemon juice to taste; lovage is traditional and worth adding. Could not use: Peace Corps (404), internationalcuisine.com (403), The Caterer's Olia Hercules broth recipe (404). Povar.ru step photos could not be confirmed.",
+  "verification": {
+    "state": "warn",
+    "reason": "page loads but has no Recipe structured data",
+    "checkedAt": "2026-11-30T17:01:07.304Z",
+    "winner": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    },
+    "runnerUp": {
+      "state": "pass",
+      "status": 200,
+      "name": "Zeama (bors) de gaina de tara, cu taitei de casa si zdrente din ou – moldoveneasca"
+    }
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "id": "kuwait",
+  "country": "Kuwait",
+  "dish": "Murabyan",
+  "aliases": [
+    "Mrabyan",
+    "Mirbyan",
+    "Murabyan Rubyan",
+    "Kuwaiti shrimp and rice",
+    "مربين",
+    "مربين الروبيان",
+    "مربين كويتي"
+  ],
+  "status": "none-found",
+  "winner": {
+    "url": "https://ninefoods.com.pk/arabian-foods/kuwaiti-foods/kuwaiti-murabyan-recipe/",
+    "title": "Murabyan Recipe (Kuwaiti Shrimp Rice)",
+    "source": "NineFoods (Farwa Zeeshan)",
+    "score": 50,
+    "scores": {
+      "authenticity": 17,
+      "precision": 14,
+      "testing": 7,
+      "photos": 3,
+      "efficiency": 5,
+      "access": 4
+    },
+    "evidence": {
+      "authenticity": "Uses dill, loomi, bzar spice, soaked basmati, and shrimp seared first and folded back for the steam. The author is not presented as Kuwaiti or a Gulf cuisine authority, and there is little regional background.",
+      "precision": "600 g large shrimp, 2.5 cups basmati, 3.75 cups water; onions and tomato sized only as 'medium'; no pan size; only 3 very short steps in structured data; cues limited to golden onions, steam holes in the rice and pink loose-C shrimp. Stated stage times add to 36 minutes against a 40-minute cook time.",
+      "testing": "Page claims a home-stove test and gives reasons (shrimp out early to avoid rubbery texture) plus troubleshooting. The claims cannot be verified, the layout reads as templated, and one note on water contradicts the troubleshooter.",
+      "photos": "3 step images declared in structured data, but WebFetch saw only placeholder images, so real process photos are unconfirmed.",
+      "efficiency": "Single pot, 1 hour total, 30-minute rice soak; sensible order but very compressed instructions.",
+      "access": "Loomi and bzar are the hard items; lemon zest and baharat are offered as substitutes."
+    },
+    "why": "It beat the runner-up by keeping the characteristic dill and loomi and giving a weighed shrimp amount, a water ratio and substitutes, though it is still well under 60 and looks templated."
+  },
+  "runnerUp": {
+    "url": "https://edibleun.wordpress.com/2018/02/20/trip-119-kuwait-middle-east-shrimp-and-rice-murabyan-tomato-and-cucumber-salad-kuwaiti-salad-kuwaiti-tea-shay-al-kuwaiti-pita-bread-khubz-arabi/",
+    "title": "Kuwaiti Shrimp and Rice (Murabyan)",
+    "source": "Edible U.N. (DeliciousAdventure)",
+    "score": 44,
+    "scores": {
+      "authenticity": 13,
+      "precision": 15,
+      "testing": 3,
+      "photos": 1,
+      "efficiency": 7,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Rice cooked with shrimp and tomato plus a spiced shrimp and onion topping with dried lime, cilantro and curry powder; no dill; written by a world-cooking blogger.",
+      "precision": "Volumes and 1/2 lb shrimp portions; times with a few cues (golden brown onion); large high-sided skillet but no dimension. 2 1/4 cups rice to 2 cups water looks short of liquid.",
+      "testing": "No reasoning given.",
+      "photos": "Finished-dish and header photos only.",
+      "efficiency": "Topping is made in a second skillet while the rice cooks; clear order.",
+      "access": "All common US items apart from dried lime."
+    },
+    "why": "Clearest times and sequencing of the free English versions, but the rice-to-water ratio is doubtful and there is no testing."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://ninefoods.com.pk/arabian-foods/kuwaiti-foods/kuwaiti-murabyan-recipe/",
+      "source": "NineFoods (Farwa Zeeshan)",
+      "score": 50
+    },
+    {
+      "url": "https://edibleun.wordpress.com/2018/02/20/trip-119-kuwait-middle-east-shrimp-and-rice-murabyan-tomato-and-cucumber-salad-kuwaiti-salad-kuwaiti-tea-shay-al-kuwaiti-pita-bread-khubz-arabi/",
+      "source": "Edible U.N.",
+      "score": 44
+    },
+    {
+      "url": "https://cookinsta.com/recipe/%D9%85%D8%B1%D8%A8%D9%8A%D9%86-%D9%83%D9%88%D9%8A%D8%AA%D9%8A",
+      "source": "Cook Insta (credited to Manal Alalem)",
+      "score": 43
+    },
+    {
+      "url": "https://cookpad.com/sa/%D9%88%D8%B5%D9%81%D8%A7%D8%AA/15542307",
+      "source": "Cookpad (Safa)",
+      "score": 42
+    },
+    {
+      "url": "https://www.internationalcuisine.com/kuwait-murabyan/",
+      "source": "International Cuisine",
+      "score": 42
+    },
+    {
+      "url": "https://www.oneworldwhisk.com/post/kuwait-shrimp-pilaf-murabyan-and-pickled-turnips",
+      "source": "One-World Whisk",
+      "score": 42
+    },
+    {
+      "url": "https://www.justfood.tv/amp/%D9%88%D8%B5%D9%81%D8%A7%D8%AA/31363/%D8%B7%D8%B1%D9%8A%D9%82%D8%A9-%D8%B9%D9%85%D9%84-%D9%85%D8%B1%D8%A8%D9%8A%D9%86-%D9%83%D9%88%D9%8A%D8%AA%D9%8A",
+      "source": "Just Food (Chef Sanan Boutros)",
+      "score": 41
+    },
+    {
+      "url": "https://www.alanba.com.kw/ar/variety-news/kitchen-cooking/751576/07-06-2017-%D9%85%D8%B1%D8%A8%D9%8A%D9%86-%D9%83%D9%88%D9%8A%D8%AA%D9%8A/",
+      "source": "Al-Anba (Kuwaiti newspaper)",
+      "score": 39
+    },
+    {
+      "url": "https://hawaaworld.com/%D9%85%D8%B1%D8%A8%D9%8A%D9%86_%D9%83%D9%88%D9%8A%D8%AA%D9%8A_%D8%B4%D8%BA%D9%84_%D8%B9%D8%AF%D9%84_%D9%85%D8%AF%D9%84%D8%A8%D8%B7%D8%B1%D9%8A%D9%82%D8%AA%D9%8A_%D8%A7%D9%84%D8%AE%D8%A7%D8%B5%D8%A9-1070227",
+      "source": "Hawaa World forum (jolie_q8)",
+      "score": 39
+    },
+    {
+      "url": "https://www.knoozi.com/3197/%D9%85%D8%B1%D8%A8%D9%8A%D9%86-%D9%83%D9%88%D9%8A%D8%AA%D9%8A/",
+      "source": "Knoozi (credited to Manal Alalem)",
+      "score": 36
+    },
+    {
+      "url": "http://mimisrecipes.blogspot.com/2007/05/shrimp-murabyan-kuwait.html",
+      "source": "Mimi's Recipes (credited to AmidEast)",
+      "score": 36
+    },
+    {
+      "url": "https://sahhawhana.com/%D8%B7%D8%B1%D9%8A%D9%82%D8%A9_%D8%B9%D9%85%D9%84_%D8%A7%D9%84%D9%85%D8%B1%D8%A8%D9%8A%D9%86_%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%D9%8A",
+      "source": "Sahha w Hana (Ayat Abu Amreya)",
+      "score": 34
+    },
+    {
+      "url": "https://cookpad.com/eg/%D9%88%D8%B5%D9%81%D8%A7%D8%AA/3198752",
+      "source": "Cookpad (Abbas Ahmed)",
+      "score": 34
+    },
+    {
+      "url": "https://foodsyexports.com/recipes/murabyan-recipe/",
+      "source": "Foodsy Exports (no author, rice exporter)",
+      "score": 32
+    },
+    {
+      "url": "https://theordinarychefcom.wordpress.com/2019/02/28/kuwait-murabyan/",
+      "source": "The Ordinary Chef",
+      "score": 31
+    },
+    {
+      "url": "https://sama-kuwait.com/%D8%B7%D8%B1%D9%8A%D9%82%D8%A9-%D8%AA%D8%AD%D8%B6%D9%8A%D8%B1-%D9%88%D8%AC%D8%A8%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%D9%8A/",
+      "source": "Sama Kuwait",
+      "score": 31
+    },
+    {
+      "url": "https://www.177milkstreet.com/recipes/kuwaiti-spiced-shrimp-basmati-rice",
+      "source": "Milk Street",
+      "score": 0,
+      "disqualified": "Paywalled: only 3 ingredients and 1 step are visible, so there are no complete amounts or method to score."
+    },
+    {
+      "url": "https://www.justapinch.com/recipes/main-course/seafood/middle-eastern-shrimp-and-rice-pilaf.html",
+      "source": "Just A Pinch (Lori L)",
+      "score": 0,
+      "disqualified": "Uncredited user re-post or adaptation of the Milk Street recipe (matching spice amounts and first step)."
+    },
+    {
+      "url": "https://thekuwaitblog.com/food/how-to-make-murabyan-kuwaiti-dishes-recipes/",
+      "source": "The Kuwait Blog",
+      "score": 0,
+      "disqualified": "Near copy of the International Cuisine recipe."
+    },
+    {
+      "url": "https://7elwa.com/%d8%aa%d8%b1%d9%81%d9%8a%d9%87/%d9%85%d9%86-%d8%a7%d9%84%d8%aa%d8%b1%d8%a7%d8%ab-%d8%a7%d9%84%d9%83%d9%88%d9%8a%d8%aa%d9%8a-%d8%a7%d9%84%d9%89-%d8%b3%d9%81%d8%b1%d8%aa%d9%83-%d8%b7%d8%b1%d9%8a%d9%82%d8%a9-%d8%aa%d8%ad%d8%b6%d9%8a%d8%b1-%d8%a7%d9%84%d9%80%d9%85%d8%b1%d8%a8%d9%8a%d9%86-676",
+      "source": "7elwa",
+      "score": 0,
+      "disqualified": "Uncredited copy of the long recipe Cook Insta credits to Manal Alalem."
+    },
+    {
+      "url": "https://ottolenghi.co.uk/pages/recipes/machboos-rubyan",
+      "source": "Ottolenghi",
+      "score": 0,
+      "disqualified": "Presented as machboos rubyan; the page does not mention murabyan or Kuwait."
+    }
+  ],
+  "searches": [
+    "sites: Murabyan",
+    "sites: Kuwaiti shrimp rice",
+    "sites: مربين",
+    "Murabyan Kuwaiti shrimp rice recipe",
+    "مربين روبيان كويتي طريقة",
+    "murabyan recipe Kuwaiti prawns rice \"murabyan\" OR \"mrabyan\" OR \"marabyan\"",
+    "مربين الربيان على الطريقة الكويتية الأصلية مع اللومي والشبت",
+    "Kuwaiti murabyan recipe traditional loomi dill shrimp rice Kuwaiti food blog step by step",
+    "\"murabyan\" OR \"mrabyan\" Kuwaiti food blogger homemade shrimp rice dill dried lime \"my mother\" recipe grams",
+    "Milk Street Kuwaiti spiced shrimp and basmati rice murabyan Christopher Kimball syndicated AP recipe butter onions",
+    "طريقة مربين الروبيان الكويتي بالتفصيل مطبخ كويتي بزار لومي شبنت",
+    "\"Cardamom and Lime\" Sarah Al-Hamad mrabyan shrimp and rice recipe published",
+    "Kuwaiti shrimp rice \"mrabyan\" recipe step by step photos Kuwaiti home cook blog English",
+    "مربين ربيان كويتي بالصور خطوة بخطوة شيف كويتي مقادير بالجرام",
+    "منال العالم مربين كويتي manalonline",
+    "196 flavors OR tasteatlas OR \"The Mediterranean Dish\" murabyan Kuwaiti shrimp rice authentic recipe",
+    "Gulf Kuwaiti \"shrimp murabyan\" OR \"murabian\" OR \"mrabian\" recipe daqoos"
+  ],
+  "notes": "No readable recipe reached 60. Leads worth opening by hand: (1) Daloo's Kitchen has a Kuwaiti murabyan that looked like the strongest home-cook source in search results, but it returned HTTP 429 twice, so it was not read or scored. (2) Asia Society Korea has a Kuwaiti Embassy chef version (https://asiasociety.org/korea/kuwaiti-murabyan-shrimp); the page loads but has no structured data and WebFetch got HTTP 402, so it was not scored. (3) Milk Street's version (developed with reference to Sarah Al-Hamad) is probably the best tested but is paywalled and swaps dried lime for fresh lime. (4) The print book Cardamom and Lime by Sarah Al-Hamad has a mrabyan recipe. The winner here is only a fallback: it appears templated and its photos and test claims are unverified.",
+  "verification": {
+    "state": "pass",
+    "checkedAt": "2026-11-30T16:05:24.082Z",
+    "winner": {
+      "state": "pass",
+      "status": 200,
+      "name": "Murabyan Recipe (Kuwaiti Shrimp Rice)"
+    },
+    "runnerUp": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    }
+  }
+}

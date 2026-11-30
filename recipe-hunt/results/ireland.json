@@ -1,0 +1,206 @@
+{
+  "id": "ireland",
+  "country": "Ireland",
+  "dish": "Irish Stew",
+  "aliases": [
+    "Stobhach Gaelach",
+    "Stobhach Gaedhealach",
+    "Irish lamb stew"
+  ],
+  "status": "found",
+  "winner": {
+    "url": "https://www.americastestkitchen.com/recipes/4121-irish-stew",
+    "title": "Irish Stew",
+    "source": "America's Test Kitchen",
+    "score": 76,
+    "scores": {
+      "authenticity": 19,
+      "precision": 21,
+      "testing": 18,
+      "photos": 5,
+      "efficiency": 8,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Core ingredients stay close to tradition: lamb shoulder chops with bones, onions, potatoes, water, thyme, parsley, with no beer or added stock. It departs by browning the meat and onions and thickening with flour. No author is named and little regional context is visible.",
+      "precision": "4 1/2 lb chops 1 to 1 1/2 in thick, cut to 1 1/2 in; onions about 2 1/2 lb (about 5 cups); 2 lb Yukon Golds (about 6 medium) in 1 in cubes; 3 cups water; 300 F; lower-middle rack; Dutch oven (no quart size). Cues: oil shimmering, meat well browned, onions browned, meat tender, plus stage times.",
+      "testing": "ATK test kitchen. The page has a 'Why This Recipe Works' section explaining that the meat is cut from the shoulder chops and the bones are simmered in the stew for a richer broth. Rating 4.3 from 32.",
+      "photos": "Only a finished-dish photo is visible. The ingredients refer to illustrations for cutting the chops, which did not appear without login.",
+      "efficiency": "One pot; bones add flavor without a separate stock; potatoes go in after the first hour. About 2 hours in the oven plus browning. No total time stated.",
+      "access": "Everything is at a US grocery; lamb shoulder chops (blade or round bone) are a standard US cut."
+    },
+    "why": "It beat the NYT version on test-kitchen reasoning and tighter prep and browning detail while keeping a short, traditional ingredient list."
+  },
+  "runnerUp": {
+    "url": "https://cooking.nytimes.com/recipes/1017275-irish-stew",
+    "title": "Irish Stew",
+    "source": "NYT Cooking (David Tanis)",
+    "score": 69,
+    "scores": {
+      "authenticity": 20,
+      "precision": 20,
+      "testing": 13,
+      "photos": 3,
+      "efficiency": 8,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Description says the traditional dish is mutton, onions and potatoes, with carrots added in southern Ireland; recipe browns the meat and uses broth or water.",
+      "precision": "3 lb lamb shoulder in 2 in chunks, 2 lb onions (about 6 medium), 1 lb carrots, 3 lb russets, 4 cups broth, 350 F, bake about 1 hour until tender to a skewer; pot size not given.",
+      "testing": "NYT Cooking recipe rated 5 from 2,290 ratings; little reasoning in the structured data.",
+      "photos": "No step images in the structured data.",
+      "efficiency": "Four steps, about 1 1/2 hours stated.",
+      "access": "All standard US grocery items."
+    },
+    "why": "Tied with The Daring Gourmet at 69 and wins the tie on precision, with far more reviews; it is the simpler and quicker alternative to the winner."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://www.americastestkitchen.com/recipes/4121-irish-stew",
+      "source": "America's Test Kitchen",
+      "score": 76
+    },
+    {
+      "url": "https://www.americastestkitchen.com/recipes/4122-irish-stew-with-carrots-and-turnips",
+      "source": "America's Test Kitchen (carrot and turnip variant; no potatoes listed)",
+      "score": 71
+    },
+    {
+      "url": "https://cooking.nytimes.com/recipes/1017275-irish-stew",
+      "source": "NYT Cooking (David Tanis)",
+      "score": 69
+    },
+    {
+      "url": "https://www.daringgourmet.com/traditional-irish-stew/",
+      "source": "The Daring Gourmet",
+      "score": 69
+    },
+    {
+      "url": "https://www.irishexaminer.com/recipe-content/recipe-9886.html",
+      "source": "Irish Examiner (Darina Allen, Ballymaloe)",
+      "score": 67
+    },
+    {
+      "url": "https://www.theepochtimes.com/bright/darina-allens-ballymaloe-irish-stew-2825362",
+      "source": "Epoch Times reprint of Darina Allen (US units)",
+      "score": 65
+    },
+    {
+      "url": "https://www.bbcgoodfood.com/recipes/irish-stew-0",
+      "source": "BBC Good Food (Richard Corrigan's stew)",
+      "score": 58
+    },
+    {
+      "url": "https://www.bbcgoodfood.com/recipes/irish-stew",
+      "source": "BBC Good Food (Barney Desmazery)",
+      "score": 58
+    },
+    {
+      "url": "https://www.irishexaminer.com/recipes/recipe-4262.html",
+      "source": "Irish Examiner (Currabinny Cooks)",
+      "score": 58
+    },
+    {
+      "url": "https://donalskehan.com/recipes/angies-skehan-family-irish-stew/",
+      "source": "Donal Skehan",
+      "score": 58
+    },
+    {
+      "url": "https://www.saveur.com/article/Recipes/Irish-Stew-/",
+      "source": "Saveur",
+      "score": 58
+    },
+    {
+      "url": "https://www.bordbia.ie/recipes/lamb-recipes/irish-stew/",
+      "source": "Bord Bia (Irish Food Board)",
+      "score": 57
+    },
+    {
+      "url": "https://whatscookingamerica.net/soup/irish-lamb-stew.htm",
+      "source": "What's Cooking America (stout version)",
+      "score": 56
+    },
+    {
+      "url": "https://cuisinewithme.com/irish-lamb-stew/",
+      "source": "Cuisine With Me",
+      "score": 55
+    },
+    {
+      "url": "https://www.feastingathome.com/irish-stew/",
+      "source": "Feasting at Home",
+      "score": 53
+    },
+    {
+      "url": "https://www.theirishmanswife.com/irish-stew/",
+      "source": "The Irishman's Wife (Emma Lee)",
+      "score": 52
+    },
+    {
+      "url": "https://www.rte.ie/lifestyle/recipes/2025/1024/1540148-kevin-dundons-irish-lamb-stew-today/",
+      "source": "RTE (Kevin Dundon)",
+      "score": 52
+    },
+    {
+      "url": "https://www.foodnetwork.com/recipes/ballymaloe-irish-stew-recipe-1950849",
+      "source": "Food Network (Ballymaloe version with Guinness)",
+      "score": 48
+    },
+    {
+      "url": "https://www.rte.ie/lifestyle/recipes/2013/0311/747001-irish-stew/",
+      "source": "RTE (Tommy FitzHerbert)",
+      "score": 45
+    },
+    {
+      "url": "https://www.irishtimes.com/life-and-style/food-and-drink/recipes/angie-s-irish-stew-1.2993859",
+      "source": "Irish Times (Donal Skehan)",
+      "score": 0,
+      "disqualified": "read returned ingredients but no method steps; the same recipe was scored from Skehan's own site"
+    },
+    {
+      "url": "https://kitchendreaming.com/traditional-irish-stew/",
+      "source": "Kitchen Dreaming",
+      "score": 0,
+      "disqualified": "ingredients and method closely duplicate Donal Skehan's recipe"
+    },
+    {
+      "url": "https://www.seriouseats.com/lamb-stew-from-stewed",
+      "source": "Serious Eats",
+      "score": 0,
+      "disqualified": "not Irish stew (port, tomatoes, grapes)"
+    }
+  ],
+  "searches": [
+    "node scripts/recipe-hunt.mjs sites \"Irish Stew\"",
+    "traditional Irish stew recipe lamb mutton potatoes onions authentic Irish chef",
+    "stobhach gaelach traditional Irish stew recipe",
+    "Irish stew recipe lamb neck step by step photos Ballymaloe Darina Allen",
+    "\"how to cook the perfect Irish stew\" Felicity Cloake",
+    "authentic Irish stew recipe from Irish food blogger with process photos lamb no Guinness",
+    "Donal Skehan traditional Irish stew recipe",
+    "Irish American Mom traditional Irish stew lamb recipe step by step",
+    "RecipeTin Eats OR \"Serious Eats\" Irish lamb stew recipe traditional",
+    "Gemma Stafford traditional Irish lamb stew Bigger Bolder Baking",
+    "traditional Irish lamb stew \"step by step\" photos Irish cook grew up in Ireland pearl barley gigot chops",
+    "Simply Recipes Irish lamb stew traditional"
+  ],
+  "notes": "ATK is paywalled (the trial reportedly ends around 2026-12-02), so save the recipe before then or use the NYT runner-up. Purist Irish stew is unbrowned meat, onions, potatoes and water; ATK and NYT both brown the meat and ATK adds flour. For the most traditionally Irish method, Darina Allen's Ballymaloe stew (67) is the pick, though it is looser on measurements. No strong candidate showed full stage photos except The Daring Gourmet (seen via captions only). Felicity Cloake's Guardian article on inkl was cut off by a sign-up wall and was not scored; delicious magazine returned HTTP 403.",
+  "verification": {
+    "state": "pass",
+    "checkedAt": "2026-11-30T16:05:23.456Z",
+    "winner": {
+      "state": "pass",
+      "status": 200,
+      "name": "Irish Stew",
+      "rating": 4.3,
+      "ratingCount": 32
+    },
+    "runnerUp": {
+      "state": "pass",
+      "status": 200,
+      "name": "Irish Stew",
+      "rating": 5,
+      "ratingCount": 2290
+    }
+  }
+}

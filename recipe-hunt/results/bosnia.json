@@ -1,0 +1,188 @@
+{
+  "id": "bosnia",
+  "country": "Bosnia and Herzegovina",
+  "dish": "Cevapi",
+  "aliases": [
+    "Ćevapi",
+    "Ćevapčići",
+    "Ćevap",
+    "Bosanski ćevapi",
+    "Sarajevski ćevapi"
+  ],
+  "status": "found",
+  "winner": {
+    "url": "https://www.seriouseats.com/grilling-cevapi-southeastern-european-meat-and-onion-sausages-recipe",
+    "title": "Cevapi (Southeastern European Meat and Onion Sausages) Recipe",
+    "source": "Serious Eats (Joshua Bousel)",
+    "score": 70,
+    "scores": {
+      "authenticity": 13,
+      "precision": 18,
+      "testing": 16,
+      "photos": 10,
+      "efficiency": 8,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Uncased finger-length beef and lamb sausages grilled over charcoal, with baking soda. Adds grated onion, garlic and paprika, which the plainest Sarajevo recipes omit. The author is American and says on his Meatwave blog that he found no single authoritative method and built his own version, which may not represent any one town's style. No overnight rest.",
+      "precision": "Weights for both meats (3/4 lb each), exact spoon measures for the other 6 ingredients, '3 medium cloves', size given (finger-length, 3/4-inch diameter), chimney of charcoal, medium-high direct heat, cue 'well browned on all sides and just cooked through, about 8 minutes'. No internal temperature, and no cue for how long to mix.",
+      "testing": "The author's Meatwave blog post for this recipe says he tested three meat blends (50/50 beef and lamb was richest), compared batches with and without baking soda (the soda gave a softer, springier, more cohesive texture) and grilled six variations. Serious Eats page rating is 3 from only 2 ratings.",
+      "photos": "read shows a step image on all 3 steps (mixing, shaping, grilling); the author's Meatwave post has 5 process photos with generic alt text. WebFetch could not open the Serious Eats page to view them.",
+      "efficiency": "3 steps, nothing wasted. Stated 30 minutes total is tight once charcoal lighting and shaping are counted, and skipping a rest trades some texture for speed.",
+      "access": "All 8 ingredients are at any US grocery (ground lamb included)."
+    },
+    "why": "It beat the Sous Chef recipe on testing (documented side-by-side blend and baking soda trials) and process photos, although the Sous Chef recipe is the more traditionally grounded one."
+  },
+  "runnerUp": {
+    "url": "https://www.souschef.co.uk/blogs/the-bureau-of-taste/cevapi-recipe",
+    "title": "Ćevapi Recipe",
+    "source": "Sous Chef (Irina Janakievska, from The Balkan Kitchen)",
+    "score": 67,
+    "scores": {
+      "authenticity": 22,
+      "precision": 18,
+      "testing": 12,
+      "photos": 1,
+      "efficiency": 9,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Macedonian-British Balkan cookbook author. Very finely ground beef or veal plus lamb, bicarbonate of soda, kneading, overnight rest, piped and grilled; calls it Bosnia's national dish, serves with somun, kajmak and ajvar, and mentions traditional grape vine, olive or fig wood embers.",
+      "precision": "Grams for both meats (350 g and 150 g, at least 10% fat), tsp measures, vague '1 onion', knead 5-6 minutes, piping opening 1-1.5 cm, 8-10 cm lengths, barbecue 4-6 minutes or 200C fan 10-12 minutes, cue 'browned and cooked through but still moist'. No grill temperature.",
+      "testing": "Author trained at Leiths and worked in the Ottolenghi Test Kitchen; explains fine grinding, cut choice (chuck or flank, lamb neck or breast) and overnight rest.",
+      "photos": "Header image only; no process photos listed.",
+      "efficiency": "Short method, overnight rest optional, oven and grill alternatives.",
+      "access": "Mince must be very fine (butcher or grinder advice given); Bukovo pepper side salt lists Aleppo pepper as a substitute."
+    },
+    "why": "Strongest authority and most traditional of the weighted recipes, but it has no process photos."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://www.seriouseats.com/grilling-cevapi-southeastern-european-meat-and-onion-sausages-recipe",
+      "source": "Serious Eats (Joshua Bousel)",
+      "score": 70
+    },
+    {
+      "url": "https://www.souschef.co.uk/blogs/the-bureau-of-taste/cevapi-recipe",
+      "source": "Sous Chef (Irina Janakievska)",
+      "score": 67
+    },
+    {
+      "url": "https://tarasmulticulturaltable.com/cevapi-balkan-grilled-meat/",
+      "source": "Tara's Multicultural Table (adapted from The Balkan Kitchen)",
+      "score": 66
+    },
+    {
+      "url": "https://meatwave.com/recipes/cevapi-recipe-southeastern-european-meat-and-onion-sausages",
+      "source": "The Meatwave (Joshua Bousel; same recipe as the Serious Eats one, no step photos on this page)",
+      "score": 62
+    },
+    {
+      "url": "https://cardamommagazine.com/cevapi-grilled-bosnian-sausages/",
+      "source": "Cardamom Magazine (Anela Tripkovic)",
+      "score": 62
+    },
+    {
+      "url": "https://www.chasingthedonkey.com/how-to-make-sarajevski-cevapi-recipe/",
+      "source": "Chasing the Donkey (Sarajevski ćevapi)",
+      "score": 60
+    },
+    {
+      "url": "https://thehungarybuddha.com/2014/06/25/cevapi-bosnian-kebabs/",
+      "source": "The Hungary Buddha Eats the World",
+      "score": 60
+    },
+    {
+      "url": "https://foodperestroika.com/2016/08/09/bosnian-cevapi-with-kajmak-ajvar-and-lepinja/",
+      "source": "Food Perestroika (Florian Pinel)",
+      "score": 59
+    },
+    {
+      "url": "https://johanjohansen.dk/2020/03/20/perfect-cevapi-recipe/",
+      "source": "The Johan (Johan Johansen)",
+      "score": 59
+    },
+    {
+      "url": "https://www.recipesfromeurope.com/cevapi-recipe/",
+      "source": "Recipes From Europe (Stefani Stefovska)",
+      "score": 55
+    },
+    {
+      "url": "https://www.chasingthedonkey.com/balkan-food-best-cevapi-recipe-bosnian-cevapi/",
+      "source": "Chasing the Donkey (Bosnian ćevapi)",
+      "score": 54
+    },
+    {
+      "url": "https://www.sbs.com.au/food/recipes/cevapi-sa-domaci-ajvar-skinless-sausages-capsicum-relish",
+      "source": "SBS Food (Farah Celjo)",
+      "score": 54
+    },
+    {
+      "url": "https://furaj.ba/originalni-recept-za-tradicionalne-bosanske-cevape/",
+      "source": "Furaj.ba (Bosnian-language)",
+      "score": 53
+    },
+    {
+      "url": "https://themodernnonna.com/cevapi/",
+      "source": "The Modern Nonna",
+      "score": 51
+    },
+    {
+      "url": "https://bittmanproject.com/recipe/balkan-style-beef-sausages-with-kajmak/",
+      "source": "The Bittman Project (Mark Bittman)",
+      "score": 49
+    },
+    {
+      "url": "https://www.jamieoliver.com/recipes/beef-recipes/cevapi-with-ajvar/",
+      "source": "Jamie Oliver",
+      "score": 46
+    },
+    {
+      "url": "https://bosanskakuhinja.blogspot.com/2014/04/cevapi-recept-za-cevape.html",
+      "source": "Bosanska kuhinja blog (Bosnian-language)",
+      "score": 45
+    },
+    {
+      "url": "https://foreignfork.com/cevapi/",
+      "source": "The Foreign Fork",
+      "score": 44
+    },
+    {
+      "url": "https://www.byandreajanssen.com/cevapi-or-cevapcici-grilled-serbian-sausage/",
+      "source": "By Andrea Janssen",
+      "score": 41
+    }
+  ],
+  "searches": [
+    "sites: Cevapi",
+    "Bosnian cevapi recipe authentic",
+    "ćevapi recept originalni sarajevski domaći",
+    "cevapi recipe grams baking soda resting overnight beef lamb somun",
+    "homemade cevapi recipe Bosnian author step by step photos Sarajevo family recipe",
+    "sarajevski ćevapi recept coolinarika juneće meso soda bikarbona korak po korak",
+    "Balkan Lunch Box cevapi recipe Bosnian",
+    "All That's Jas cevapi recipe Bosnian homemade",
+    "domaći ćevapi recept porodični Bosna grami mljevena junetina korak po korak slike",
+    "cevapi recipe",
+    "\"The Taste of Bosnia\" cevapi recipe step by step",
+    "Tara's Multicultural Table Cevapi Balkan grilled meat"
+  ],
+  "notes": "The winner leads by only 3 points and is a grill-writer's own version (onion, garlic, paprika, no rest). If tradition matters most, cook the Sous Chef runner-up (overnight rest, Balkan author, no process photos). The purest Sarajevo method seen (Chasing the Donkey Sarajevski: salt and garlic cure for 24 hours, grind twice, no soda) scored 60 because it is thin on sizes and cues. Recipes disagree on baking soda, onion and garlic. No dish companion was requested; Food Perestroika includes a weighed lepinja flatbread if wanted, though it is based on an Uzbek non recipe. tastesbetterfromscratch, wandercooks and domaci-kuhar returned 403 and were not used.",
+  "verification": {
+    "state": "pass",
+    "checkedAt": "2026-11-30T17:00:45.046Z",
+    "winner": {
+      "state": "pass",
+      "status": 200,
+      "name": "Cevapi (Southeastern European Meat and Onion Sausages) Recipe",
+      "rating": 3,
+      "ratingCount": 2
+    },
+    "runnerUp": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    }
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "id": "mauritania",
+  "country": "Mauritania",
+  "dish": "Mechoui",
+  "aliases": [
+    "Méchoui",
+    "M'choui",
+    "مشوي",
+    "slow-roasted whole lamb"
+  ],
+  "status": "found",
+  "winner": {
+    "url": "https://www.tastingtable.com/688413/mechoui-roast-lamb-recipe-from-all-about-roasting-by-molly-stevens",
+    "title": "Mechoui Roast Lamb Recipe from All About Roasting by Molly Stevens",
+    "source": "Tasting Table (adapted from Molly Stevens, All About Roasting)",
+    "score": 64,
+    "scores": {
+      "authenticity": 16,
+      "precision": 21,
+      "testing": 13,
+      "photos": 1,
+      "efficiency": 7,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Bone-in shoulder rubbed with spiced butter, roasted until it pulls apart and served with cumin salt for dipping. Author is not from the cuisine, the page has no headnote on the dish's roots, and nothing is specific to Mauritania.",
+      "precision": "Exact spoon volumes and a 5-6 lb bone-in shoulder; 13x9-inch pan; oven 450F then 325F; spice toasting cues; doneness is meat pulling from the bone, with 170-180F; 20-35 minute rest. Little by weight beyond the meat.",
+      "testing": "Adapted from a published roasting cookbook; a few reasons given (keep a thin fat layer so the meat does not dry out; crack the cumin only lightly). No extended explanation on the page.",
+      "photos": "One image, not a process shot (checked with WebFetch).",
+      "efficiency": "Pan sauce and cumin salt are made while the meat roasts or rests; needs 1-2 days of refrigerated seasoning plus 1-2 hours at room temperature, which the stated 5h30 total does not cover.",
+      "access": "All ingredients are US grocery items; fleur de sel is easy to find or swap for flaky salt."
+    },
+    "why": "It has the best-supported method (cookbook source, pan size, temperatures and a pull-from-bone cue), ahead of the runner-up on testing."
+  },
+  "runnerUp": {
+    "url": "https://themoroccanexperience.substack.com/p/mechoui",
+    "title": "A Moroccan Thanksgiving: Méchoui and Traditional Moroccan Sides",
+    "source": "The Moroccan Experience (Mohamed), Substack",
+    "score": 62,
+    "scores": {
+      "authenticity": 20,
+      "precision": 22,
+      "testing": 6,
+      "photos": 1,
+      "efficiency": 8,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Moroccan-focused writer; notes the traditional underground ovens of Marrakech and adapts for a home oven; served with cumin and salt. Moroccan, not Mauritanian.",
+      "precision": "Gram weights beside US measures on every ingredient; 2 kg bone-in shoulder; 325F then 425F; fork pulls meat off the bone at about 195F; basting point at 2 hours. No pan size.",
+      "testing": "Little reasoning beyond why shoulder is used; casual mention of cooking at home; no test process.",
+      "photos": "No process photos; one finished-dish image credited to another publication.",
+      "efficiency": "Straightforward overnight rub, covered roast, short browning, rest.",
+      "access": "Ghee given as the stand-in for smen; saffron optional."
+    },
+    "why": "More precise and closer to the cuisine, but with almost no testing evidence or food-science explanation."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://www.tastingtable.com/688413/mechoui-roast-lamb-recipe-from-all-about-roasting-by-molly-stevens",
+      "source": "Tasting Table (Molly Stevens)",
+      "score": 64
+    },
+    {
+      "url": "https://themoroccanexperience.substack.com/p/mechoui",
+      "source": "The Moroccan Experience",
+      "score": 62
+    },
+    {
+      "url": "https://www.sbs.com.au/food/recipe/slow-roasted-lamb-mechoui/39owq2jn5",
+      "source": "SBS Food (Phoebe Wood)",
+      "score": 58
+    },
+    {
+      "url": "https://www.jamieoliver.com/recipes/lamb/mechoui-lamb-with-carrot-and-orange-salad",
+      "source": "Jamie Oliver",
+      "score": 54
+    },
+    {
+      "url": "https://mrsportlyskitchen.com/2017/12/08/mechoui-slow-roast-lamb-moroccan-style/",
+      "source": "Mrs Portly's Kitchen (Linda Duffin)",
+      "score": 53
+    },
+    {
+      "url": "https://olivemagazine.com/recipes/meat-and-poultry/slow-roast-mechoui-lamb-leg-with-mint-labneh/",
+      "source": "olive magazine",
+      "score": 51
+    },
+    {
+      "url": "https://www.foodnetwork.com/recipes/mechoui-recipe-1923778",
+      "source": "Food Network",
+      "score": 50
+    },
+    {
+      "url": "https://www.sbs.com.au/food/recipe/slow-roasted-lamb-mechoui/vfwhzxxup",
+      "source": "SBS Food (Mike Richardson)",
+      "score": 46
+    },
+    {
+      "url": "https://perfectlyprovence.co/lamb-mechoui-north-african-recipe",
+      "source": "Perfectly Provence",
+      "score": 46
+    },
+    {
+      "url": "https://foodsadventures.com/2026/08/25/moroccan-mechoui-slow-roasted-lamb/",
+      "source": "Foods Adventures",
+      "score": 45
+    },
+    {
+      "url": "https://globaltableadventure.com/recipe/mechoui-leg-of-lamb-with-dried-fruit-stuffing/print",
+      "source": "Global Table Adventure",
+      "score": 44
+    },
+    {
+      "url": "https://www.whats4eats.com/meats/mechoui-recipe",
+      "source": "Whats4eats",
+      "score": 40
+    },
+    {
+      "url": "https://marocmama.com/?p=3014",
+      "source": "MarocMama (Amanda Mouttaki)",
+      "score": 39
+    },
+    {
+      "url": "https://www.cookscountry.com/recipes/5190-moroccan-spiced-roast-boneless-leg-of-lamb-mechoui",
+      "source": "Cook's Country / ATK",
+      "score": 64,
+      "disqualified": "Self-described as inspired by mechoui: boneless leg, seared and served sliced medium-rare, which changes the dish (rubric hard rule 4)"
+    },
+    {
+      "url": "https://barbecuebible.com/recipe/mechoui-lamb-ribs/",
+      "source": "Barbecue Bible (Steven Raichlen)",
+      "score": 45,
+      "disqualified": "Lamb ribs inspired by mechoui, not the dish"
+    },
+    {
+      "url": "https://funtimesmagazine.com/?p=31542",
+      "source": "FunTimes Magazine",
+      "score": 30,
+      "disqualified": "Generic text with no named author; likely low-quality generated content"
+    },
+    {
+      "url": "https://ayearcookingtheworld.com/tag/mechoui/",
+      "source": "A Year Cooking the World",
+      "score": 35,
+      "disqualified": "Adaptation of the Global Table Adventure recipe, not an original"
+    },
+    {
+      "url": "https://huffingtonpost.co.uk/entry/mechoui-slow-roast-lamb-moroccan-style_uk_5a269043e4b087120d865f1e",
+      "source": "HuffPost UK (Linda Duffin)",
+      "score": 53,
+      "disqualified": "Duplicate of the Mrs Portly's Kitchen recipe"
+    },
+    {
+      "url": "https://app.ckbk.com/recipe/medi76331c05s001r004/moroccan-mechoui",
+      "source": "ckbk (Paula Wolfert)",
+      "score": 0,
+      "disqualified": "Method steps are paywalled, so it could not be read or scored"
+    }
+  ],
+  "searches": [
+    "sites: Mechoui",
+    "sites: mechoui lamb",
+    "Mauritanian mechoui recipe whole roasted lamb Mauritania",
+    "méchoui mauritanien recette agneau",
+    "mechoui recipe slow roasted lamb shoulder",
+    "globaltableadventure Mauritania mechoui stuffed leg of lamb dried fruit rice",
+    "Raichlen mechoui whole lamb shoulder spit roasted recipe cumin butter step by step photos",
+    "مشوي موريتاني طريقة تحضير الخروف المشوي",
+    "authentic mechoui recipe step by step photos Moroccan cook lamb shoulder Taste of Maroc OR Saveur",
+    "recette méchoui d'agneau au four épaule photos étapes beurre cumin traditionnel",
+    "David Lebovitz mechoui roast lamb recipe Mourad mechoui",
+    "Moroccan mechoui recipe Christine Benlafquih OR Nargisse Benkabbou OR mymoroccanfood slow roasted lamb",
+    "Serious Eats OR \"RecipeTin Eats\" mechoui Moroccan slow roast lamb shoulder cumin salt step photos",
+    "Mauritanie méchoui traditionnel préparation agneau farci couscous recette mauritanienne cuisinier",
+    "MarocMama mechoui Moroccan roast lamb recipe with photos",
+    "Paula Wolfert slow-roasted Moroccan mechoui lamb shoulder recipe Food of Morocco"
+  ],
+  "notes": "No strong Mauritanian-authored recipe was found. The winner and runner-up are home-oven shoulder versions in the Moroccan/North African style. The Mauritania-labelled recipe read (Global Table Adventure: boneless leg stuffed with rice and dried fruit) is unsourced and thin on cues. The winner's 170-180F is on the low side for pull-apart shoulder, so go by the meat pulling from the bone (the runner-up cites about 195F). None of the recipes scored had confirmed step-by-step photos. AmazingRibs and delicious magazine returned HTTP 403 and were not evaluated. Paula Wolfert's version may be worth checking in her book.",
+  "verification": {
+    "state": "pass",
+    "checkedAt": "2026-11-30T16:05:25.394Z",
+    "winner": {
+      "state": "pass",
+      "status": 200,
+      "name": "Mechoui Roast Lamb Recipe from All About Roasting by Molly Stevens"
+    },
+    "runnerUp": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    }
+  }
+}

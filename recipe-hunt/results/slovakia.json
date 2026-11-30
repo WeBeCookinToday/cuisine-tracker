@@ -1,0 +1,202 @@
+{
+  "id": "slovakia",
+  "country": "Slovakia",
+  "dish": "Bryndzové Halušky",
+  "aliases": [
+    "Bryndzove Halusky",
+    "Halušky s bryndzou",
+    "Potato dumplings with bryndza",
+    "Halushki with bryndza cheese",
+    "Slovak potato dumplings with sheep cheese and bacon"
+  ],
+  "status": "found",
+  "winner": {
+    "url": "https://www.kitchenfrau.com/bryndzove-halusky-slovak-potato-dumplings/",
+    "title": "Bryndzové Halušky (Potato Dumplings with Cheese & Bacon)",
+    "source": "Kitchen Frau (Margaret Bose Johnson)",
+    "score": 76,
+    "scores": {
+      "authenticity": 16,
+      "precision": 21,
+      "testing": 11,
+      "photos": 14,
+      "efficiency": 9,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Grated-potato, flour and egg dumplings pressed into water, tossed with sheep cheese and topped with bacon, which is the recognizable dish. Author shows no Slovak connection (wrote it for a monthly world-cuisine challenge). Uses sheep or Macedonian feta mashed with heavy cream and adds water to the dough; Slovak sources read use bryndza and some reject cream.",
+      "precision": "Weights for potato (180-200 g), flour (140 g), cheese (140 g) and bacon (150-200 g), 60 ml cream, 1/2 tsp salt, 1/2-inch bacon dice. Cues: muffin-like batter that drips slowly from a spoon, low boil just past a simmer, float then 30 seconds, bacon browned but not too crispy. No pot or skillet size. Serves only 2-3.",
+      "testing": "No stated test count. Explains why: water amount depends on potato variety and wateriness (russets need more), and water boiling too hard can break the dumplings. 3 ratings averaging 5.",
+      "photos": "9 images per page alt text: grating, dough ingredients, batter consistency, spaetzle maker, grill-basket alternative, draining, and finished shots.",
+      "efficiency": "Bacon cooks while the dough is made; no needless steps; small batch.",
+      "access": "All at a US grocery: sheep feta in place of bryndza, grill pan or spoon in place of a spaetzle maker, gluten-free flour option."
+    },
+    "why": "It gives the best mix of weights, batter and doneness cues and process photos with US-available ingredients, ahead of the more authentic Bonviváni recipe, which is in Slovak and relies on Slovak flour grades with no substitutes."
+  },
+  "runnerUp": {
+    "url": "https://bonvivani.sk/recepty/bryndzove-halusky",
+    "title": "Bryndzové halušky",
+    "source": "Bonviváni (Emília Gondorová), in Slovak",
+    "score": 73,
+    "scores": {
+      "authenticity": 24,
+      "precision": 17,
+      "testing": 10,
+      "photos": 13,
+      "efficiency": 8,
+      "access": 1
+    },
+    "evidence": {
+      "authenticity": "Slovak cookbook author. No egg or water in the dough, no rinsing, bryndza loosened with cooking water and not cream, smoked bacon cracklings, served with žinčica or acidko.",
+      "precision": "1200 g potatoes, 400 g semi-coarse flour, 500 g bryndza, 300 g smoked bacon; coarse flour 'as needed'. Cues: crisp cracklings, dough thick but not too thick, test dumpling holds shape and is soft, float then simmer briefly. No pot size, salt amount or portions.",
+      "testing": "Advises thickening gradually with a test dumpling and notes watery potatoes thin the dough; most rules are stated without a reason.",
+      "photos": "8 step photos.",
+      "efficiency": "Straightforward order; bacon first, then dough.",
+      "access": "Page is in Slovak; polohrubá and hrubá flour and bryndza are given no US substitutes."
+    },
+    "why": "Most traditional version read, with weights and step photos, but harder for a US cook to follow and shop for."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://www.kitchenfrau.com/bryndzove-halusky-slovak-potato-dumplings/",
+      "source": "Kitchen Frau",
+      "score": 76
+    },
+    {
+      "url": "https://bonvivani.sk/recepty/bryndzove-halusky",
+      "source": "Bonviváni",
+      "score": 73
+    },
+    {
+      "url": "https://cookslovak.com/2019/06/08/halushki-with-bryndza-cheese/",
+      "source": "Cook Slovak (jarmilascooking)",
+      "score": 69
+    },
+    {
+      "url": "https://www.foodnetwork.com/recipes/food-network-kitchen/bryndzov-haluky-11930999",
+      "source": "Food Network Kitchen (Leah Brickley)",
+      "score": 67
+    },
+    {
+      "url": "https://thepeasantsdaughter.net/slovak-bryndzove-halusky/",
+      "source": "The Peasant's Daughter (Jana Dziak)",
+      "score": 66
+    },
+    {
+      "url": "https://www.slovakcooking.com/2009/recipes/halusky/",
+      "source": "Slovak Cooking (Lubos), dumplings only, no cheese or bacon amounts",
+      "score": 65
+    },
+    {
+      "url": "https://tarasmulticulturaltable.com/bryndzove-halusky-slovak-potato-dumplings-with-sheep-cheese/",
+      "source": "Tara's Multicultural Table",
+      "score": 64
+    },
+    {
+      "url": "https://www.theblondeabroad.com/recipes-around-the-world-bryndzove-halusky/",
+      "source": "The Blonde Abroad (Kate Douglas)",
+      "score": 63
+    },
+    {
+      "url": "https://www.nutmegnanny.com/potato-halusky/",
+      "source": "Nutmeg Nanny (Brandy O'Neill)",
+      "score": 61
+    },
+    {
+      "url": "https://varecha.pravda.sk/recepty/tradicne-bryndzove-halusky/85825-recept.html",
+      "source": "Varecha (editorial), in Slovak",
+      "score": 55
+    },
+    {
+      "url": "https://europeankitchen.org/2020/04/20/bryndzove-halusky/",
+      "source": "European Kitchen",
+      "score": 54
+    },
+    {
+      "url": "https://www.internationalcuisine.com/bryndzove-halusky/",
+      "source": "International Cuisine",
+      "score": 52
+    },
+    {
+      "url": "https://farawayworlds.com/recipes/bryndzove-halusky",
+      "source": "Faraway Worlds",
+      "score": 51
+    },
+    {
+      "url": "https://www.tasteatlas.com/bryndzove-halusky/recipe",
+      "source": "TasteAtlas (adapted from Slovakia Travel)",
+      "score": 50
+    },
+    {
+      "url": "https://www.tastesfromtheroad.com/post/brzyndova-halusky-from-slovakia",
+      "source": "Tastes from the Road",
+      "score": 48
+    },
+    {
+      "url": "https://varecha.pravda.sk/recepty/bryndzove-halusky-fotorecept/28505-recept.html",
+      "source": "Varecha user roberto22, in Slovak",
+      "score": 48
+    },
+    {
+      "url": "https://en.wikibooks.org/wiki/Cookbook:Bryndzov%C3%A9_halu%C5%A1ky",
+      "source": "Wikibooks",
+      "score": 45
+    },
+    {
+      "url": "https://varecha.pravda.sk/recepty/bryndzove-halusky-fotorecept/58199-recept.html",
+      "source": "Varecha user ajus969, in Slovak",
+      "score": 44
+    },
+    {
+      "url": "https://www.expats.cz/czech-news/article/in-the-slovak-kitchen-creamy-sheep-cheese-halusky",
+      "source": "Expats.cz (Ambiente chef Tomáš Valkovič)",
+      "score": 40,
+      "disqualified": "no flour amount"
+    },
+    {
+      "url": "https://www.slovakcooking.com/2009/recipes/bryndzove-halusky/",
+      "source": "Slovak Cooking (Lubos)",
+      "score": 0,
+      "disqualified": "no amounts for bryndza or bacon"
+    },
+    {
+      "url": "https://seemagetsbaked.com/recipe/bryndza-halusky-slovakia/",
+      "source": "Seema Gets Baked",
+      "score": 0,
+      "disqualified": "ingredient list is broken in the structured data, no amounts read"
+    }
+  ],
+  "searches": [
+    "sites: Bryndzové Halušky",
+    "sites: halusky",
+    "Bryndzové Halušky recipe authentic Slovak",
+    "bryndzové halušky recept pôvodný zemiaky múka bryndza slanina",
+    "Slovak potato dumplings with sheep cheese and bacon recipe grams step by step photos",
+    "slovakcooking bryndzove halusky potato dumplings with bryndza",
+    "halušky recipe Slovak grandmother bryndza homemade step by step photos halusky maker",
+    "bryndzové halušky recept krok za krokom fotopostup 1 kg zemiakov 250 g bryndze haluškár",
+    "\"halusky\" recipe Slovak chef OR \"Slovak mom\" bryndza potato dumplings tips why dough consistency recipe tested",
+    "RecipeTin Eats OR \"Saveur\" OR \"Food52\" halušky Slovak potato dumplings bryndza recipe",
+    "Slovak cook halusky bryndza recipe polohrubá flour weigh potatoes grams \"halusky maker\" blog from Slovakia English step photos",
+    "bryndzove halusky 196flavors OR almostbananas OR saveur recipe Slovakia national dish",
+    "bryndzové halušky recept varecha dobruchut s fotkami postup"
+  ],
+  "notes": "Serious Eats, NYT Cooking, ATK and BBC Good Food returned no recipe for this dish. The winner serves only 2-3 and uses feta with cream; for a more traditional result use bryndza if you can find it and loosen it with cooking water instead of cream, as the Bonviváni (runner-up) and similar Slovak sources do. Cook Slovak (69) is an English-language alternative written in Slovakia with 7 process photos but looser measures.",
+  "verification": {
+    "state": "pass",
+    "checkedAt": "2026-11-30T16:05:34.960Z",
+    "winner": {
+      "state": "pass",
+      "status": 200,
+      "name": "Bryndzové Halušky (Potato Dumplings with Cheese & Bacon)",
+      "rating": 5,
+      "ratingCount": 3
+    },
+    "runnerUp": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    }
+  }
+}

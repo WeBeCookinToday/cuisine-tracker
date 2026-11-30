@@ -1,0 +1,171 @@
+{
+  "id": "eritrea",
+  "country": "Eritrea",
+  "dish": "Zigni",
+  "aliases": [
+    "ዝግኒ",
+    "Tsebhi sga",
+    "Tsebhi sega",
+    "Tsebhi siga",
+    "Kaih tsebhi (ቀይሕ ጸብሒ)",
+    "Kai wat",
+    "Zighinì (Italian)"
+  ],
+  "status": "found",
+  "winner": {
+    "url": "https://www.endofthefork.com/zigni/",
+    "title": "Zigni (Eritrean Spicy Stew)",
+    "source": "End of the Fork (Nicole Shroff)",
+    "score": 61,
+    "scores": {
+      "authenticity": 20,
+      "precision": 16,
+      "testing": 11,
+      "photos": 3,
+      "efficiency": 6,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Red onions caramelised 1-2 hours, niter kibbeh (tesmi), from-scratch berbere with korarima, goat/lamb/beef/chicken/capon, optional boiled eggs, served with injera. Author is not Eritrean; says her family missed the Eritrean dishes at Mosob restaurant in London.",
+      "precision": "450 g red onions (3 cups), 1 kg meat, 400 g tomatoes, spoon measures for all spices and aromatics; simmer time given per meat. Cues are thin (toasted till aromatic, onions caramelised, meat till tender); the garlic, berbere and tomato steps are 10 minutes each with no cue. 'Large saucepan' with no size. 0 temperatures.",
+      "testing": "Explains why: 2-hour onions for flavour, slow cooker steams instead of browning, whole spices toasted, spice cooked before meat to release flavour, mix bone-in and boneless meat, shop berbere varies in heat. Rated 5.0 from 17 ratings. No stated test process.",
+      "photos": "WebFetch found only finished-dish shots and two ingredient photos (berbere, korarima); no cooking-stage photos.",
+      "efficiency": "Logical order with berbere made first. Stated 150 min cook time is tight if onions take the full 2 hours plus 30 minutes of later steps and up to 75 minutes of simmering.",
+      "access": "Korarima has a green cardamom substitute; ghee replaces niter kibbeh; shop berbere allowed (about 1/4 cup); rice or flatbread replaces injera."
+    },
+    "why": "It keeps the long-cooked onion and spiced-butter base, gives weights and from-scratch berbere, and explains its choices, while the runner-up has no berbere recipe and weaker authorship."
+  },
+  "runnerUp": {
+    "url": "https://forkwardkitchen.com/recipes/zigni-recipe-eritrean-berbere-beef-stew",
+    "title": "Authentic Zigni Recipe: Spicy Eritrean Beef Stew",
+    "source": "Forkward (Lucy)",
+    "score": 54,
+    "scores": {
+      "authenticity": 15,
+      "precision": 18,
+      "testing": 8,
+      "photos": 1,
+      "efficiency": 8,
+      "access": 4
+    },
+    "evidence": {
+      "authenticity": "Dry-sweated onions, niter kibbeh, berbere, optional mekelesha. Author is a first-name-only home cook with no stated link to Eritrean cooking.",
+      "precision": "About 1.2 kg red onions, 900 g beef chuck in 1/2-inch cubes, 1/2 cup berbere; cues for onions (softened, liquid evaporated) and finish (thick, glossy, deep red, fork-tender); Dutch oven with no size.",
+      "testing": "Explains dry-sweating (removes sharp bite, builds body). About page says each recipe gets at least two test runs and no AI writes recipes; the prose is formulaic SEO text.",
+      "photos": "Structured data flags an image on all 9 steps, but the page showed only 5 images in total and WebFetch found no process photos, just a hero graphic.",
+      "efficiency": "140 min stated, matches the steps; no wasted work.",
+      "access": "Berbere, niter kibbeh and mekelesha (optional) are specialty items; berbere has no from-scratch recipe on the page as read."
+    },
+    "why": "Its doneness cues are better than the winner's, but authorship is thin, there are no real process photos and the text reads as generic."
+  },
+  "companions": [
+    {
+      "part": "injera",
+      "url": "https://www.endofthefork.com/injera-recipe/",
+      "title": "How to Make Injera",
+      "source": "End of the Fork (Nicole Shroff)",
+      "score": 61,
+      "why": "All-teff, naturally fermented with the absit step, gram/ml amounts, room temperature range and visual cues for doneness; no step photos and no pan size.",
+      "check": "pass"
+    }
+  ],
+  "candidates": [
+    {
+      "url": "https://www.endofthefork.com/zigni/",
+      "source": "End of the Fork (Nicole Shroff)",
+      "score": 61
+    },
+    {
+      "url": "https://forkwardkitchen.com/recipes/zigni-recipe-eritrean-berbere-beef-stew",
+      "source": "Forkward (Lucy)",
+      "score": 54
+    },
+    {
+      "url": "https://www.storyofakitchen.com/meat-recipes/tsebhi-sega-spicy-eritrean-meat-recipe/",
+      "source": "story of a kitchen (ground lamb version, adapted from many sources; read via WebFetch)",
+      "score": 46
+    },
+    {
+      "url": "https://www.dissapore.com/ricette/zighini-ricetta-originale/",
+      "source": "Dissapore (Rossella Neri), Italian",
+      "score": 44
+    },
+    {
+      "url": "https://www.greatbritishchefs.com/recipes/zigni-berbere-recipe",
+      "source": "Great British Chefs (GBC Kitchen)",
+      "score": 42
+    },
+    {
+      "url": "https://www.food.com/recipe/eritrean-ethiopian-beef-stew-tsebhi-sga-or-key-wet-106194",
+      "source": "Food.com (Mahteme, grew up in Asmara)",
+      "score": 41
+    },
+    {
+      "url": "https://2cooksinthekitchen.net/zigni/",
+      "source": "2 Cooks in the Kitchen",
+      "score": 41
+    },
+    {
+      "url": "https://togetherwomenrise.org/recipes/key-wet-or-tsebhi-sga-ethiopianeritriean-beef-stew/",
+      "source": "Together Women Rise (adapted from the Food.com recipe; read via WebFetch)",
+      "score": 41
+    },
+    {
+      "url": "https://eatdrinklove.co.za/2023/08/24/zigni/",
+      "source": "Eat Drink Love (Adrienne; read via WebFetch)",
+      "score": 41
+    },
+    {
+      "url": "https://www.196flavors.com/eritrea-zigni/",
+      "source": "196 flavors (Vera Abitbol)",
+      "score": 38
+    },
+    {
+      "url": "https://eritreanfoodanddrinks.blogspot.com/p/zigni.html",
+      "source": "Eritrean Food and Drinks blog (robel; read via WebFetch)",
+      "score": 37
+    },
+    {
+      "url": "https://foreignfork.com/zigni/",
+      "source": "The Foreign Fork",
+      "score": 31
+    },
+    {
+      "url": "https://funtimesmagazine.com/?p=30928",
+      "source": "FunTimes Magazine",
+      "score": 10,
+      "disqualified": "Not the dish: a red lentil stew labelled zigni"
+    }
+  ],
+  "searches": [
+    "sites: Zigni",
+    "sites: tsebhi",
+    "Zigni Eritrean beef stew recipe",
+    "ዝግኒ ጸብሒ ስጋ recipe Eritrean zigni berbere tesmi",
+    "zigni recipe",
+    "Eritrean tsebhi sga zigni recipe from Eritrean cook step by step photos tesmi",
+    "196 flavors zigni Eritrean recipe",
+    "Eritrean recipes blog zigni tsebhi how to cook onions berbere tesmi Eritrean mother's recipe",
+    "Eritrean injera recipe teff taita step by step",
+    "tsebhi sga recipe Eritrean beef in berbere sauce",
+    "zigni ricetta eritrea spezzatino berberè originale",
+    "Eritrean chef zigni recipe niter kibbeh slow cooked onions \"Eritrean\" cookbook author beef stew injera feature"
+  ],
+  "notes": "Winner clears the bar only narrowly (61). Its 40-minute beef simmer is likely too short for stewing beef; plan on cooking until fork-tender (the runner-up braises 60-90 minutes). No tested test-kitchen version or strong Eritrean-authored recipe turned up, and none read had confirmed step photos except Dissapore (3). delicious. magazine's chicken zigni (credited in search results to Negat Hussein) returned HTTP 403, so it was not read or scored; it may be worth opening by hand. The injera companion says a small amount of surface mould can be scooped off; discarding a mouldy batter is the safer choice.",
+  "verification": {
+    "state": "pass",
+    "checkedAt": "2026-11-30T17:00:51.059Z",
+    "winner": {
+      "state": "pass",
+      "status": 200,
+      "name": "Zigni (Eritrean Spicy Stew)",
+      "rating": 5,
+      "ratingCount": 17
+    },
+    "runnerUp": {
+      "state": "pass",
+      "status": 200,
+      "name": "Authentic Zigni Recipe: Spicy Eritrean Beef Stew"
+    }
+  }
+}
