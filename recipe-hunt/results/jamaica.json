@@ -1,0 +1,154 @@
+{
+  "id": "jamaica",
+  "country": "Jamaica",
+  "dish": "Ackee and Saltfish",
+  "aliases": [
+    "Saltfish and ackee",
+    "Ackee and salt cod",
+    "Ackee and codfish"
+  ],
+  "status": "found",
+  "winner": {
+    "url": "https://www.seriouseats.com/ackee-and-saltfish",
+    "title": "Ackee and Saltfish",
+    "source": "Serious Eats (Michelle and Suzanne Rousseau)",
+    "score": 71,
+    "scores": {
+      "authenticity": 23,
+      "precision": 22,
+      "testing": 13,
+      "photos": 3,
+      "efficiency": 6,
+      "access": 4
+    },
+    "evidence": {
+      "authenticity": "Authors are Michelle and Suzanne Rousseau, Jamaica-based cooks and Caribbean cookbook authors (background confirmed by a search result). Description calls it Jamaica's national dish and a breakfast or brunch dish. Traditional method: soaked and boiled salt cod, onion, bell pepper, Scotch bonnet, garlic, tomato, scallion, thyme, canned ackee folded in last; avocado alongside.",
+      "precision": "Weights for cod (225 g), onion (28 g), bell pepper (28 g), tomato (56 g), scallion (10 g) and thyme (3 g); one 18-20 oz can ackee; 12-inch skillet. Cues on all 5 steps: fish flakes easily, salinity similar to bacon, flakes of 1/2 to 1 inch, oil shimmering, vegetables softened and aromatic, ackee heated through.",
+      "testing": "Serious Eats publication. The steps give a taste target for salt level with a second boil if needed, and warn that over-mixing makes ackee mushy. No longer why-it-works text appeared in what read returned.",
+      "photos": "No step images in the structured data. The page counts 36 images, but WebFetch cannot open Serious Eats, so process photos are unconfirmed and scored low.",
+      "efficiency": "Short sauté sequence, but the first boil is about 40 minutes with an optional further 20, far longer than other recipes (10-20 minutes). Stated 5-minute prep is optimistic; total 2 h 20 min includes a 1-hour soak.",
+      "access": "Canned ackee, salt cod and Scotch bonnet are found at Caribbean or well-stocked US grocers; no substitutes appear in the ingredients or steps."
+    },
+    "why": "It ties Caribbean Pot on total and wins the Precision tie-break by a wide margin, with gram weights, a pan size and a cue on every step from Jamaican authors."
+  },
+  "runnerUp": {
+    "url": "https://caribbeanpot.com/the-ultimate-ackee-and-saltfish-recipe/",
+    "title": "The Ultimate Ackee And Saltfish Recipe",
+    "source": "Caribbean Pot (Chris De La Rosa)",
+    "score": 71,
+    "scores": {
+      "authenticity": 21,
+      "precision": 13,
+      "testing": 12,
+      "photos": 14,
+      "efficiency": 7,
+      "access": 4
+    },
+    "evidence": {
+      "authenticity": "Established Caribbean cooking authority (Trinidadian, not Jamaican); traditional method with canned ackee, saltfish, Scotch bonnet and thyme.",
+      "precision": "1/3 lb saltfish, '1 can ackee' with no size, '1 medium onion', 'large sauce pan', no serving count. Steps are mostly timed, with a few cues (onion softens, large flakes).",
+      "testing": "Explains why the fish is boiled (removes salt, tenderizes), why ackee is tossed with two forks and why tomato goes in late. A commenter warns hard boiling can toughen the fish.",
+      "photos": "15 step-by-step process photos confirmed with WebFetch.",
+      "efficiency": "About 20 minutes of simmering the fish, then a quick sauté; no total time stated.",
+      "access": "Habanero or Scotch bonnet; olive oil, vegetable oil or butter; canned ackee."
+    },
+    "why": "Best process photos of any candidate, but the unsized ackee can and loose cues put it behind on Precision."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://www.seriouseats.com/ackee-and-saltfish",
+      "source": "Serious Eats (Michelle and Suzanne Rousseau)",
+      "score": 71
+    },
+    {
+      "url": "https://caribbeanpot.com/the-ultimate-ackee-and-saltfish-recipe/",
+      "source": "Caribbean Pot (Chris De La Rosa)",
+      "score": 71
+    },
+    {
+      "url": "https://seasonedskilletblog.com/ackee-and-saltfish/",
+      "source": "The Seasoned Skillet (Taneisha Morris)",
+      "score": 70
+    },
+    {
+      "url": "https://www.saveur.com/article/Recipes/Ackee-and-Saltfish/",
+      "source": "Saveur",
+      "score": 66
+    },
+    {
+      "url": "https://cooking.nytimes.com/recipes/761573065-ackee-and-saltfish",
+      "source": "NYT Cooking (Ashley Lonsdale)",
+      "score": 63
+    },
+    {
+      "url": "https://www.bbcgoodfood.com/recipes/ackee-saltfish",
+      "source": "BBC Good Food (Craig and Shaun McAnuff)",
+      "score": 65
+    },
+    {
+      "url": "https://foodism.co.uk/recipes/make-original-flava-ackee-and-salt-fish/",
+      "source": "Foodism (reprint of the McAnuffs' Original Flava recipe)",
+      "score": 63
+    },
+    {
+      "url": "https://www.greatbritishchefs.com/recipes/ackee-saltfish-recipe",
+      "source": "Great British Chefs (Melissa Thompson)",
+      "score": 64
+    },
+    {
+      "url": "https://foreignfork.com/ackee-and-saltfish/",
+      "source": "The Foreign Fork (Alexandria Drzazgowski)",
+      "score": 63
+    },
+    {
+      "url": "https://jamaicanfoodsandrecipes.com/jamaican-ackee-and-saltfish-recipe/",
+      "source": "Jamaican Foods And Recipes",
+      "score": 58
+    },
+    {
+      "url": "https://www.vice.com/en/article/ackee-and-saltfish/",
+      "source": "Vice (Kwame Williams)",
+      "score": 57
+    },
+    {
+      "url": "https://www.africanbites.com/jamaican-ackee-and-saltfish/",
+      "source": "Immaculate Bites",
+      "score": 54
+    },
+    {
+      "url": "https://www.easyjamaicanrecipes.com/jamaican-ackee-and-saltfish-recipe",
+      "source": "Easy Jamaican Recipes (no named author)",
+      "score": 52
+    }
+  ],
+  "searches": [
+    "sites: Ackee and Saltfish",
+    "Ackee and Saltfish recipe",
+    "authentic Jamaican ackee and saltfish recipe step by step photos canned ackee",
+    "Jamaican chef ackee and saltfish national dish recipe Scotch bonnet thyme pimento grams",
+    "ackee and codfish Jamaican recipe immaculate bites OR \"my fork in life\" OR \"jamaicans.com\"",
+    "caribbeanpot Chris De La Rosa Jamaican ackee and saltfish recipe",
+    "Jamaican ackee and saltfish recipe Original Flava OR \"Jamaicans\" home cook \"doneness\" saltfish flakes boil step photos cooklikeajamaican",
+    "Jamaica Gleaner OR \"Jamaican chef\" ackee and saltfish recipe how to tell saltfish is desalted ackee parboil technique",
+    "Michelle and Suzanne Rousseau ackee and saltfish Serious Eats Jamaica sisters Provisions",
+    "Original Flava McAnuff ackee and saltfish recipe step by step"
+  ],
+  "notes": "Close call: the top three are within one point. For step photos use Caribbean Pot or The Seasoned Skillet (6 step photos). In the Serious Eats version, start tasting the cod well before the stated 40-minute boil. Its serving suggestion is only avocado; boiled green bananas or fried dumplings are other usual sides. The NYT version has no Scotch bonnet in its ingredient list and adds optional bacon.",
+  "verification": {
+    "state": "pass",
+    "checkedAt": "2026-11-30T17:01:01.809Z",
+    "winner": {
+      "state": "pass",
+      "status": 200,
+      "name": "Ackee and Saltfish",
+      "rating": 3.5,
+      "ratingCount": 2
+    },
+    "runnerUp": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    }
+  }
+}

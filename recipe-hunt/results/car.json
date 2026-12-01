@@ -1,0 +1,159 @@
+{
+  "id": "car",
+  "country": "Central African Republic",
+  "dish": "Kanda ti Nyma",
+  "aliases": [
+    "Kanda ti Nyama",
+    "Kanda ti nyma (beef meatballs in okra and peanut sauce)",
+    "Kanda (broader meatball family; the pumpkin-seed version is usually listed separately)"
+  ],
+  "status": "none-found",
+  "winner": {
+    "url": "https://travelbystove.blogspot.com/2012/08/recipes-from-central-african-republic.html",
+    "title": "Kanda ti Nyma (Meatballs in Peanut Sauce)",
+    "source": "Travel by Stove (Becki Robins)",
+    "score": 53,
+    "scores": {
+      "authenticity": 14,
+      "precision": 13,
+      "testing": 5,
+      "photos": 9,
+      "efficiency": 7,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Beef meatballs with onion, chili, garlic and egg in an okra and peanut sauce with palm or groundnut oil. The author says she used recipe sites and cannot confirm authenticity. A reader comment from someone who lives in the Central African Republic adds that hot pepper powder is sprinkled over the sauce, salt is used when affordable, and greens or cassava leaves often replace okra.",
+      "precision": "1 lb beef, 1/2 cup peanut butter, 2 cups frozen okra, 1 cup water; onions and chili unsized. Cues: chill until firm, onion begins to brown, okra tender, meatballs cooked through; 5-10 min and 25 min times. No pan size, ball size or temperature.",
+      "testing": "Cooked once by the author, who found it bland and suggested salt or berbere. No explanation of ratios or technique.",
+      "photos": "Four step photos placed after forming the meatballs, frying onion and okra, adding sauce and meatballs, and the finished dish (positions confirmed by WebFetch; images not viewed).",
+      "efficiency": "Short, direct method; about an hour of chilling plus roughly 35-40 min of cooking.",
+      "access": "Everything is at a US grocery (frozen okra, peanut butter, groundnut oil); palm oil is optional because groundnut oil is offered."
+    },
+    "why": "It is the source other blog versions cite, and it has step photos plus a resident's correction, which puts it ahead of the 48-point group, though still under the 60 threshold."
+  },
+  "runnerUp": {
+    "url": "https://eatthisny.com/2022/07/22/web-series/kanda-ti-nyma-from-central-african-republic-around-the-world-in-one-kitchen/",
+    "title": "Kanda Ti Nyma from Central African Republic",
+    "source": "Eat This NY (Brian Hoffman)",
+    "score": 48,
+    "scores": {
+      "authenticity": 14,
+      "precision": 14,
+      "testing": 5,
+      "photos": 3,
+      "efficiency": 7,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Beef and egg meatballs, okra, peanut butter, vegetable plus red palm oil; short country background; author is not from the cuisine.",
+      "precision": "1.5 lb beef, 2 cups okra, 1/2 cup peanut butter, 1/2 cup water; medium heat, onion about 7 min until translucent, okra 5-10 min until softened, 25 min simmer.",
+      "testing": "Cooked once; reports overcooked gray meatballs, scorched peanut butter from high heat and underseasoning.",
+      "photos": "Finished and eating shots only; no step images in the recipe.",
+      "efficiency": "Straightforward, 20 min minimum chill.",
+      "access": "All available in the US."
+    },
+    "why": "Highest precision among the 48-point versions, but no process photos and the author reports the cook went wrong."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://travelbystove.blogspot.com/2012/08/recipes-from-central-african-republic.html",
+      "source": "Travel by Stove (Becki Robins)",
+      "score": 53
+    },
+    {
+      "url": "https://eatthisny.com/2022/07/22/web-series/kanda-ti-nyma-from-central-african-republic-around-the-world-in-one-kitchen/",
+      "source": "Eat This NY (Brian Hoffman)",
+      "score": 48
+    },
+    {
+      "url": "https://culinisation.blogspot.com/2012/08/no-38-central-african-republic-kanda-ti.html",
+      "source": "Culinisation (Anna)",
+      "score": 48
+    },
+    {
+      "url": "https://worldoflondonrestaurants.blogspot.com/2015/10/central-african-republic-home-cooking.html",
+      "source": "World of London Restaurants blog",
+      "score": 48
+    },
+    {
+      "url": "http://internationalcookingproject.blogspot.com/2010/08/central-african-republic.html",
+      "source": "International Cooking Project (Suz)",
+      "score": 47
+    },
+    {
+      "url": "https://martymadeit.com/2017/05/14/033-central-african-republic-kanda-ti-nyma/",
+      "source": "Marty Made It (re-cook of Travel by Stove, credited)",
+      "score": 43
+    },
+    {
+      "url": "https://www.196flavors.com/kanda/",
+      "source": "196 flavors (Vera Abitbol)",
+      "score": 52,
+      "disqualified": "Pumpkin-seed kanda in tomato sauce, which the page itself distinguishes from kanda ti nyma (okra and peanut)"
+    },
+    {
+      "url": "https://tarasmulticulturaltable.com/kanda-central-african-pumpkin-seed-meatballs/",
+      "source": "Tara's Multicultural Table",
+      "score": 50,
+      "disqualified": "Pumpkin-seed kanda in tomato sauce, not the okra and peanut kanda ti nyma"
+    },
+    {
+      "url": "https://foreignfork.com/wprm_print/2901",
+      "source": "The Foreign Fork (Alexandria Drzazgowski)",
+      "score": 30,
+      "disqualified": "Pan-fried pumpkin-seed meatballs with no sauce; not kanda ti nyma"
+    },
+    {
+      "url": "https://cupofyum.com/recipes/kanda-central-african-pumpkin-seed-meatballs",
+      "source": "Cup of Yum",
+      "score": 0,
+      "disqualified": "Aggregator copy of the Tara's Multicultural Table recipe"
+    },
+    {
+      "url": "https://foodwithgeorge.theclubb.co/recipe/kanda-around-the-world-episode-33-central-african-republic",
+      "source": "Food with George",
+      "score": 0,
+      "disqualified": "Paywalled, no method steps readable; pumpkin-seed version"
+    },
+    {
+      "url": "https://tunukamedia.wordpress.com/2020/07/15/central-afican-republic-kanda-ti-nyma/",
+      "source": "Tunuka Media",
+      "score": 0,
+      "disqualified": "No ingredient amounts"
+    },
+    {
+      "url": "https://ivebeen.cooking/recipes/kanda-ti-nyama",
+      "source": "ivebeen.cooking",
+      "score": 0,
+      "disqualified": "Cubed beef stew rather than meatballs; no author"
+    }
+  ],
+  "searches": [
+    "sites: Kanda ti Nyma",
+    "sites: kanda",
+    "Kanda ti Nyma recipe Central African Republic meatballs",
+    "\"kanda\" Central African meatballs pumpkin seeds beef recipe",
+    "Kanda ti nyama recette centrafricaine boulettes de viande",
+    "Central African Republic meatballs okra peanut butter sauce \"kanda\" recipe",
+    "196 flavors kanda ti nyma OR \"kanda\" Central African Republic authentic recipe peanut meatballs from Bangui",
+    "\"Kanda ti Nyma\" recipe international cuisine okra peanut meatballs fufu",
+    "kanda ti nyma recette boulettes sauce gombo arachide Centrafrique"
+  ],
+  "notes": "No test-kitchen or Central African author recipe turned up; Serious Eats, NYT Cooking, ATK and BBC Good Food returned nothing. All kanda ti nyma versions are one-off home-blog cooks, several apparently derived from the same recipe. If cooking the 53-point version, add salt (the original omits it), keep the heat low once the peanut butter is in, and serve hot pepper powder at the table. The pumpkin-seed kanda (196 flavors, 52) is a related but separate version. https://www.afrik.com/kanda (HTTP 403) and a Wikibooks 'Kanda (Peanut Stew)' page (HTTP 429) could not be read.",
+  "verification": {
+    "state": "warn",
+    "reason": "page loads but has no Recipe structured data",
+    "checkedAt": "2026-11-30T16:05:14.742Z",
+    "winner": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    },
+    "runnerUp": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    }
+  }
+}

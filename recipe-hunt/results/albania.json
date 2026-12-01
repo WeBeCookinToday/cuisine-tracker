@@ -1,0 +1,184 @@
+{
+  "id": "albania",
+  "country": "Albania",
+  "dish": "Fergese",
+  "aliases": [
+    "Fërgesë",
+    "Fërgesë Tirane",
+    "Fergesë e Tiranës me piperka",
+    "Fërgesë me speca dhe gjizë",
+    "Fergese with peppers"
+  ],
+  "status": "found",
+  "winner": {
+    "url": "https://www.cookingclasstirana.com/post/f%C3%ABrges%C3%AB-tirane-albanian-baked-peppers-tomato-cottage-cheese",
+    "title": "Fërgesë Tirane: Albanian Baked Peppers, Tomato & Cottage Cheese",
+    "source": "Cooking Class Tirana (Dervis Kanina)",
+    "score": 67,
+    "scores": {
+      "authenticity": 22,
+      "precision": 21,
+      "testing": 9,
+      "photos": 1,
+      "efficiency": 9,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Published by a Tirana cooking-class business under a named author; gjizë, green peppers, tomatoes, garlic, olive oil, finished in a clay pot (tavë dheu); no roux or yogurt; short note on the Tirana roots as a meat-free home dish",
+      "precision": "Grams or ml for peppers (500 g, about 4 medium), tomatoes (400 g), gjizë (300 g), feta (100 g), oil (80 ml); 1 medium onion, 3 cloves garlic; 200C/400F; cues such as 'soft and lightly blistered', 'thick, jammy', 'golden and bubbling at the edges'; dish only described as a clay pot or small baking dish, with no size",
+      "testing": "Explains why to fry the peppers slowly, taste before salting, stir the cheese in loosely and use a clay pot; no statement of testing and no troubleshooting beyond that",
+      "photos": "One image in the article body, no captions, no stage photos confirmed",
+      "efficiency": "Eight short steps, one pan plus the baking dish, fries raw peppers so there is no separate roast and peel; about an hour, which is realistic",
+      "access": "Cottage cheese given as the substitute for gjizë; canned tomatoes allowed; everything else is standard US grocery"
+    },
+    "why": "It beat the Albanian Registry version by following the baked Tirana preparation without eggs, with gram weights for the vegetables and a simpler method."
+  },
+  "runnerUp": {
+    "url": "https://albanianregistry.org/blog/fergese",
+    "title": "Fërgesë: Albania's Tirana-Style Pepper-Tomato-Cheese Stew",
+    "source": "National Albanian Registry (Enri Zhulati)",
+    "score": 64,
+    "scores": {
+      "authenticity": 18,
+      "precision": 21,
+      "testing": 11,
+      "photos": 2,
+      "efficiency": 7,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Named author on an Albanian diaspora organization's site; gjizë, roasted peppers, regional context and name origin; stovetop version bound with 3 eggs and not baked; author lists no culinary credentials",
+      "precision": "8 oz/225 g gjizë, 14-oz can tomato option, spoon measures, but '6 large' peppers and '4 ripe tomatoes' unweighted; 10-12 inch skillet with 2-inch sides; broiler 6 inches from element; detailed cues on every cooking step",
+      "testing": "Explains the half ricotta, half feta ratio, why low heat for the eggs, and a 'what goes wrong' list; no testing statement",
+      "photos": "No process photos; a Wikimedia hero photo and one ingredients graphic, even though the structured data flags step images",
+      "efficiency": "Preps while the peppers steam; realistic 50 minutes",
+      "access": "Gjizë substitute given with ratio; jarred or canned shortcuts available at US groceries"
+    },
+    "why": "Strongest cues and reasoning of any candidate, but the egg-bound stovetop method is further from the usual baked Tirana dish and it has no process photos."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://www.cookingclasstirana.com/post/f%C3%ABrges%C3%AB-tirane-albanian-baked-peppers-tomato-cottage-cheese",
+      "source": "Cooking Class Tirana",
+      "score": 67
+    },
+    {
+      "url": "https://albanianregistry.org/blog/fergese",
+      "source": "National Albanian Registry",
+      "score": 64
+    },
+    {
+      "url": "https://supergatime.com/receta/perimet/fergese-me-gjize-receta-origjinale",
+      "source": "Super Gatime (in Albanian; credited to Drita Hoxha)",
+      "score": 60
+    },
+    {
+      "url": "https://albconnection.com/fergese-recipe/",
+      "source": "ALB Connection (Dardanë Halimi)",
+      "score": 58
+    },
+    {
+      "url": "https://foreignfork.com/fergese-tomatoes-peppers-and-feta/",
+      "source": "The Foreign Fork",
+      "score": 55
+    },
+    {
+      "url": "https://www.cookist.com/albanian-fergese-tomatoes-peppers-and-feta-soup/",
+      "source": "Cookist (Ilaria Canevara)",
+      "score": 54
+    },
+    {
+      "url": "https://www.tastesfromtheroad.com/post/fergese-from-albania",
+      "source": "A Taste of Albania (Ben Pierce Jones)",
+      "score": 51
+    },
+    {
+      "url": "https://www.myalbanianfood.com/recipe/albanian-fergese-e-tiranes-me-piperka/",
+      "source": "My Albanian Food",
+      "score": 49
+    },
+    {
+      "url": "https://www.artigatimit.com/2017/04/fergese-speca-te-pjekura/",
+      "source": "Arti Gatimit (in Albanian)",
+      "score": 47
+    },
+    {
+      "url": "https://en.wikibooks.org/wiki/Cookbook:F%C3%ABrges%C3%AB_of_Tirana_with_peppers",
+      "source": "Wikibooks (submitted by Chef Hasan Dajti)",
+      "score": 46
+    },
+    {
+      "url": "https://spicetraveller.com/peppers-and-tomato-bake-fergese/",
+      "source": "SpiceTraveller",
+      "score": 45
+    },
+    {
+      "url": "https://www.farawayworlds.com/recipes/fergese-albanian-peppers-tomatoes-and-feta",
+      "source": "Faraway Worlds",
+      "score": 44
+    },
+    {
+      "url": "https://beerbaconliberty.com/en/2023/02/20/fergese-a-traditional-albanian-vegetarian-delicacy/",
+      "source": "Beer, Bacon & Liberty (Artur Karpiński)",
+      "score": 44
+    },
+    {
+      "url": "https://shqiptarja.com/lajm/fergese-me-speca-gjize-dhe-domate-nga-zonja-albana",
+      "source": "Shqiptarja.com (Zonja Albana, in Albanian)",
+      "score": 40
+    },
+    {
+      "url": "https://cook4yourself.com/casseroles/fergese/",
+      "source": "Cook4yourself",
+      "score": 39
+    },
+    {
+      "url": "https://easybreezybites.com/albanian-fergese-recipe/",
+      "source": "Easy Breezy Bites",
+      "score": 38
+    },
+    {
+      "url": "https://insider.xamk.fi/fergese-with-peppers/",
+      "source": "Xamk Insider (guest student writer)",
+      "score": 32
+    },
+    {
+      "url": "https://ipa-international.org/recipes/fergese/",
+      "source": "International Police Association",
+      "score": 31
+    },
+    {
+      "url": "https://thesaucemag.substack.com/p/albanian-fergese-tomato-pepper-and",
+      "source": "The Sauce (Substack)",
+      "score": 0,
+      "disqualified": "Paywalled; only one ingredient amount visible and no method"
+    }
+  ],
+  "searches": [
+    "sites: Fergese",
+    "Fergese recipe Albanian peppers tomatoes gjizë",
+    "Fërgesë Tirane receta me speca, domate dhe gjizë",
+    "Albanian fergese recipe",
+    "fergese Albanian grandmother recipe gjize roasted peppers step by step photos",
+    "\"fërgesë\" receta gatimi speca të pjekur gjizë domate furrë 200 gradë përbërësit",
+    "fergese recipe Albanian food blog \"my mother\" Tirana fergese step-by-step",
+    "Fergese Food52 OR Saveur OR \"196 flavors\" Albanian pepper cheese bake recipe"
+  ],
+  "notes": "No test-kitchen recipe exists on Serious Eats, NYT Cooking, ATK or BBC Good Food, and no candidate combines a traditional method with real process photos, so the winner is a modest 67. The winner page has no process photos and gives no baking dish size; WebFetch reported its content as truncated, so there may be text or images not seen. Use gjizë if available, otherwise cottage cheese (drain it well; other sources suggest half ricotta, half feta). Versions with a butter-flour roux, feta and Greek yogurt are common in English, but reader comments on The Foreign Fork dispute them as untraditional. The Albanian Registry and Super Gatime pages read as possibly AI-assisted and their author claims could not be verified.",
+  "verification": {
+    "state": "warn",
+    "reason": "page loads but has no Recipe structured data",
+    "checkedAt": "2026-11-30T17:00:43.496Z",
+    "winner": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    },
+    "runnerUp": {
+      "state": "pass",
+      "status": 200,
+      "name": "Fërgesë: Albania's Tirana-Style Pepper-Tomato-Cheese Stew"
+    }
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "id": "qatar",
+  "country": "Qatar",
+  "dish": "Thareed",
+  "aliases": [
+    "ثريد",
+    "الثريد القطري",
+    "Tharid",
+    "Thareed Laham",
+    "Tashreeb",
+    "Trid"
+  ],
+  "status": "found",
+  "winner": {
+    "url": "https://www.saveur.com/article/Recipes/Tharid-Emirati-Lamb-Stew/",
+    "title": "Tharid (Emirati Lamb Stew)",
+    "source": "Saveur (Issue #140, ran with Anissa Helou's story 'Breaking the Fast')",
+    "score": 65,
+    "scores": {
+      "authenticity": 20,
+      "precision": 21,
+      "testing": 11,
+      "photos": 0,
+      "efficiency": 8,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Gulf (Emirati) version with bone-in lamb shoulder, bzar spice mix and regag as the traditional bread; headnote says it is held to be a favorite of the Prophet Muhammad. Not Qatari-specific, no named recipe author, and it serves the leftover broth in a side bowl.",
+      "precision": "3 lb lamb in 3-inch pieces, 4-inch piece of ginger, counted and sized vegetables, 12 cups water (in method), 8-quart Dutch oven; cues for browning (about 6 min), onion soft and starting to caramelize (10 min), garlic fragrant (2 min), tomatoes soft (2 min), lamb tender (about 1 1/2 h). Heat levels but no temperatures.",
+      "testing": "Magazine recipe from Saveur; short tips (roti substitutes for regag, ask the butcher to cut the lamb). Little explanation of why.",
+      "photos": "One hero photo of the finished dish (Todd Coleman); no process photos.",
+      "efficiency": "One pot after browning; about 2 hours, realistic. 12 cups of water makes a thin, plentiful broth.",
+      "access": "Regag has a stated substitute (toasted store-bought roti); bzar has a linked recipe; everything else is at a US grocery, lamb shoulder possibly via butcher."
+    },
+    "why": "It beat The National's chef recipe on precision (pot size, cut sizes, a cue on each cooking step) and on US access (roti substitute and a bzar recipe), despite having no process photos."
+  },
+  "runnerUp": {
+    "url": "https://www.thenationalnews.com/lifestyle/food/ramadan-recipe-thareed-meat-and-vegetable-stew-with-regag-bread-1.1204500",
+    "title": "Ramadan recipe: thareed - meat and vegetable stew with regag bread",
+    "source": "The National (Chef Ali Al Neyadi, curated by Hanan Sayed Worrell)",
+    "score": 61,
+    "scores": {
+      "authenticity": 21,
+      "precision": 16,
+      "testing": 8,
+      "photos": 6,
+      "efficiency": 8,
+      "access": 2
+    },
+    "evidence": {
+      "authenticity": "Emirati chef; Bedouin roots, Ramadan role, relation to tashreeba and fatteh, how regag is made; dried limes, bzar, regag layered and soaked.",
+      "precision": "1 kg lamb, 60 ml oil, 1.5 L water; vegetables by count; times of about 1 h, 15 min and 10 min; cues limited to onions translucent, lamb tender, soaked bread layer about 5 cm. No pot size.",
+      "testing": "Chef's recipe with little reasoning; no explanation for blanching and discarding the first water.",
+      "photos": "Carousel with captions for the chefs working, 'the process for making thareed', ingredients and garnishing, plus hero; only a few show stages.",
+      "efficiency": "Straightforward single pot, vegetables staggered by cook time.",
+      "access": "Emirati bzar and regag listed with no substitute in the recipe; dried limes need a Middle Eastern grocer."
+    },
+    "why": "Stronger authorship and some process photos, but looser on vegetable sizes and doneness cues and gives no substitutes."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://www.saveur.com/article/Recipes/Tharid-Emirati-Lamb-Stew/",
+      "source": "Saveur",
+      "score": 65
+    },
+    {
+      "url": "https://www.thenationalnews.com/lifestyle/food/ramadan-recipe-thareed-meat-and-vegetable-stew-with-regag-bread-1.1204500",
+      "source": "The National (Chef Ali Al Neyadi)",
+      "score": 61
+    },
+    {
+      "url": "https://www.villa88.com/know/chef-maitha-warshaw-ramadan-food-memories-thareed/",
+      "source": "Villa88 (Chef Maitha Warshaw)",
+      "score": 55
+    },
+    {
+      "url": "https://www.aljazeera.net/women/2021/4/30/%D8%B4%D9%8A%D9%81-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%AD%D8%B5%D8%A9-%D8%A7%D9%84%D8%B3%D9%84%D9%8A%D8%B7%D9%8A-%D8%A7%D9%84%D8%AB%D8%B1%D9%8A%D8%AF-%D9%84%D8%A7-%D9%8A%D8%B2%D8%A7%D9%84",
+      "source": "Al Jazeera Arabic (Qatari chef Hessa Al-Sulaiti)",
+      "score": 53
+    },
+    {
+      "url": "https://www.thebigsweettooth.com/thareed-lahm-tharid-emirati-meat-stew/",
+      "source": "The Big Sweet Tooth (Rafeeda AR)",
+      "score": 49
+    },
+    {
+      "url": "https://www.qatarprnetwork.com/pr.asp?pr=1903591",
+      "source": "Qatar PR Network (Centro Sharjah Hotels by Rotana)",
+      "score": 49
+    },
+    {
+      "url": "https://gulfnews.com/gn-focus/special-reports/ramadan/iftar-recipe-of-the-day-thareed-laham-1.1841321",
+      "source": "Gulf News (sous chef Mahmoud Haidar, Fairmont Dubai)",
+      "score": 49
+    },
+    {
+      "url": "https://madguru.dk/opskrift/thareed/?lang=en",
+      "source": "MadGuru",
+      "score": 46
+    },
+    {
+      "url": "https://deborahotoole.com/FoodFare/thareedlaham.htm",
+      "source": "Food Fare",
+      "score": 43
+    },
+    {
+      "url": "https://yummy.layalina.com/%D8%A7%D9%84%D8%AB%D8%B1%D9%8A%D8%AF-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B7%D8%B1%D9%8A%D9%82%D8%A9-%D8%A7%D9%84%D9%82%D8%B7%D8%B1%D9%8A%D8%A9-486209.html",
+      "source": "Layalina Yummy (step photos, but no bread in the method)",
+      "score": 41
+    },
+    {
+      "url": "https://almohannadr.medium.com/thareed-3e8698418460",
+      "source": "Medium (Rahaf Al-Mohannadi)",
+      "score": 40
+    },
+    {
+      "url": "https://dannibindubai.com/emirati-chicken-thareed-saloona-iftar-recipes/",
+      "source": "Danni in The Desert",
+      "score": 39
+    },
+    {
+      "url": "https://cookpad.com/eng/recipes/16995800",
+      "source": "Cookpad (ZMA)",
+      "score": 36
+    },
+    {
+      "url": "https://feastfulfork.com/thareed/",
+      "source": "Feastful Fork (Magida)",
+      "score": 38
+    },
+    {
+      "url": "https://www.jamila.qa/Article/Id/10894",
+      "source": "Jamila Qatar (Rola Asfour)",
+      "score": 37
+    },
+    {
+      "url": "https://eatshistory.com/wprm_print/tharid-recipe",
+      "source": "Eats History",
+      "score": 37
+    },
+    {
+      "url": "https://www.herogo.ae/blog/thareed-recipe",
+      "source": "HeroGo (@sumaya_obaid)",
+      "score": 34
+    },
+    {
+      "url": "https://deborahotoole.com/FoodFare/tharid.htm",
+      "source": "Food Fare (labeled Qatari, derived from a 13th-century Andalusian cookbook)",
+      "score": 28
+    },
+    {
+      "url": "https://nationaldishrecipes.com/national-dish-qatar-thareed-recipe/",
+      "source": "National Dish Recipes",
+      "score": 22
+    },
+    {
+      "url": "https://factqatar.com/summon-your-inner-chef-this-ramadan/",
+      "source": "fact Magazine Qatar",
+      "score": 0,
+      "disqualified": "Repeats the Centro Sharjah recipe published in 2015 on Qatar PR Network, without credit to it"
+    },
+    {
+      "url": "https://foodieatlas.com/qatar/thareed/",
+      "source": "FoodieAtlas",
+      "score": 0,
+      "disqualified": "No named author, generic content-farm style"
+    },
+    {
+      "url": "https://shelfrecipes.com/thareed-a-traditional-saudi-arabian-stew/",
+      "source": "Shelf Recipes ('Chef Byte')",
+      "score": 0,
+      "disqualified": "AI-style content with no real author"
+    },
+    {
+      "url": "https://forkandsalt.com/recipes/emirati/thareed",
+      "source": "Fork and Salt",
+      "score": 0,
+      "disqualified": "Generic, repetitive, self-contradicting text; appears AI-generated"
+    },
+    {
+      "url": "https://www.widam.com.qa/post/qatari-thareed-the-traditional-dish-that-never-leaves-the-gulf-table",
+      "source": "Widam (Qatar)",
+      "score": 0,
+      "disqualified": "No ingredient amounts"
+    },
+    {
+      "url": "https://themeatmen.sg/recipes/thareed-laheem",
+      "source": "The Meatmen",
+      "score": 0,
+      "disqualified": "Ingredient amounts did not render on the fetched page"
+    },
+    {
+      "url": "https://www.theflavorvortex.com/international-cooking-food-from-qatar/",
+      "source": "The Flavor Vortex",
+      "score": 0,
+      "disqualified": "No ingredient amounts"
+    },
+    {
+      "url": "https://grandprixgastronomy.substack.com/p/cooking-tharid-for-the-saudi-arabian",
+      "source": "Grand Prix Gastronomy",
+      "score": 0,
+      "disqualified": "No ingredient amounts; cook-through of the Saveur recipe"
+    }
+  ],
+  "searches": [
+    "sites: Thareed",
+    "sites: tharid",
+    "sites: ثريد",
+    "Qatari thareed recipe lamb stew with regag bread",
+    "ثريد اللحم القطري بخبز الرقاق طريقة",
+    "thareed recipe",
+    "Qatari food blog thareed recipe authentic Qatar home cook ثريد قطري",
+    "Gulf thareed recipe step by step photos lamb loomi bezar regag",
+    "طريقة الثريد القطري بالمقادير خطوة بخطوة مع الصور",
+    "Emirati thareed recipe food blogger \"my mother\" regag lamb thareed step by step pictures",
+    "I Love Qatar thareed recipe Qatari chef traditional lamb thareed how to make Doha",
+    "Anissa Helou thareed recipe lamb regag \"Feast\" Qatar tharid",
+    "thareed recipe with step by step photos Arabic food blog lamb vegetables soaked thin bread Ramadan Khaleeji",
+    "tharid recipe Arabian Gulf lamb stew over flatbread tested recipe food writer Saveur OR \"Food & Wine\" OR \"The National\" thareed Qatar chef",
+    "الشيف عائشة التميمي ثريد لحم قطري المقادير",
+    "cookpad قطر ثريد اللحم برقاق بخطوات مصورة"
+  ],
+  "notes": "No strong Qatari-authored recipe was found; the winner and runner-up are Emirati versions of the same Gulf dish. The most authentic Qatari option read is chef Hessa Al-Sulaiti's recipe on Al Jazeera Arabic (mostly in grams, but few doneness cues; scored 53). The winner needs bzar: Saveur's mix is at https://www.saveur.com/article/Recipes/Bzar-Emirati-Spice-Mix/ (page loads; contents not reviewed). It does not list dried lime (loomi) as a separate ingredient, which most other Gulf versions do. For the traditional soaked-bread finish, ladle some broth over the roti instead of serving it all on the side. Sites search (Serious Eats, NYT, ATK, BBC Good Food) returned nothing. Spinneys' tharid pages returned 403 and could not be read.",
+  "verification": {
+    "state": "warn",
+    "reason": "page loads but has no Recipe structured data",
+    "checkedAt": "2026-11-30T17:01:08.864Z",
+    "winner": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    },
+    "runnerUp": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    }
+  }
+}

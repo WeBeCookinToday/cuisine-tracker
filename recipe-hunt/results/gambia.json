@@ -1,0 +1,174 @@
+{
+  "id": "gambia",
+  "country": "Gambia",
+  "dish": "Superkanja",
+  "aliases": [
+    "Supakanja",
+    "Supa Kanja",
+    "Super Kanja",
+    "Soupa Kanja",
+    "Soupou Kanja",
+    "Soupou Kandja",
+    "Soupe Kandia",
+    "Supukanj",
+    "Kanjadaa",
+    "Gambian okra stew"
+  ],
+  "status": "none-found",
+  "winner": {
+    "url": "https://www.bbcgoodfood.com/recipes/superkanja",
+    "title": "Superkanja",
+    "source": "BBC Good Food (Modou Diagne)",
+    "score": 57,
+    "scores": {
+      "authenticity": 18,
+      "precision": 14,
+      "testing": 11,
+      "photos": 2,
+      "efficiency": 8,
+      "access": 4
+    },
+    "evidence": {
+      "authenticity": "Described on the page as a Senegalese superkanja by head chef Modou Diagne; braising beef, smoked fish, okra, palm oil and baking powder, matching the Gambian versions read. Chilli flakes instead of fresh hot pepper, no fermented locust bean or dried fish, and no real background on the dish.",
+      "precision": "Weights for beef (900g), smoked fish (200g), okra (900g), palm oil (250g) and tomato puree (20g); 2.5 L water in step 1; '2 large onions' without weight; 'large pan'; one sensory cue (onions softened), the rest of the method is time-only.",
+      "testing": "BBC Good Food is a publisher with a recipe test process; the page data gives no reasoning beyond noting that any smoked white fish works.",
+      "photos": "No step images in the structured data; WebFetch of the Middle East edition showed one main image.",
+      "efficiency": "Three clean steps, stated 30 min prep and 1 h 30 min cook is realistic.",
+      "access": "Smoked fish substitution given (smoked mackerel); palm oil has no substitute and may need an African grocer or online order."
+    },
+    "why": "It beat the Saveur soupoukandia because it keeps the beef and smoked fish that define the Gambian-style stew, while Saveur's is a mussel-and-shrimp version."
+  },
+  "runnerUp": {
+    "url": "https://www.saveur.com/article/Recipes/Senegal-Okra-Seafood-Stew",
+    "title": "Okra and Seafood Stew (Soupoukandia)",
+    "source": "Saveur",
+    "score": 54,
+    "scores": {
+      "authenticity": 13,
+      "precision": 19,
+      "testing": 9,
+      "photos": 2,
+      "efficiency": 8,
+      "access": 3
+    },
+    "evidence": {
+      "authenticity": "Senegalese regional version with palm oil, okra and Scotch bonnet, but seafood only, with fish sauce, and no mention of Gambia or superkanja.",
+      "precision": "12 cups stock, 4 cups okra, 6 tbsp palm oil, 6-quart saucepan; cues for each stage (okra very tender and stock reduced by a quarter, soup thickens and okra breaks down, mussels open).",
+      "testing": "Magazine recipe (May 2012 issue); no explanation of technique seen.",
+      "photos": "One finished-dish photo credited to Joseph De Leo.",
+      "efficiency": "Logical order; about 2 hours of mostly unattended simmering.",
+      "access": "Palm oil needed; fonio is optional with rice as the alternative."
+    },
+    "why": "Most precise recipe read, but it is the seafood Senegalese variant rather than the Gambian meat and smoked fish stew."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://www.bbcgoodfood.com/recipes/superkanja",
+      "source": "BBC Good Food (Modou Diagne)",
+      "score": 57
+    },
+    {
+      "url": "https://www.saveur.com/article/Recipes/Senegal-Okra-Seafood-Stew",
+      "source": "Saveur",
+      "score": 54
+    },
+    {
+      "url": "https://afrifoodnetwork.com/recipes/soup-stew-recipes/superkanja/",
+      "source": "African Food Network (Blessing Funmilayo)",
+      "score": 52,
+      "disqualified": "Ingredient amounts are identical to the Access Gambia recipe, so it appears to be a re-post of it with added commentary; author bio surname is inconsistent"
+    },
+    {
+      "url": "https://resourcepage.gambia.dk/superkanja.htm",
+      "source": "Gambia resource page (Kiki Touray)",
+      "score": 50
+    },
+    {
+      "url": "https://www.ciafoodies.com/soupou-kanja-seafood-and-okra-stew/",
+      "source": "CIA Foodies (Dr. Jessica B. Harris)",
+      "score": 50
+    },
+    {
+      "url": "https://www.accessgambia.com/information/superkanja-okra-stew.html",
+      "source": "Access Gambia",
+      "score": 47
+    },
+    {
+      "url": "https://www.nkenne.com/blog/soupou-kandja-recipe-wolof",
+      "source": "NKENNE (Chimdindu Ken-Anaukwu)",
+      "score": 44
+    },
+    {
+      "url": "https://app.samsungfood.com/recipes/10761145d56e1ec48afb670f64674a5f6d5",
+      "source": "Samsung Food (The Deaf Chef)",
+      "score": 41
+    },
+    {
+      "url": "https://dumplingsandmore.fr/en/post/senegalese-soupou-kandja-okra-sauce-with-fish-and-seafood/",
+      "source": "Dumplings And More",
+      "score": 41
+    },
+    {
+      "url": "https://www.chefspencil.com/wprm_print/57545",
+      "source": "Chef's Pencil Staff",
+      "score": 36
+    },
+    {
+      "url": "https://funtimesmagazine.com/recipes/gambia-superkanja/",
+      "source": "FunTimes Magazine",
+      "score": 35
+    },
+    {
+      "url": "https://afroflavorhub.com/soupou-kandja-recipe/",
+      "source": "Afro Flavor Hub",
+      "score": 33
+    },
+    {
+      "url": "https://foodandmeal.com/superkanja-gambian-okra-stew-6-simple-steps-to-cook",
+      "source": "Food And Meal",
+      "score": 30,
+      "disqualified": "Same amounts as the Access Gambia recipe, surrounded by templated or AI-looking text with off-topic passages"
+    },
+    {
+      "url": "https://www.my-gambia.com/mymagazine/traditional-dish-recipe-supa-kanja/",
+      "source": "My Gambia magazine",
+      "score": 25,
+      "disqualified": "No ingredient amounts"
+    },
+    {
+      "url": "https://www.creativephebe.com/the-blog/gambian-okra-soup",
+      "source": "Creative Phebe (Phebean Davies)",
+      "score": 25,
+      "disqualified": "Plant-based reinvention with mushrooms, lentils and nori; not the traditional dish"
+    }
+  ],
+  "searches": [
+    "sites: Superkanja",
+    "Superkanja recipe Gambian okra soup",
+    "supakanja Gambia traditional recipe palm oil okra smoked fish",
+    "soupou kandja recette sénégalaise gombo huile de palme",
+    "Gambian superkanja recipe step by step photos blog Gambian cook",
+    "\"superkanja\" OR \"supakanja\" recipe Immaculate Bites OR Chef Lola OR \"my Gambian mum\" okra stew palm oil",
+    "Saveur okra and seafood stew soupoukandia Senegal Gambia superkanja recipe",
+    "Gambian okra stew \"super kanja\" homemade recipe with pictures Gambian food blogger",
+    "supakanja recipe jute leaves locust beans bitter tomato Gambian kitchen blog how to cook",
+    "soupou kanja recipe Pierre Thiam OR Senegalese food blog step by step photos okra palm oil stew",
+    "sites: soupou kanja"
+  ],
+  "notes": "No recipe reached 60; the gap is mainly missing process photos, doneness cues and technique explanation. The BBC Good Food recipe (57) is a close miss and is cookable if a recipe is wanted anyway; judge doneness by okra broken down and palm oil rising to the top (cue taken from the Kiki Touray version). Wikibooks pages (HTTP 429) and the OneIndia page (HTTP 410) did not load, and the Congo Cookbook page returned no recipe text, so none of those were scored.",
+  "verification": {
+    "state": "pass",
+    "checkedAt": "2026-11-30T17:00:55.354Z",
+    "winner": {
+      "state": "pass",
+      "status": 200,
+      "name": "Superkanja"
+    },
+    "runnerUp": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    }
+  }
+}

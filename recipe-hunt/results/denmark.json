@@ -1,0 +1,193 @@
+{
+  "id": "denmark",
+  "country": "Denmark",
+  "dish": "Smorrebrod",
+  "aliases": [
+    "Smørrebrød",
+    "Danish open-faced sandwiches",
+    "Danish open sandwiches"
+  ],
+  "status": "found",
+  "winner": {
+    "url": "https://trinehahnemann.substack.com/p/smrrebrd-the-danish-lunch",
+    "title": "Smørrebrød – The Danish Lunch",
+    "source": "Trine Hahnemann (Danish cookbook author, 'Open Sandwiches'), Substack",
+    "score": 68,
+    "scores": {
+      "authenticity": 24,
+      "precision": 15,
+      "testing": 14,
+      "photos": 3,
+      "efficiency": 8,
+      "access": 4
+    },
+    "evidence": {
+      "authenticity": "Danish author of a smorrebrod book; gives the history (lunch tradition, 1880s elaboration, smorrebrodsjomfru training, shops), eating order, forbidden pairings, salted butter on thin rye. Several recipes are classic (fiskefrikadeller with remoulade, egg, potato); others are her modern vegetable versions (celeriac, tomato, ricotta salad).",
+      "precision": "Grams and ml for fish cakes, pickled cucumber and mayonnaise; counts per 4 slices for toppings; oven 200C fan. Cues are thin: fish cakes 4-6 min per side with no doneness cue, celeriac 1 hour with no cue; mayo until thick. Some method items (capers, preserved lemon, smoked salt) are missing from the ingredient lists.",
+      "testing": "Explains the reasoning: why and when to butter, at least three of five flavours, soft against crunchy, fatty meat with sweet-and-sour, lean meat with a fatty topping. No stated test process or troubleshooting.",
+      "photos": "Many photos credited to Columbus Leth, apparently of finished sandwiches; no stage photos found in the page text (images could not be viewed).",
+      "efficiency": "Short methods; sweet-and-sour cucumber and mayonnaise are make-ahead and reusable.",
+      "access": "Mostly US grocery items. Lovage has a celery-leaf or parsley alternative; no substitute given for good Danish rye bread; remoulade is described only as pickles mixed with mayonnaise."
+    },
+    "why": "It covers the dish as a whole (rules, reasoning and several weighted toppings from a Danish authority), narrowly ahead of Adam Aamann's single shrimp-and-egg sandwich, which is tighter on assembly but explains nothing."
+  },
+  "runnerUp": {
+    "url": "https://www.saveur.com/shrimp-egg-dill-smorrebrod-recipe",
+    "title": "Shrimp, Egg, and Dill Smorrebrod",
+    "source": "Saveur (Adam Aamann-Christensen)",
+    "score": 65,
+    "scores": {
+      "authenticity": 23,
+      "precision": 18,
+      "testing": 9,
+      "photos": 2,
+      "efficiency": 8,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "By Adam Aamann, a Copenhagen smorrebrod chef; classic egg-and-shrimp on rye with dill mayonnaise and rye crumbs.",
+      "precision": "1/4-inch bread, 3 large eggs, 20-25 shrimp, spoon measures per slice, 300F oven; crumb cue 'crunchy and has fully dried out'; eggs 6-8 min with no yolk cue. Three eggs may run short for 5-6 slices on each of 4 pieces.",
+      "testing": "Magazine recipe with little reasoning on the recipe page; the companion Saveur how-to article explains the general rules.",
+      "photos": "Finished-dish images only.",
+      "efficiency": "40 minutes stated; the crumbs bake while the eggs and mayonnaise are prepared.",
+      "access": "Everything at a US grocery."
+    },
+    "why": "Best single-sandwich recipe from a chef authority, but limited reasoning and no process photos."
+  },
+  "companions": [
+    {
+      "part": "rugbrod (the rye bread base)",
+      "url": "https://skandibaking.com/rugbrod-danish-rye-bread/",
+      "title": "Rugbrød (Danish Rye bread)",
+      "source": "Skandibaking (Danish-American sisters)",
+      "score": 75,
+      "why": "Weighted ingredients, 12 step images and a 210F internal-temperature cue; it is a faster yeasted yogurt version rather than a true sourdough.",
+      "check": "pass"
+    },
+    {
+      "part": "rugbrod (starter-based alternative)",
+      "url": "https://cooking.nytimes.com/recipes/1018537-nordic-whole-grain-rye-bread",
+      "title": "Nordic Whole-Grain Rye Bread",
+      "source": "NYT Cooking (Julia Moskin, adapted with Claus Meyer)",
+      "score": 69,
+      "why": "More traditional two-day starter method from a Danish authority, with gram weights and a batter-consistency test, but no step images in the recipe data.",
+      "check": "warn"
+    },
+    {
+      "part": "roast beef smorrebrod with remoulade, pickled cucumber and crispy onions",
+      "url": "https://foodandtravel.com/food/recipes/beef-smørrebrød-two-ways",
+      "title": "Beef smørrebrød - two ways",
+      "source": "Food and Travel (Trine Hahnemann)",
+      "score": 61,
+      "why": "Fills the classic meat sandwich the winner lacks, with weighted from-scratch condiments.",
+      "check": "warn"
+    }
+  ],
+  "candidates": [
+    {
+      "url": "https://trinehahnemann.substack.com/p/smrrebrd-the-danish-lunch",
+      "source": "Trine Hahnemann",
+      "score": 68
+    },
+    {
+      "url": "https://www.saveur.com/shrimp-egg-dill-smorrebrod-recipe",
+      "source": "Saveur (Adam Aamann-Christensen)",
+      "score": 65
+    },
+    {
+      "url": "https://honestcooking.com/smorrebrod-beef-tartare-with-tarragon-and-crispy-potato-by-adam-aamann",
+      "source": "Honest Cooking (Adam Aamann)",
+      "score": 63
+    },
+    {
+      "url": "https://www.seriouseats.com/pickled-herring-smorrebrod-danish-sandwich-recipe",
+      "source": "Serious Eats (Emilia Morano-Williams)",
+      "score": 62
+    },
+    {
+      "url": "https://foodandtravel.com/food/recipes/beef-smørrebrød-two-ways",
+      "source": "Food and Travel (Trine Hahnemann)",
+      "score": 61
+    },
+    {
+      "url": "https://letters.cookingisfun.ie/?p=3193",
+      "source": "Darina Allen, Saturday Letter (credited reprint of Hahnemann recipes)",
+      "score": 59
+    },
+    {
+      "url": "https://kvalifood.com/posts/smorrebrod-with-roastbeef-remoulade-and-crispy-onions/",
+      "source": "Kvalifood",
+      "score": 57
+    },
+    {
+      "url": "https://kvalifood.com/posts/smorrebrod-with-stjerneskud-steamed-and-breaded-plaice/",
+      "source": "Kvalifood",
+      "score": 56
+    },
+    {
+      "url": "https://skandibaking.com/smorrebrod-danish-open-faced-sandwiches/",
+      "source": "Skandibaking",
+      "score": 52
+    },
+    {
+      "url": "https://true-north-kitchen.com/roast-beef-smorrebrod-with-danish-remoulade-and-crispy-shallots/",
+      "source": "True North Kitchen",
+      "score": 52
+    },
+    {
+      "url": "https://true-north-kitchen.com/the-basics-of-smorrebrod/",
+      "source": "True North Kitchen",
+      "score": 49
+    },
+    {
+      "url": "https://carolinescooking.com/danish-smorrebrod",
+      "source": "Caroline's Cooking",
+      "score": 49
+    },
+    {
+      "url": "https://www.sbs.com.au/food/recipes/open-rye-sandwiches-smorrebrod",
+      "source": "SBS Food (Angela Nahas)",
+      "score": 49
+    },
+    {
+      "url": "https://www.manusmenu.com/wprm_print/smorrebrod-recipe",
+      "source": "Manu's Menu (Manuela Zangara)",
+      "score": 47
+    },
+    {
+      "url": "https://www.bbcgoodfood.com/recipes/radish-smorrebrod",
+      "source": "BBC Good Food (Miriam Nice)",
+      "score": 39
+    }
+  ],
+  "searches": [
+    "sites: Smorrebrod",
+    "sites: Danish open-faced sandwich",
+    "sites: rugbrod Danish rye bread",
+    "smorrebrod recipe Danish open-faced sandwiches traditional",
+    "smørrebrød opskrift klassisk rugbrød",
+    "Nordic Food Living smorrebrod recipe Danish author step by step photos",
+    "\"smørrebrød\" recipe Danish chef rye bread roast beef remoulade fried onions \"smørrebrød\" homemade remoulade",
+    "Danish smørrebrød \"stjerneskud\" OR \"dyrlægens natmad\" recipe English step by step photos Danish blogger",
+    "Nordic cookbook author smørrebrød recipe Trine Hahnemann OR Brontë Aurell OR Magnus Nilsson smørrebrød roast beef herring eggs",
+    "Trine Hahnemann roast beef smørrebrød remoulade pickled cucumber horseradish crispy onions recipe",
+    "madensverden smørrebrød med roastbeef OR æg og rejer opskrift trin for trin",
+    "Great British Chefs OR Guardian smørrebrød recipe Danish chef cured herring egg beef tartare weights grams"
+  ],
+  "notes": "Smorrebrod is a family of sandwiches, so no single recipe covers it and no candidate scored high: none had process photos of assembly. The winner is a multi-recipe Substack post (no Recipe structured data; read with WebFetch; full text appeared visible without a paywall). For the classics, pair it with the Food and Travel roast beef (Hahnemann) or the Serious Eats pickled herring. A Guardian summer smorrebrod by Hahnemann seen via inkl was cut off by a sign-up wall and was not scored.",
+  "verification": {
+    "state": "warn",
+    "reason": "page loads but has no Recipe structured data",
+    "checkedAt": "2026-11-30T16:05:21.990Z",
+    "winner": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    },
+    "runnerUp": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    }
+  }
+}
