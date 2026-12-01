@@ -82,10 +82,16 @@ jobs:
 
       - uses: actions/configure-pages@v5
 
+      # Artifacts from earlier attempts stay attached to the run, and
+      # deploy-pages fails if two share a name. Naming each upload after its
+      # attempt keeps "Re-run failed jobs" working.
       - uses: actions/upload-pages-artifact@v3
         with:
+          name: github-pages-${{ github.run_attempt }}
           path: site
 
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
