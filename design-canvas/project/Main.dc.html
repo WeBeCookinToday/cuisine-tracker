@@ -1,0 +1,750 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Cooking tracker</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Archivo+Black&family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&family=Fraunces:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&family=Source+Sans+3:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>
+body{margin:0}
+a{color:inherit}a:hover{color:inherit}
+</style>
+</helmet>
+<div style="width: 390px; box-sizing: border-box; display: flex; flex-direction: column; font-family: var(--fb); font-size: var(--body); line-height: 1.5; color: var(--bgink); background: var(--bg); {{ rootStyle }}">
+
+  <!-- ───────────── NAVBAR ───────────── -->
+  <sc-if value="{{ show.nav }}" hint-placeholder-val="{{ true }}">
+    <div style="display: flex; flex-direction: column">
+      <sc-if value="{{ fx.stripe }}" hint-placeholder-val="{{ false }}">
+        <div aria-hidden="true" style="height: 6px; background: repeating-linear-gradient(90deg, var(--acc) 0 40px, var(--cok) 40px 80px, var(--bgink) 80px 96px)"></div>
+      </sc-if>
+
+      <sc-if value="{{ nav.large }}" hint-placeholder-val="{{ true }}">
+        <header style="padding: calc(22px * var(--d)) var(--pad) calc(6px * var(--d)); display: flex; flex-direction: column; gap: 10px">
+          <h1 style="margin: 0; font-family: var(--fh); font-weight: var(--hw); font-size: calc(32px * var(--hs)); line-height: 1.08; letter-spacing: -0.01em">Justin's Global Cooking Tracker</h1>
+          <p style="margin: 0; color: var(--bgmute); font-size: calc(var(--body) - 1px)">One iconic dish per country · no repeats</p>
+          <div style="display: flex; align-items: center; gap: 12px">
+            <div style="flex: 1; height: 8px; border-radius: 99px; background: var(--track); overflow: hidden"><div style="width: 17%; height: 100%; background: var(--accbar)"></div></div>
+            <span style="font-weight: 700; font-size: 14px; white-space: nowrap">35 / 206 cooked</span>
+          </div>
+        </header>
+      </sc-if>
+
+      <sc-if value="{{ nav.compact }}" hint-placeholder-val="{{ false }}">
+        <header style="padding: 10px var(--pad); display: flex; align-items: center; gap: 10px; background: var(--card); color: var(--ink); border-bottom: var(--bd)">
+          <span aria-hidden="true" style="width: 36px; height: 36px; flex: none; border-radius: var(--rs); background: var(--acc); color: var(--onacc); display: flex; align-items: center; justify-content: center; font-family: var(--fh); font-weight: var(--hw); font-size: 18px">J</span>
+          <h1 style="margin: 0; flex: 1; min-width: 0; font-family: var(--fh); font-weight: var(--hw); font-size: calc(17px * var(--hs)); line-height: 1.15">Justin's Cooking Tracker</h1>
+          <span style="font-weight: 700; font-size: 13px; padding: 5px 10px; border-radius: 99px; background: var(--alt); white-space: nowrap">35/206</span>
+          <button type="button" onClick="{{ focusSearch }}" aria-label="Show search" style="width: 44px; height: 44px; flex: none; border: 0; background: transparent; color: var(--ink); display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg>
+          </button>
+        </header>
+      </sc-if>
+
+      <sc-if value="{{ nav.centered }}" hint-placeholder-val="{{ false }}">
+        <header style="padding: calc(20px * var(--d)) var(--pad) calc(8px * var(--d)); display: flex; flex-direction: column; align-items: center; text-align: center; gap: 8px">
+          <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--bgmute)">35 of 206 countries</span>
+          <h1 style="margin: 0; font-family: var(--fh); font-weight: var(--hw); font-size: calc(30px * var(--hs)); line-height: 1.12">Justin's Global<br>Cooking Tracker</h1>
+          <div aria-hidden="true" style="display: flex; align-items: center; gap: 10px; width: 100%">
+            <span style="flex: 1; height: 1px; background: var(--bgline)"></span>
+            <span style="width: 8px; height: 8px; transform: rotate(45deg); background: var(--accbar)"></span>
+            <span style="flex: 1; height: 1px; background: var(--bgline)"></span>
+          </div>
+        </header>
+      </sc-if>
+
+      <sc-if value="{{ nav.bottom }}" hint-placeholder-val="{{ false }}">
+        <header style="padding: calc(18px * var(--d)) var(--pad) calc(4px * var(--d)); display: flex; align-items: center; justify-content: space-between; gap: 12px">
+          <h1 style="margin: 0; font-family: var(--fh); font-weight: var(--hw); font-size: calc(23px * var(--hs)); line-height: 1.12">Justin's Global<br>Cooking Tracker</h1>
+          <span style="flex: none; width: 58px; height: 58px; border-radius: 50%; border: 4px solid var(--accbar); display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 18px">35</span>
+        </header>
+      </sc-if>
+    </div>
+  </sc-if>
+
+  <!-- ───────────── HOME ───────────── -->
+  <sc-if value="{{ show.home }}" hint-placeholder-val="{{ true }}">
+    <main style="display: flex; flex-direction: column; gap: calc(26px * var(--d)); padding: calc(14px * var(--d)) var(--pad) calc(28px * var(--d))">
+
+      <sc-if value="{{ show.hero }}" hint-placeholder-val="{{ true }}">
+        <div style="position: relative">
+
+          <sc-if value="{{ hero.map }}" hint-placeholder-val="{{ true }}">
+            <section aria-label="World map" style="background: var(--card); color: var(--ink); border: var(--bd); border-radius: var(--r); box-shadow: var(--sh); padding: calc(16px * var(--d)) 14px; display: flex; flex-direction: column; gap: 12px">
+              <div role="img" aria-label="Dot map of the world with cooked countries highlighted" style="display: grid; grid-template-columns: repeat(36, minmax(0, 1fr)); gap: 2px">
+                <sc-for list="{{ dots }}" as="dot" hint-placeholder-count="36">
+                  <span style="aspect-ratio: 1; border-radius: var(--dotr); background: {{ dot.c }}"></span>
+                </sc-for>
+              </div>
+              <div style="display: flex; justify-content: center; gap: 22px; font-size: 13px; font-weight: 600">
+                <span style="display: flex; align-items: center; gap: 7px"><span style="width: 14px; height: 14px; border-radius: var(--dotr); background: var(--cok)"></span>Cooked</span>
+                <span style="display: flex; align-items: center; gap: 7px"><span style="width: 14px; height: 14px; border-radius: var(--dotr); background: var(--land)"></span>On the list</span>
+              </div>
+            </section>
+          </sc-if>
+
+          <sc-if value="{{ hero.number }}" hint-placeholder-val="{{ false }}">
+            <section style="background: var(--card); color: var(--ink); border: var(--bd); border-radius: var(--r); box-shadow: var(--sh); padding: calc(22px * var(--d)) 20px; display: flex; flex-direction: column; gap: 14px">
+              <div style="display: flex; align-items: flex-end; gap: 10px">
+                <span style="font-family: var(--fh); font-weight: var(--hw); font-size: calc(104px * var(--hs)); line-height: 0.85; color: var(--acctext)">35</span>
+                <span style="font-weight: 600; line-height: 1.25; padding-bottom: 4px">of 206<br>countries cooked</span>
+              </div>
+              <div style="height: 14px; border-radius: 99px; background: var(--alt); overflow: hidden"><div style="width: 17%; height: 100%; background: var(--accbar)"></div></div>
+              <p style="margin: 0; color: var(--mute)">171 dishes to go. Latest: Swedish Meatballs on Nov 22.</p>
+              <button type="button" onClick="{{ openNext }}" style="{{ primary }}">Cook the next one</button>
+            </section>
+          </sc-if>
+
+          <sc-if value="{{ hero.ring }}" hint-placeholder-val="{{ false }}">
+            <section style="background: var(--card); color: var(--ink); border: var(--bd); border-radius: var(--r); box-shadow: var(--sh); padding: calc(20px * var(--d)) 18px; display: flex; align-items: center; gap: 18px">
+              <div style="position: relative; width: 148px; height: 148px; flex: none">
+                <svg width="148" height="148" viewBox="0 0 120 120" role="img" aria-label="17 percent complete">
+                  <circle cx="60" cy="60" r="50" fill="none" stroke-width="13" style="stroke: var(--alt)"></circle>
+                  <circle cx="60" cy="60" r="50" fill="none" stroke-width="13" stroke-linecap="round" stroke-dasharray="53.4 314.2" transform="rotate(-90 60 60)" style="stroke: var(--accbar)"></circle>
+                </svg>
+                <div style="position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center">
+                  <span style="font-family: var(--fh); font-weight: var(--hw); font-size: calc(34px * var(--hs)); line-height: 1">17%</span>
+                  <span style="font-size: 12px; color: var(--mute)">of the world</span>
+                </div>
+              </div>
+              <dl style="margin: 0; display: flex; flex-direction: column; gap: 12px">
+                <div><dt style="font-size: 12px; color: var(--mute)">Cooked</dt><dd style="margin: 0; font-weight: 700; font-size: 20px">35</dd></div>
+                <div><dt style="font-size: 12px; color: var(--mute)">To go</dt><dd style="margin: 0; font-weight: 700; font-size: 20px">171</dd></div>
+                <div><dt style="font-size: 12px; color: var(--mute)">Latest</dt><dd style="margin: 0; font-weight: 700">Sweden</dd></div>
+              </dl>
+            </section>
+          </sc-if>
+
+          <sc-if value="{{ hero.latest }}" hint-placeholder-val="{{ false }}">
+            <button type="button" onClick="{{ latest.open }}" style="width: 100%; padding: 0; text-align: left; font: inherit; cursor: pointer; background: var(--card); color: var(--ink); border: var(--bd); border-radius: var(--r); box-shadow: var(--sh); overflow: hidden; display: flex; flex-direction: column">
+              <span style="display: block; position: relative; width: 100%; aspect-ratio: 4 / 3; filter: var(--imgfilter)">
+                <sc-if value="{{ imgFlag }}" hint-placeholder-val="{{ false }}"><img src="{{ latest.flag }}" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></sc-if>
+                <sc-if value="{{ imgPlate }}" hint-placeholder-val="{{ true }}">
+                  <svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%"><rect width="100" height="100" fill="{{ latest.t }}"></rect><circle cx="52" cy="53" r="39" fill="#000" opacity="0.18"></circle><circle cx="50" cy="50" r="39" fill="{{ latest.p }}"></circle><circle cx="50" cy="50" r="31" fill="none" stroke="#000" stroke-width="0.6" opacity="0.15"></circle><ellipse cx="42" cy="44" rx="17" ry="14" fill="{{ latest.a }}"></ellipse><circle cx="62" cy="55" r="13" fill="{{ latest.b }}"></circle><circle cx="44" cy="64" r="9" fill="{{ latest.c }}"></circle><circle cx="36" cy="40" r="4" fill="{{ latest.c }}"></circle><circle cx="60" cy="36" r="5" fill="{{ latest.a }}"></circle><circle cx="64" cy="53" r="3" fill="{{ latest.a }}"></circle></svg>
+                </sc-if>
+                <span aria-hidden="true" style="position: absolute; inset: 0; background: var(--acc); opacity: var(--duo); mix-blend-mode: multiply"></span>
+              </span>
+              <span style="display: flex; flex-direction: column; gap: 4px; padding: calc(14px * var(--d)) 16px">
+                <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--acctext)">Just cooked · Sweden</span>
+                <span style="font-family: var(--fh); font-weight: var(--hw); font-size: calc(26px * var(--hs)); line-height: 1.15">Swedish Meatballs</span>
+                <span style="font-size: 13px; color: var(--mute)">Nov 22, 2026 · 35 of 206 countries</span>
+              </span>
+            </button>
+          </sc-if>
+
+          <sc-if value="{{ hero.bars }}" hint-placeholder-val="{{ false }}">
+            <section style="background: var(--card); color: var(--ink); border: var(--bd); border-radius: var(--r); box-shadow: var(--sh); padding: calc(18px * var(--d)) 18px; display: flex; flex-direction: column; gap: calc(12px * var(--d))">
+              <h2 style="margin: 0; font-family: var(--fh); font-weight: var(--hw); font-size: calc(20px * var(--hs))">Progress by region</h2>
+              <sc-for list="{{ regions }}" as="g" hint-placeholder-count="7">
+                <div style="display: grid; grid-template-columns: 108px minmax(0, 1fr) 46px; align-items: center; gap: 10px; font-size: 13px">
+                  <span style="font-weight: 600">{{ g.label }}</span>
+                  <span style="height: 10px; border-radius: 99px; background: var(--alt); overflow: hidden"><span style="display: block; height: 100%; width: {{ g.pct }}; background: var(--accbar)"></span></span>
+                  <span style="text-align: right; color: var(--mute)">{{ g.count }}</span>
+                </div>
+              </sc-for>
+            </section>
+          </sc-if>
+
+          <sc-if value="{{ fx.stamp }}" hint-placeholder-val="{{ false }}">
+            <div aria-hidden="true" style="position: absolute; top: -18px; right: -6px; width: 82px; height: 82px; border-radius: 50%; background: var(--card); color: var(--acctext); border: 3px double currentColor; transform: rotate(-12deg); display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1.05; pointer-events: none">
+              <span style="font-family: var(--fh); font-weight: var(--hw); font-size: 28px">35</span>
+              <span style="font-size: 9px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase">Cooked</span>
+            </div>
+          </sc-if>
+        </div>
+      </sc-if>
+
+      <sc-if value="{{ show.tools }}" hint-placeholder-val="{{ true }}">
+        <div style="display: flex; flex-direction: column; gap: calc(12px * var(--d))">
+          <label style="display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 14px; background: var(--card); color: var(--mute); border: var(--bd); border-radius: var(--rs); box-shadow: var(--shs)">
+            <sc-if value="{{ ic.show }}" hint-placeholder-val="{{ true }}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" aria-hidden="true" style="stroke-width: var(--sw)"><circle cx="11" cy="11" r="7" style="fill: var(--icfill)"></circle><path d="M20 20l-4-4"></path></svg></sc-if>
+            <input type="search" ref="{{ searchRef }}" value="{{ query }}" onChange="{{ onQuery }}" aria-label="Search countries or dishes" placeholder="Search countries or dishes…" style="flex: 1; min-width: 0; border: 0; outline-offset: 4px; background: transparent; color: var(--ink); font: inherit">
+          </label>
+          <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap">
+            <div role="group" aria-label="Filter dishes" style="display: flex; {{ filterWrap }}">
+              <sc-for list="{{ filterItems }}" as="f" hint-placeholder-count="3">
+                <button type="button" onClick="{{ f.pick }}" aria-pressed="{{ f.on }}" style="min-height: 44px; padding: 0 14px; cursor: pointer; font: 600 14px var(--fb); white-space: nowrap; {{ f.css }}">{{ f.label }}</button>
+              </sc-for>
+            </div>
+            <button type="button" onClick="{{ toggleAll }}" style="{{ secondary }}">{{ collapseLabel }}</button>
+          </div>
+        </div>
+      </sc-if>
+
+      <sc-if value="{{ show.cards }}" hint-placeholder-val="{{ true }}">
+        <div style="display: flex; flex-direction: column; gap: calc(30px * var(--d))">
+          <sc-for list="{{ sections }}" as="sec" hint-placeholder-count="2">
+            <section style="display: flex; flex-direction: column; gap: calc(14px * var(--d))">
+              <button type="button" onClick="{{ sec.toggle }}" aria-expanded="{{ sec.open }}" style="display: flex; align-items: flex-end; gap: 10px; width: 100%; min-height: 44px; padding: 0; border: 0; background: transparent; color: inherit; font: inherit; text-align: left; cursor: pointer">
+                <span style="flex: 1; display: flex; flex-direction: column; align-items: flex-start; gap: 3px">
+                  <sc-if value="{{ fx.numbered }}" hint-placeholder-val="{{ false }}"><span style="font-size: 11px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--bgmute)">{{ sec.eyebrow }}</span></sc-if>
+                  <span role="heading" aria-level="2" style="font-family: var(--fh); font-weight: var(--hw); font-size: calc(22px * var(--hs)); line-height: 1.15">{{ sec.title }}</span>
+                  <sc-if value="{{ fx.underline }}" hint-placeholder-val="{{ false }}"><span aria-hidden="true" style="width: 44px; height: 5px; border-radius: 99px; background: var(--accbar)"></span></sc-if>
+                </span>
+                <span style="font-size: 13px; font-weight: 600; color: var(--bgmute); white-space: nowrap">{{ sec.meta }}</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="transform: {{ sec.turn }}"><path d="M6 9l6 6 6-6"></path></svg>
+              </button>
+              <sc-if value="{{ fx.rule }}" hint-placeholder-val="{{ false }}"><div aria-hidden="true" style="height: 1px; background: var(--bgline); margin-top: -8px"></div></sc-if>
+              <sc-if value="{{ sec.open }}" hint-placeholder-val="{{ true }}">
+                <div style="{{ gridStyle }}">
+                  <sc-for list="{{ sec.items }}" as="d" hint-placeholder-count="4">
+                    <button type="button" onClick="{{ d.open }}" style="position: relative; display: flex; padding: 0; min-width: 0; text-align: left; font: inherit; cursor: pointer; color: var(--ink); {{ d.cardCss }}">
+                      <span style="display: block; position: relative; flex: none; overflow: hidden; {{ d.mediaCss }}">
+                        <span style="position: absolute; inset: 0; filter: var(--imgfilter)">
+                          <sc-if value="{{ imgFlag }}" hint-placeholder-val="{{ false }}"><img src="{{ d.flag }}" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></sc-if>
+                          <sc-if value="{{ imgPlate }}" hint-placeholder-val="{{ true }}">
+                            <svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%"><rect width="100" height="100" fill="{{ d.t }}"></rect><g transform="{{ d.rot }}"><circle cx="52" cy="53" r="39" fill="#000" opacity="0.18"></circle><circle cx="50" cy="50" r="39" fill="{{ d.p }}"></circle><circle cx="50" cy="50" r="31" fill="none" stroke="#000" stroke-width="0.6" opacity="0.15"></circle><ellipse cx="42" cy="44" rx="17" ry="14" fill="{{ d.a }}"></ellipse><circle cx="62" cy="55" r="13" fill="{{ d.b }}"></circle><circle cx="44" cy="64" r="9" fill="{{ d.c }}"></circle><circle cx="36" cy="40" r="4" fill="{{ d.c }}"></circle><circle cx="60" cy="36" r="5" fill="{{ d.a }}"></circle><circle cx="64" cy="53" r="3" fill="{{ d.a }}"></circle></g></svg>
+                          </sc-if>
+                        </span>
+                        <span aria-hidden="true" style="position: absolute; inset: 0; background: var(--acc); opacity: var(--duo); mix-blend-mode: multiply"></span>
+                        <sc-if value="{{ d.todo }}" hint-placeholder-val="{{ false }}"><span aria-hidden="true" style="position: absolute; inset: 0; background: var(--card); opacity: 0.45"></span></sc-if>
+                      </span>
+                      <span style="display: flex; flex-direction: column; gap: 3px; min-width: 0; {{ d.textCss }}">
+                        <span style="display: flex; align-items: center; gap: 6px; font-size: 11px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: {{ d.subColor }}"><img src="{{ d.flag }}" alt="" style="width: 18px; height: 12px; object-fit: cover; border-radius: 2px; flex: none">{{ d.country }}</span>
+                        <span style="font-family: var(--fh); font-weight: var(--hw); font-size: calc({{ d.titlePx }} * var(--hs)); line-height: 1.2">{{ d.dish }}</span>
+                        <sc-if value="{{ d.rated }}" hint-placeholder-val="{{ true }}">
+                          <span style="display: flex; align-items: center; gap: 2px">
+                            <sc-if value="{{ rate.stars }}" hint-placeholder-val="{{ true }}">
+                              <span role="img" aria-label="{{ d.ratingLabel }}" style="display: flex; gap: 1px"><sc-for list="{{ d.stars }}" as="st" hint-placeholder-count="5"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5-5.9-3.2-5.9 3.2 1.2-6.5L2.5 9.4l6.6-.9z" fill="{{ st.fill }}" stroke="{{ st.line }}" stroke-width="1.6" stroke-linejoin="round"></path></svg></sc-for></span>
+                            </sc-if>
+                            <sc-if value="{{ rate.dots }}" hint-placeholder-val="{{ false }}">
+                              <span role="img" aria-label="{{ d.ratingLabel }}" style="display: flex; gap: 4px; padding: 3px 0"><sc-for list="{{ d.stars }}" as="st" hint-placeholder-count="5"><span style="width: 9px; height: 9px; border-radius: 50%; box-sizing: border-box; border: 1.5px solid {{ st.line }}; background: {{ st.fill }}"></span></sc-for></span>
+                            </sc-if>
+                            <sc-if value="{{ rate.number }}" hint-placeholder-val="{{ false }}"><span style="font-weight: 700; font-size: 13px">{{ d.rating }} / 5</span></sc-if>
+                          </span>
+                        </sc-if>
+                        <span style="font-size: 12px; color: {{ d.subColor }}">{{ d.status }}</span>
+                      </span>
+                      <sc-if value="{{ d.cooked }}" hint-placeholder-val="{{ true }}">
+                        <span aria-hidden="true" style="position: absolute; top: 8px; right: 8px; width: 26px; height: 26px; border-radius: 50%; background: var(--cok); color: var(--oncok); display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 6px rgba(0,0,0,0.3)"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"></path></svg></span>
+                      </sc-if>
+                    </button>
+                  </sc-for>
+                </div>
+              </sc-if>
+            </section>
+          </sc-for>
+          <sc-if value="{{ empty }}" hint-placeholder-val="{{ false }}"><p style="margin: 0; text-align: center; color: var(--bgmute); padding: 30px 0">No dishes match. Try another search or filter.</p></sc-if>
+        </div>
+      </sc-if>
+
+      <sc-if value="{{ show.buttons }}" hint-placeholder-val="{{ false }}">
+        <div style="display: flex; flex-direction: column; gap: 14px; background: var(--card); color: var(--ink); border: var(--bd); border-radius: var(--r); padding: 16px">
+          <div style="display: flex; gap: 12px; flex-wrap: wrap; align-items: center">
+            <button type="button" style="{{ primary }}">Primary button</button>
+            <button type="button" style="{{ secondary }}">Secondary</button>
+          </div>
+          <div role="group" aria-label="Filter sample" style="display: flex; align-self: flex-start; {{ filterWrap }}">
+            <sc-for list="{{ filterItems }}" as="f" hint-placeholder-count="3">
+              <button type="button" onClick="{{ f.pick }}" aria-pressed="{{ f.on }}" style="min-height: 44px; padding: 0 14px; cursor: pointer; font: 600 14px var(--fb); {{ f.css }}">{{ f.label }}</button>
+            </sc-for>
+          </div>
+        </div>
+      </sc-if>
+
+      <sc-if value="{{ show.cta }}" hint-placeholder-val="{{ true }}">
+        <div>
+          <sc-if value="{{ cta.banner }}" hint-placeholder-val="{{ true }}">
+            <section style="background: var(--acc); color: var(--onacc); border-radius: var(--r); border: var(--bd); box-shadow: var(--sh); padding: calc(22px * var(--d)) 20px; display: flex; flex-direction: column; gap: 10px">
+              <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase">Next up · {{ next.country }}</span>
+              <h2 style="margin: 0; font-family: var(--fh); font-weight: var(--hw); font-size: calc(30px * var(--hs)); line-height: 1.1">{{ next.dish }}</h2>
+              <p style="margin: 0">{{ next.time }}</p>
+              <div style="display: flex; gap: 10px; flex-wrap: wrap; padding-top: 6px">
+                <button type="button" onClick="{{ openNext }}" style="min-height: 48px; padding: 0 20px; cursor: pointer; font: 700 15px var(--fb); background: var(--onacc); color: var(--acc); border: 0; border-radius: var(--brad)">See the recipe</button>
+                <button type="button" onClick="{{ shuffle }}" style="min-height: 48px; padding: 0 18px; cursor: pointer; font: 600 15px var(--fb); background: transparent; color: var(--onacc); border: 2px solid currentColor; border-radius: var(--brad)">Surprise me</button>
+              </div>
+            </section>
+          </sc-if>
+
+          <sc-if value="{{ cta.card }}" hint-placeholder-val="{{ false }}">
+            <section style="background: var(--card); color: var(--ink); border-radius: var(--r); border: var(--bd); box-shadow: var(--sh); padding: calc(16px * var(--d)); display: flex; flex-direction: column; gap: 14px">
+              <div style="display: flex; align-items: center; gap: 14px">
+                <img src="{{ next.flag }}" alt="" style="width: 92px; height: 64px; object-fit: cover; border-radius: var(--rs); border: 1px solid var(--line)">
+                <div style="min-width: 0">
+                  <div style="font-size: 12px; font-weight: 600; color: var(--mute)">Next up · {{ next.country }}</div>
+                  <h2 style="margin: 0; font-family: var(--fh); font-weight: var(--hw); font-size: calc(22px * var(--hs)); line-height: 1.15">{{ next.dish }}</h2>
+                  <div style="font-size: 13px; color: var(--mute)">{{ next.time }}</div>
+                </div>
+              </div>
+              <div style="display: flex; gap: 10px; flex-wrap: wrap">
+                <button type="button" onClick="{{ openNext }}" style="{{ primary }}; flex: 1">See the recipe</button>
+                <button type="button" onClick="{{ shuffle }}" style="{{ secondary }}">Surprise me</button>
+              </div>
+            </section>
+          </sc-if>
+
+          <sc-if value="{{ cta.bar }}" hint-placeholder-val="{{ false }}">
+            <section style="background: var(--ink); color: var(--card); border-radius: 99px; box-shadow: var(--sh); padding: 8px 8px 8px 20px; display: flex; align-items: center; gap: 10px">
+              <div style="flex: 1; min-width: 0; line-height: 1.25">
+                <div style="font-size: 11px">Next up · {{ next.country }}</div>
+                <div style="font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{ next.dish }}</div>
+              </div>
+              <button type="button" onClick="{{ shuffle }}" aria-label="Pick a different dish" style="width: 44px; height: 44px; flex: none; border-radius: 50%; border: 1.5px solid currentColor; background: transparent; color: inherit; cursor: pointer; display: flex; align-items: center; justify-content: center; padding: 0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h4l10 10h4M3 17h4l3-3M14 10l3-3h4M18 4l3 3-3 3M18 14l3 3-3 3"></path></svg></button>
+              <button type="button" onClick="{{ openNext }}" style="min-height: 44px; flex: none; padding: 0 18px; cursor: pointer; font: 700 14px var(--fb); background: var(--acc); color: var(--onacc); border: 0; border-radius: 99px">Cook it</button>
+            </section>
+          </sc-if>
+
+          <sc-if value="{{ cta.quiet }}" hint-placeholder-val="{{ false }}">
+            <section style="border-top: 2px solid var(--bgink); border-bottom: 1px solid var(--bgline); padding: calc(16px * var(--d)) 0; display: flex; flex-direction: column; gap: 4px">
+              <span style="font-size: 13px; color: var(--bgmute)">Next up · {{ next.country }}</span>
+              <button type="button" onClick="{{ openNext }}" style="min-height: 44px; padding: 0; border: 0; background: transparent; color: inherit; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 12px; text-align: left; font-family: var(--fh); font-weight: var(--hw); font-size: calc(24px * var(--hs))">{{ next.dish }}<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"></path></svg></button>
+              <button type="button" onClick="{{ shuffle }}" style="align-self: flex-start; min-height: 44px; padding: 0; border: 0; background: transparent; color: inherit; cursor: pointer; font: 600 14px var(--fb); text-decoration: underline; text-underline-offset: 4px">Suggest another</button>
+            </section>
+          </sc-if>
+        </div>
+      </sc-if>
+    </main>
+  </sc-if>
+
+  <!-- ───────────── RECIPE ───────────── -->
+  <sc-if value="{{ show.recipe }}" hint-placeholder-val="{{ false }}">
+    <main style="display: flex; flex-direction: column; gap: calc(20px * var(--d)); padding: calc(18px * var(--d)) var(--pad) calc(28px * var(--d))">
+      <button type="button" onClick="{{ goHome }}" style="{{ secondary }}; align-self: flex-start; display: flex; align-items: center; gap: 8px">
+        <sc-if value="{{ ic.show }}" hint-placeholder-val="{{ true }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="stroke-width: var(--sw)"><path d="M20 12H4M10 6l-6 6 6 6"></path></svg></sc-if>
+        All countries
+      </button>
+      <div style="position: relative; align-self: center; overflow: hidden; border: var(--bd); box-shadow: var(--sh); {{ heroImg }}">
+        <div style="position: absolute; inset: 0; filter: var(--imgfilter)">
+          <sc-if value="{{ imgFlag }}" hint-placeholder-val="{{ false }}"><img src="{{ recipeDish.flag }}" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></sc-if>
+          <sc-if value="{{ imgPlate }}" hint-placeholder-val="{{ true }}">
+            <svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Dish picture stand-in" style="position: absolute; inset: 0; width: 100%; height: 100%"><rect width="100" height="100" fill="{{ recipeDish.t }}"></rect><circle cx="52" cy="53" r="39" fill="#000" opacity="0.18"></circle><circle cx="50" cy="50" r="39" fill="{{ recipeDish.p }}"></circle><circle cx="50" cy="50" r="31" fill="none" stroke="#000" stroke-width="0.6" opacity="0.15"></circle><ellipse cx="42" cy="44" rx="17" ry="14" fill="{{ recipeDish.a }}"></ellipse><circle cx="62" cy="55" r="13" fill="{{ recipeDish.b }}"></circle><circle cx="44" cy="64" r="9" fill="{{ recipeDish.c }}"></circle><circle cx="36" cy="40" r="4" fill="{{ recipeDish.c }}"></circle><circle cx="60" cy="36" r="5" fill="{{ recipeDish.a }}"></circle><circle cx="64" cy="53" r="3" fill="{{ recipeDish.a }}"></circle></svg>
+          </sc-if>
+        </div>
+        <div aria-hidden="true" style="position: absolute; inset: 0; background: var(--acc); opacity: var(--duo); mix-blend-mode: multiply"></div>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 8px">
+        <span style="display: flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--bgmute)"><img src="{{ recipeDish.flag }}" alt="" style="width: 22px; height: 15px; object-fit: cover; border-radius: 2px">{{ recipeDish.eyebrow }}</span>
+        <h1 style="margin: 0; font-family: var(--fh); font-weight: var(--hw); font-size: calc(38px * var(--hs)); line-height: 1.05; letter-spacing: -0.01em">{{ recipeDish.dish }}</h1>
+        <sc-if value="{{ fx.underline }}" hint-placeholder-val="{{ false }}"><span aria-hidden="true" style="width: 56px; height: 5px; border-radius: 99px; background: var(--accbar)"></span></sc-if>
+        <p style="margin: 0; line-height: 1.65">{{ recipeDish.description }}</p>
+      </div>
+      <sc-if value="{{ isFrance }}" hint-placeholder-val="{{ true }}">
+        <div style="display: flex; flex-direction: column; gap: calc(20px * var(--d))">
+          <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); background: var(--card); color: var(--ink); border: var(--bd); border-radius: var(--r); box-shadow: var(--shs); padding: calc(14px * var(--d)) 6px">
+            <sc-for list="{{ stats }}" as="s" hint-placeholder-count="3">
+              <div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 5px">
+                <sc-if value="{{ ic.show }}" hint-placeholder-val="{{ true }}"><span style="width: 38px; height: 38px; border-radius: var(--icr); background: var(--icbg); color: var(--acctext); display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="fill: var(--icfill); stroke-width: var(--sw)"><path d="{{ s.icon }}"></path></svg></span></sc-if>
+                <span style="font-weight: 700">{{ s.value }}</span>
+                <span style="font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--mute)">{{ s.label }}</span>
+              </div>
+            </sc-for>
+          </div>
+          <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap">
+            <div style="display: flex; gap: 8px; flex-wrap: wrap">
+              <span style="padding: 6px 12px; border: var(--bd); border-radius: var(--brad); background: var(--card); color: var(--ink); font-size: 13px; font-weight: 600">Dutch oven</span>
+              <span style="padding: 6px 12px; border: var(--bd); border-radius: var(--brad); background: var(--card); color: var(--ink); font-size: 13px; font-weight: 600">Knife &amp; board</span>
+            </div>
+            <button type="button" onClick="{{ toggleDouble }}" aria-pressed="{{ doubled }}" style="{{ secondary }}">{{ servingsLabel }}</button>
+          </div>
+          <sc-if value="{{ useTabs }}" hint-placeholder-val="{{ true }}">
+            <div role="group" aria-label="Recipe sections" style="display: flex; {{ filterWrap }}">
+              <sc-for list="{{ tabs }}" as="t" hint-placeholder-count="3">
+                <button type="button" onClick="{{ t.pick }}" aria-pressed="{{ t.on }}" style="flex: 1; min-height: 44px; padding: 0 8px; cursor: pointer; font: 600 14px var(--fb); {{ t.css }}">{{ t.label }}</button>
+              </sc-for>
+            </div>
+          </sc-if>
+          <sc-for list="{{ blocks }}" as="b" hint-placeholder-count="1">
+            <section style="background: var(--card); color: var(--ink); border: var(--bd); border-radius: var(--r); box-shadow: var(--shs); padding: calc(16px * var(--d)) 16px; display: flex; flex-direction: column; gap: 4px">
+              <h2 style="margin: 0 0 6px; font-family: var(--fh); font-weight: var(--hw); font-size: calc(20px * var(--hs))">{{ b.title }}</h2>
+              <sc-for list="{{ b.rows }}" as="row" hint-placeholder-count="5">
+                <button type="button" onClick="{{ row.toggle }}" aria-pressed="{{ row.on }}" style="display: flex; align-items: flex-start; gap: 12px; width: 100%; min-height: 44px; padding: calc(10px * var(--d)) 0; border: 0; border-top: 1px solid var(--line); background: transparent; color: inherit; font: inherit; text-align: left; cursor: pointer">
+                  <sc-if value="{{ b.numbered }}" hint-placeholder-val="{{ false }}"><span style="flex: none; width: 30px; height: 30px; border-radius: var(--icr); background: {{ row.numBg }}; color: {{ row.numFg }}; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px">{{ row.n }}</span></sc-if>
+                  <sc-if value="{{ b.checks }}" hint-placeholder-val="{{ true }}"><span style="flex: none; width: 22px; height: 22px; margin-top: 1px; box-sizing: border-box; border-radius: min(var(--rs), 7px); border: 2px solid {{ row.boxLine }}; background: {{ row.boxBg }}; color: var(--oncok); display: flex; align-items: center; justify-content: center"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="opacity: {{ row.tick }}"><path d="M5 13l4 4L19 7"></path></svg></span></sc-if>
+                  <span style="flex: 1; color: {{ row.color }}; text-decoration: {{ row.strike }}">{{ row.text }}</span>
+                </button>
+              </sc-for>
+              <sc-if value="{{ b.hasMore }}" hint-placeholder-val="{{ false }}"><button type="button" onClick="{{ b.more }}" style="{{ secondary }}; align-self: flex-start; margin-top: 8px">{{ b.moreLabel }}</button></sc-if>
+            </section>
+          </sc-for>
+        </div>
+      </sc-if>
+      <sc-if value="{{ notFrance }}" hint-placeholder-val="{{ false }}"><p style="margin: 0; padding: 18px; border: 1.5px dashed var(--bgmute); border-radius: var(--r); color: var(--bgmute)">This mockup carries the full recipe for Coq au Vin only. Open France to see ingredients and steps.</p></sc-if>
+      <div style="display: flex; flex-direction: column; gap: 10px">
+        <button type="button" onClick="{{ toggleCooked }}" aria-pressed="{{ markedCooked }}" style="{{ primary }}; width: 100%">{{ cookedLabel }}</button>
+        <button type="button" onClick="{{ toggleLike }}" aria-pressed="{{ liked }}" style="{{ secondary }}; width: 100%">{{ likeLabel }}</button>
+      </div>
+    </main>
+  </sc-if>
+
+  <!-- ───────────── BOTTOM NAV ───────────── -->
+  <sc-if value="{{ show.tabbar }}" hint-placeholder-val="{{ false }}">
+    <nav aria-label="Main" style="margin-top: auto; background: var(--card); color: var(--ink); border-top: var(--bd); box-shadow: var(--sh); display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); padding: 6px 8px 14px">
+      <sc-for list="{{ navItems }}" as="n" hint-placeholder-count="4">
+        <button type="button" onClick="{{ n.go }}" style="min-height: 52px; padding: 4px 0; border: 0; background: transparent; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; font: 600 11px var(--fb); color: {{ n.color }}">
+          <sc-if value="{{ ic.show }}" hint-placeholder-val="{{ true }}"><span style="width: 44px; height: 28px; border-radius: var(--icr); background: {{ n.bg }}; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="fill: var(--icfill); stroke-width: var(--sw)"><path d="{{ n.icon }}"></path></svg></span></sc-if>
+          {{ n.label }}
+        </button>
+      </sc-for>
+    </nav>
+  </sc-if>
+
+  <sc-if value="{{ show.pill }}" hint-placeholder-val="{{ false }}">
+    <nav aria-label="Main" style="margin: auto auto 18px; display: flex; gap: 4px; padding: 6px; border-radius: 99px; background: var(--ink); color: var(--card); box-shadow: 0 10px 28px rgba(0,0,0,0.3)">
+      <sc-for list="{{ navItems }}" as="n" hint-placeholder-count="4">
+        <button type="button" onClick="{{ n.go }}" aria-label="{{ n.label }}" style="min-width: 52px; min-height: 48px; padding: 0 12px; border: 0; border-radius: 99px; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 7px; font: 700 13px var(--fb); background: {{ n.pillBg }}; color: {{ n.pillFg }}">
+          <svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="fill: var(--icfill); stroke-width: var(--sw)"><path d="{{ n.icon }}"></path></svg>
+          <sc-if value="{{ n.active }}" hint-placeholder-val="{{ false }}"><span>{{ n.label }}</span></sc-if>
+        </button>
+      </sc-for>
+    </nav>
+  </sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{
+"screen":{"editor":"enum","options":["home","recipe"],"default":"home","section":"Layout"},
+"nav":{"editor":"enum","options":["Large title","Compact bar","Centered","Bottom tabs","Floating pill"],"default":"Large title","section":"Layout"},
+"hero":{"editor":"enum","options":["Map","Big number","Progress ring","Latest cook","Region bars"],"default":"Map","section":"Layout"},
+"layout":{"editor":"enum","options":["Grid 2-up","Grid 3-up","Feature + grid","List","Carousel"],"default":"Grid 2-up","section":"Layout"},
+"recipeLayout":{"editor":"enum","options":["Tabs","Stacked"],"default":"Tabs","section":"Layout"},
+"cta":{"editor":"enum","options":["Banner","Card","Pill bar","Quiet link"],"default":"Card","section":"Layout"},
+"card":{"editor":"enum","options":["Overlay","Caption","Framed print","Ticket"],"default":"Overlay","section":"Cards and images"},
+"imageShape":{"editor":"enum","options":["Landscape","Square","Portrait","Circle","Arch"],"default":"Landscape","section":"Cards and images"},
+"imageTone":{"editor":"enum","options":["Natural","Muted","Duotone","Flag"],"default":"Natural","section":"Cards and images"},
+"rating":{"editor":"enum","options":["Stars","Dots","Number"],"default":"Stars","section":"Cards and images"},
+"primaryBtn":{"editor":"enum","options":["Solid","Pill","Raised","Ink","Soft"],"default":"Solid","section":"Buttons"},
+"secondaryBtn":{"editor":"enum","options":["Outline","Soft","Elevated","Text link","Dashed"],"default":"Outline","section":"Buttons"},
+"filterStyle":{"editor":"enum","options":["Segmented","Chips","Underline"],"default":"Segmented","section":"Buttons"},
+"theme":{"editor":"enum","options":["Slate","Paper","Midnight","Passport","Citrus","Mono"],"default":"Slate","section":"Color and surface"},
+"accent":{"editor":"color","options":["#3D5BD9","#A8431F","#FF9F45","#1F7A55"],"default":"#3D5BD9","section":"Color and surface"},
+"background":{"editor":"enum","options":["Plain","Dots","Grid","Ruled","Top band","Contour rings"],"default":"Plain","section":"Color and surface"},
+"border":{"editor":"enum","options":["Hairline","None","Bold","Dashed","Double"],"default":"Hairline","section":"Color and surface"},
+"shadow":{"editor":"enum","options":["Soft","Flat","Deep","Hard offset"],"default":"Soft","section":"Color and surface"},
+"radius":{"editor":"range","min":0,"max":32,"step":1,"unit":"px","default":20,"section":"Shape and space"},
+"density":{"editor":"enum","options":["Compact","Regular","Airy"],"default":"Regular","section":"Shape and space"},
+"sidePad":{"editor":"range","min":10,"max":32,"step":1,"unit":"px","default":18,"section":"Shape and space"},
+"font":{"editor":"enum","options":["Poppins","Fraunces","Space Grotesk","DM Serif","Archivo"],"default":"Poppins","section":"Type"},
+"headingScale":{"editor":"range","min":0.8,"max":1.35,"step":0.05,"default":1,"section":"Type"},
+"bodySize":{"editor":"range","min":13,"max":19,"step":1,"unit":"px","default":15,"section":"Type"},
+"icons":{"editor":"enum","options":["Line","Bold line","Filled","In circles","In squares","None"],"default":"Line","section":"Details"},
+"flourish":{"editor":"enum","options":["Divider rule","Accent underline","Numbered labels","Flag stripe","Stamp","None"],"default":"Divider rule","section":"Details"},
+"$preview":{"width":390,"height":2300}
+}'>
+class Component extends DCLogic {
+  state = { screen: null, filter: 'all', query: '', closed: {}, nextIdx: 0, openId: null, tab: 'Shop', checks: {}, doubled: false, more: {}, cooked: true, liked: false };
+
+  get(k, d) { const v = this.props[k]; return v === undefined || v === null || v === '' ? d : v; }
+
+  lum(hex) {
+    let h = String(hex).replace('#', '');
+    if (h.length === 3) h = h.split('').map((c) => c + c).join('');
+    const c = [0, 2, 4].map((i) => {
+      const v = parseInt(h.slice(i, i + 2), 16) / 255;
+      return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4);
+    });
+    return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2];
+  }
+  ratio(a, b) { const x = this.lum(a), y = this.lum(b); return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05); }
+  on(bg) { return this.ratio(bg, '#FFFFFF') >= this.ratio(bg, '#111111') ? '#FFFFFF' : '#111111'; }
+
+  dishes() {
+    const F = '/_blob/';
+    const mk = (id, country, dish, flag, rating, date, cooked, week, time, t, p, a, b, c, turn) =>
+      ({ id, country, dish, flag: F + flag, rating, date, cooked, week, time, t, p, a, b, c, rot: 'rotate(' + turn + ' 50 50)' });
+    return {
+      sweden: mk('sweden', 'Sweden', 'Swedish Meatballs', 'f916259f13265df9999ccb6fb9e1bacd', 0, 'Nov 22, 2026', true, 90, '50 min total', '#3E5C76', '#F3EEE4', '#7A4526', '#E8D8A8', '#A62F3C', 0),
+      armenia: mk('armenia', 'Armenia', 'Khorovats', '6208c74af995c970a4e5292d3f92316c', 4, 'Nov 4, 2026', true, 108, '50 min plus marinating', '#4A3328', '#D9CBB4', '#8C3B1F', '#C9622E', '#5C7F3B', 95),
+      myanmar: mk('myanmar', 'Myanmar', 'Mohinga', '6d03e38ccad8092bf5005e5049db9555', 2, 'Oct 26, 2026', true, 32, '1 hr 40 min total', '#2F4A3C', '#E7E2D3', '#C98A2B', '#8A5A22', '#5E9141', 190),
+      malawi: mk('malawi', 'Malawi', 'Chambo with Nsima', '1b53afd8eca1b0526a04e959cff42db6', 4, 'Oct 14, 2026', true, 64, '40 min total', '#6B4A34', '#EDE6D8', '#B98A55', '#FBF7EC', '#B53D2A', 280),
+      finland: mk('finland', 'Finland', 'Lohikeitto', 'a01cdf6bafc51b4a7f32523e7297dd95', 4, 'Oct 11, 2026', true, 115, '40 min total', '#8AA0B4', '#F7F5EF', '#F08A63', '#F2DFA0', '#4F7F3F', 45),
+      france: mk('france', 'France', 'Coq au Vin', 'b20d0921fb13949a9cb3088bd8d0a573', 5, 'Oct 5, 2026', true, 42, '1 hr 20 min total', '#2B2522', '#B9482F', '#4E1E18', '#8B3A22', '#D98B34', 135),
+      china: mk('china', 'China', 'Hot Pot with Fish Balls and Fried Rice', '7e3ee8805c72a0a27ce64b7cc8fc9fdd', 0, 'Jun 1, 2025', true, 12, '1 hr 30 min total', '#1F2328', '#C7C9C4', '#A8271D', '#F0E6D2', '#4C7A34', 60),
+      india: mk('india', 'India', 'Chicken Tikka, Saag Paneer with Naan', 'faa6886d3fed4615a0446e8715079b92', 5, 'Jun 1, 2025', true, 11, '1 hr 30 min plus marinating', '#7A3E1D', '#E9DFC9', '#C8461E', '#4E6B26', '#E3B15C', 230),
+      japan: mk('japan', 'Japan', 'Sushi Rolls and Nigiri', 'ad8f465f55d53c41182b3be74b34d930', 0, 'Jun 1, 2025', true, 20, '1 hr 20 min total', '#22313F', '#ECE8DC', '#E4714F', '#F8F6EE', '#2F4B32', 320),
+      kazakhstan: mk('kazakhstan', 'Kazakhstan', 'Beshbarmak', '970d5a4a010986b7216a1fa1c82e8f8e', 0, '', false, 66, '4 hr plus dough rest', '#5A4A3A', '#EFE9DA', '#E6CF9B', '#7E4A2E', '#6E8A45', 15),
+      mongolia: mk('mongolia', 'Mongolia', 'Khorkhog', 'c06e67e38ac8324993833d68c7fa6738', 0, '', false, '', 'Not cooked yet', '#46505A', '#CFC8B8', '#7B3F28', '#D8A056', '#8C8C54', 150),
+      afghanistan: mk('afghanistan', 'Afghanistan', 'Kabuli Pulao', 'cf379043a90c756b48db8a661bcdd5c4', 0, '', false, '', 'Not cooked yet', '#6E3B2B', '#E4D6BC', '#C79347', '#E8762C', '#5B2D33', 255)
+    };
+  }
+
+  renderVals() {
+    const set = (o) => this.setState(o);
+    const S = this.state;
+    const themeName = this.get('theme', 'Slate');
+    const themes = {
+      Slate: { bg: '#D8E0F2', bgink: '#1A2233', bgmute: '#475070', card: '#FFFFFF', alt: '#E8EDF9', ink: '#1A2233', mute: '#535B7A', line: 'rgba(26,34,51,0.14)', bgline: 'rgba(26,34,51,0.22)', track: '#BAC6E6', cok: '#2F7D1F', land: '#C9CEDB' },
+      Paper: { bg: '#F4EFE4', bgink: '#221E16', bgmute: '#625642', card: '#FFFDF8', alt: '#ECE5D5', ink: '#221E16', mute: '#625642', line: 'rgba(34,30,22,0.18)', bgline: 'rgba(34,30,22,0.28)', track: '#DDD3BD', cok: '#2F6B3C', land: '#D5CBB6' },
+      Midnight: { bg: '#0F1220', bgink: '#F3F5FF', bgmute: '#A6ADCB', card: '#1A1F33', alt: '#2A3050', ink: '#F3F5FF', mute: '#AAB1CF', line: 'rgba(255,255,255,0.14)', bgline: 'rgba(255,255,255,0.2)', track: '#2A3050', cok: '#5FD08A', land: '#3A4266' },
+      Passport: { bg: '#14304F', bgink: '#F7F1E1', bgmute: '#BDCADB', card: '#F7F1E1', alt: '#E9DFC4', ink: '#14233A', mute: '#4D5A70', line: 'rgba(20,35,58,0.22)', bgline: 'rgba(247,241,225,0.35)', track: '#36557A', cok: '#2D6A4F', land: '#CFC4A6' },
+      Citrus: { bg: '#FFE27A', bgink: '#17130A', bgmute: '#4F4420', card: '#FFFFFF', alt: '#FFF1BC', ink: '#17130A', mute: '#574E33', line: 'rgba(23,19,10,0.2)', bgline: 'rgba(23,19,10,0.35)', track: '#F2C94C', cok: '#1E7A46', land: '#E4DCC2' },
+      Mono: { bg: '#FFFFFF', bgink: '#111111', bgmute: '#5C5C58', card: '#FFFFFF', alt: '#F0F0EE', ink: '#111111', mute: '#5C5C58', line: 'rgba(17,17,17,0.14)', bgline: 'rgba(17,17,17,0.16)', track: '#E4E4E0', cok: '#256B3A', land: '#DADAD5' }
+    };
+    const T = themes[themeName] || themes.Slate;
+    const acc = this.get('accent', '#3D5BD9');
+    const onacc = this.on(acc);
+    const acctext = this.ratio(acc, T.card) >= 4.5 ? acc : T.ink;
+    const accbar = this.ratio(acc, T.bg) >= 1.8 ? acc : T.bgink;
+
+    const fonts = {
+      'Poppins': ["'Poppins', sans-serif", "'Poppins', sans-serif", 700],
+      'Fraunces': ["'Fraunces', serif", "'Source Sans 3', sans-serif", 600],
+      'Space Grotesk': ["'Space Grotesk', sans-serif", "'Inter', sans-serif", 700],
+      'DM Serif': ["'DM Serif Display', serif", "'DM Sans', sans-serif", 400],
+      'Archivo': ["'Archivo Black', sans-serif", "'Archivo', sans-serif", 400]
+    };
+    const font = fonts[this.get('font', 'Poppins')] || fonts.Poppins;
+
+    const radius = Number(this.get('radius', 20));
+    const d = { Compact: 0.72, Regular: 1, Airy: 1.35 }[this.get('density', 'Regular')] || 1;
+    const border = {
+      'Hairline': '1px solid ' + T.line, 'None': '0 solid transparent', 'Bold': '2.5px solid ' + T.ink,
+      'Dashed': '1.5px dashed ' + T.mute, 'Double': '4px double ' + T.mute
+    }[this.get('border', 'Hairline')];
+    const dark = themeName === 'Midnight';
+    const shadowName = this.get('shadow', 'Soft');
+    const sh = { 'Soft': dark ? '0 8px 20px rgba(0,0,0,0.4)' : '0 8px 20px rgba(26,34,51,0.14)', 'Flat': 'none', 'Deep': '0 20px 40px rgba(0,0,0,0.28), 0 6px 12px rgba(0,0,0,0.16)', 'Hard offset': '5px 5px 0 ' + (dark ? '#000000' : '#17130A') }[shadowName];
+    const shs = { 'Soft': '0 3px 10px rgba(26,34,51,0.1)', 'Flat': 'none', 'Deep': '0 10px 22px rgba(0,0,0,0.2)', 'Hard offset': '3px 3px 0 ' + (dark ? '#000000' : '#17130A') }[shadowName];
+
+    const icons = this.get('icons', 'Line');
+    const sw = { 'Line': 1.8, 'Bold line': 2.8, 'Filled': 2, 'In circles': 2, 'In squares': 2, 'None': 2 }[icons];
+    const icfill = icons === 'Filled' ? 'color-mix(in srgb, currentColor 35%, transparent)' : 'none';
+    const boxed = icons === 'In circles' || icons === 'In squares';
+    const icr = icons === 'In squares' ? Math.min(radius, 8) + 'px' : '999px';
+    const icbg = boxed ? T.alt : 'transparent';
+
+    const tone = this.get('imageTone', 'Natural');
+    const imgfilter = tone === 'Muted' ? 'saturate(0.4) contrast(0.95)' : tone === 'Duotone' ? 'grayscale(1) contrast(1.1) brightness(1.08)' : 'none';
+
+    const pName = this.get('primaryBtn', 'Solid');
+    const brad = pName === 'Pill' ? '999px' : Math.min(radius, 16) + 'px';
+    const base = 'min-height: 48px; padding: 0 20px; cursor: pointer; font-family: ' + font[1] + '; font-size: 15px; font-weight: 700; border-radius: ' + brad + '; ';
+    const primary = base + ({
+      'Solid': 'background: ' + acc + '; color: ' + onacc + '; border: 0',
+      'Pill': 'background: ' + acc + '; color: ' + onacc + '; border: 0; box-shadow: ' + shs,
+      'Raised': 'background: ' + acc + '; color: ' + onacc + '; border: 2px solid ' + T.ink + '; box-shadow: 0 5px 0 ' + T.ink + '; margin-bottom: 5px',
+      'Ink': 'background: ' + T.ink + '; color: ' + T.card + '; border: 1px solid ' + T.card + '; text-transform: uppercase; letter-spacing: 0.1em; font-size: 13px',
+      'Soft': 'background: ' + T.alt + '; color: ' + acctext + '; border: 1px solid ' + T.line
+    }[pName]);
+    const sName = this.get('secondaryBtn', 'Outline');
+    const sbase = 'min-height: 44px; padding: 0 16px; cursor: pointer; font-family: ' + font[1] + '; font-size: 14px; font-weight: 600; border-radius: ' + brad + '; ';
+    const secondary = sbase + ({
+      'Outline': 'background: ' + T.card + '; color: ' + acctext + '; border: 2px solid ' + acctext,
+      'Soft': 'background: ' + T.alt + '; color: ' + T.ink + '; border: 0',
+      'Elevated': 'background: ' + T.card + '; color: ' + T.ink + '; border: 1px solid ' + T.line + '; box-shadow: ' + (shadowName === 'Flat' ? '0 3px 10px rgba(0,0,0,0.14)' : shs),
+      'Text link': 'background: transparent; color: inherit; border: 0; padding: 0 4px; text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 2px',
+      'Dashed': 'background: ' + T.card + '; color: ' + T.ink + '; border: 1.5px dashed ' + T.mute
+    }[sName]);
+
+    const fs = this.get('filterStyle', 'Segmented');
+    const filterWrap = fs === 'Segmented' ? 'gap: 2px; padding: 3px; background: var(--card); border: var(--bd); border-radius: ' + brad : fs === 'Chips' ? 'gap: 8px' : 'gap: 4px; border-bottom: 1px solid var(--bgline)';
+    const chip = (on) => {
+      if (fs === 'Segmented') return 'border: 0; border-radius: ' + brad + '; background: ' + (on ? acc : 'transparent') + '; color: ' + (on ? onacc : T.mute);
+      if (fs === 'Chips') return 'border-radius: 999px; border: 1.5px solid ' + (on ? T.ink : T.line) + '; background: ' + (on ? T.ink : T.card) + '; color: ' + (on ? T.card : T.ink);
+      return 'border: 0; border-bottom: 3px solid ' + (on ? accbar : 'transparent') + '; background: transparent; color: ' + (on ? T.bgink : T.bgmute);
+    };
+
+    const bgName = this.get('background', 'Plain');
+    const bgCss = {
+      'Plain': '',
+      'Dots': 'background-image: radial-gradient(' + T.bgline + ' 1.3px, transparent 1.6px); background-size: 16px 16px',
+      'Grid': 'background-image: linear-gradient(' + T.line + ' 1px, transparent 1px), linear-gradient(90deg, ' + T.line + ' 1px, transparent 1px); background-size: 26px 26px',
+      'Ruled': 'background-image: repeating-linear-gradient(transparent 0 27px, ' + T.line + ' 27px 28px)',
+      'Top band': 'background-image: linear-gradient(color-mix(in srgb, ' + acc + ' 18%, ' + T.bg + ') 0 300px, transparent 300px)',
+      'Contour rings': 'background-image: repeating-radial-gradient(circle at 100% 0, transparent 0 25px, ' + T.line + ' 25px 26px)'
+    }[bgName];
+
+    const only = this.get('only', 'full');
+    const navName = this.get('nav', 'Large title');
+    const screen = S.screen || this.get('screen', 'home');
+    const isFull = only === 'full';
+    const isHome = screen === 'home' || !isFull;
+    const rootStyle = [
+      '--bg:' + T.bg, '--bgink:' + T.bgink, '--bgmute:' + T.bgmute, '--bgline:' + T.bgline, '--card:' + T.card, '--alt:' + T.alt,
+      '--ink:' + T.ink, '--mute:' + T.mute, '--line:' + T.line, '--track:' + T.track, '--cok:' + T.cok, '--oncok:' + this.on(T.cok), '--land:' + T.land,
+      '--acc:' + acc, '--onacc:' + onacc, '--acctext:' + acctext, '--accbar:' + accbar,
+      '--fh:' + font[0], '--fb:' + font[1], '--hw:' + font[2],
+      '--hs:' + Number(this.get('headingScale', 1)), '--body:' + Number(this.get('bodySize', 15)) + 'px',
+      '--r:' + radius + 'px', '--rs:' + Math.round(radius * 0.6) + 'px', '--brad:' + brad,
+      '--d:' + d, '--pad:' + Number(this.get('sidePad', 18)) + 'px',
+      '--bd:' + border, '--sh:' + sh, '--shs:' + shs,
+      '--sw:' + sw, '--icfill:' + icfill, '--icr:' + icr, '--icbg:' + icbg, '--dotr:' + (radius < 6 ? '1px' : '50%'),
+      '--imgfilter:' + imgfilter, '--duo:' + (tone === 'Duotone' ? 0.75 : 0),
+      'min-height:' + (isFull ? '2300px' : '0px')
+    ].join('; ') + '; ' + bgCss;
+
+    // ── dishes and cards
+    const all = this.dishes();
+    const layout = this.get('layout', 'Grid 2-up');
+    const cardName = this.get('card', 'Overlay');
+    const shape = this.get('imageShape', 'Landscape');
+    const ratioMap = { Landscape: '6 / 5', Square: '1 / 1', Portrait: '4 / 5', Circle: '1 / 1', Arch: '4 / 5' };
+    const openDish = (id) => () => set({ screen: 'recipe', openId: id, tab: 'Shop' });
+
+    const decorate = (raw, i) => {
+      const list = layout === 'List';
+      const featured = layout === 'Feature + grid' && i === 0;
+      const three = layout === 'Grid 3-up';
+      let kind = cardName;
+      if (list && kind === 'Overlay') kind = 'Caption';
+      const shaped = shape === 'Circle' || shape === 'Arch';
+      if (shaped && kind === 'Overlay') kind = 'Caption';
+      const surface = 'background: var(--card); border: var(--bd); box-shadow: var(--shs); ';
+      let cardCss, mediaCss, textCss, sub = 'var(--mute)';
+      const dir = list ? 'flex-direction: row; align-items: center; ' : 'flex-direction: column; align-items: stretch; justify-content: flex-start; ';
+      if (kind === 'Overlay') {
+        cardCss = dir + 'border: var(--bd); box-shadow: var(--shs); border-radius: var(--r); overflow: hidden; background: var(--card); ';
+        mediaCss = 'width: 100%; aspect-ratio: ' + (featured ? '4 / 3' : ratioMap[shape]);
+        textCss = 'position: absolute; left: 0; right: 0; bottom: 0; padding: ' + (three ? '28px 8px 8px' : '40px 12px 10px') + '; color: #FFFFFF; background: linear-gradient(transparent, rgba(0,0,0,0.78) 38%, rgba(0,0,0,0.9))';
+        sub = '#FFFFFF';
+      } else if (kind === 'Caption') {
+        cardCss = dir + surface + 'border-radius: var(--r); overflow: hidden; ';
+        mediaCss = list ? 'width: 108px; aspect-ratio: ' + ratioMap[shape] + '; margin: 10px; border-radius: var(--rs)' : 'width: 100%; aspect-ratio: ' + ratioMap[shape];
+        textCss = list ? 'flex: 1; padding: calc(10px * var(--d)) 40px calc(10px * var(--d)) 2px' : 'padding: calc(10px * var(--d)) ' + (three ? '8px' : '12px');
+        if (shaped && !list) mediaCss = 'width: calc(100% - 20px); margin: 10px 10px 0; aspect-ratio: ' + ratioMap[shape];
+      } else if (kind === 'Framed print') {
+        const tilt = list ? 0 : (i % 2 ? 1.4 : -1.4);
+        cardCss = dir + surface + 'border-radius: min(var(--r), 10px); padding: 8px; transform: rotate(' + tilt + 'deg); ';
+        mediaCss = (list ? 'width: 96px; ' : 'width: 100%; ') + 'aspect-ratio: ' + ratioMap[shape] + '; border-radius: min(var(--rs), 6px)';
+        textCss = list ? 'flex: 1; padding: 4px 34px 4px 12px' : 'padding: 10px 4px 6px; align-items: center; text-align: center';
+      } else {
+        cardCss = dir + surface + 'border-radius: var(--r); overflow: hidden; ';
+        mediaCss = (list ? 'width: 104px; align-self: stretch; min-height: 104px' : 'width: 100%; aspect-ratio: ' + ratioMap[shape]);
+        textCss = list ? 'flex: 1; align-self: stretch; justify-content: center; padding: 10px 40px 10px 14px; border-left: 2px dashed var(--mute)' : 'padding: 10px; border-top: 2px dashed var(--mute)';
+      }
+      if (shape === 'Circle') mediaCss += '; border-radius: 999px';
+      if (shape === 'Arch') mediaCss += '; border-radius: 999px 999px var(--rs) var(--rs)';
+      if (layout === 'Carousel') cardCss += 'flex: 0 0 ' + (featured ? '260px' : '218px') + '; scroll-snap-align: start; ';
+      if (featured) cardCss += 'grid-column: 1 / -1; ';
+      const stars = [1, 2, 3, 4, 5].map((n) => {
+        const on = n <= raw.rating;
+        const gold = kind === 'Overlay' || dark ? '#FFC247' : '#A86A0C';
+        return { fill: on ? gold : 'transparent', line: on ? gold : (kind === 'Overlay' ? '#FFFFFF' : T.mute) };
+      });
+      return Object.assign({}, raw, {
+        cardCss, mediaCss, textCss, subColor: sub,
+        titlePx: featured ? '24px' : three ? '12px' : list ? '16px' : '15px',
+        rated: raw.rating > 0, stars, ratingLabel: raw.rating + ' out of 5',
+        status: raw.cooked ? raw.date : 'To cook', todo: !raw.cooked,
+        open: openDish(raw.id)
+      });
+    };
+
+    const q = S.query.trim().toLowerCase();
+    const match = (x) => (S.filter === 'all' || (S.filter === 'cooked' ? x.cooked : !x.cooked)) && (!q || (x.country + ' ' + x.dish).toLowerCase().includes(q));
+    const groups = [
+      { title: 'Recently cooked', meta: 'Latest 4', ids: ['sweden', 'armenia', 'myanmar', 'malawi'] },
+      { title: 'Asia', meta: '13 / 31', ids: ['india', 'china', 'kazakhstan', 'japan', 'mongolia', 'afghanistan'] },
+      { title: 'Europe', meta: '6 / 45', ids: ['france', 'finland'] }
+    ];
+    const cap = layout === 'Grid 3-up' ? 6 : layout === 'List' ? 3 : 4;
+    let shown = groups.map((g) => ({ g, items: g.ids.map((id) => all[id]).filter(match) })).filter((x) => x.items.length);
+    shown = shown.slice(0, only === 'cards' ? 1 : (layout === 'Grid 2-up' || layout === 'Feature + grid' ? 2 : 3));
+    const sections = shown.map((x, n) => {
+      const open = !S.closed[x.g.title];
+      let n4 = only === 'cards' ? (layout === 'Grid 3-up' ? 3 : 2) : cap;
+      if (layout === 'Feature + grid') n4 = only === 'cards' ? 3 : 3;
+      if (layout === 'Carousel') n4 = 6;
+      return {
+        title: x.g.title, meta: x.g.meta, open, eyebrow: '0' + (n + 1),
+        turn: open ? 'rotate(0deg)' : 'rotate(-90deg)',
+        toggle: () => set({ closed: Object.assign({}, S.closed, { [x.g.title]: open }) }),
+        items: x.items.slice(0, n4).map(decorate)
+      };
+    });
+    const allClosed = sections.length > 0 && sections.every((s) => !s.open);
+    const gridStyle = layout === 'List' ? 'display: flex; flex-direction: column; gap: calc(12px * var(--d))'
+      : layout === 'Carousel' ? 'display: flex; gap: calc(14px * var(--d)); overflow-x: auto; scroll-snap-type: x mandatory; margin: 0 calc(var(--pad) * -1); padding: 6px var(--pad) 14px; scroll-padding: 0 var(--pad)'
+      : 'display: grid; align-items: start; grid-template-columns: repeat(' + (layout === 'Grid 3-up' ? 3 : 2) + ', minmax(0, 1fr)); gap: calc(' + (layout === 'Grid 3-up' ? 9 : 14) + 'px * var(--d))';
+
+    // ── dot map
+    const rows = ['......ooo...xxx........ooooooooo....', 'oooooooooo..xx...oo.ooooooooooooooo.', '.oooooooooo......xxxooooooooooooo...', '...ooooooo.......xxoxooooooooooo.o..', '....xxxxxo.......xoxxxxooxxxxo..x...', '.....xxxx.......xooxxxxxxxxxxx......', '......xx........xoooxxoxxxxxx.......', '.......xxx.x....oooooxo.xoxx........', '........x.......oxooxoo..x.x.x......', '..........xx.....ooooo......x.x.....', '..........xooo.....ooo......xxx.oo..', '..........ooooo....oxo........x...o.', '...........oooo....ooo.o.......oooo.', '...........xoo.....oo.........ooooo.', '...........xo...................o..o', '...........x......................o.'];
+    const dots = rows.join('').split('').map((ch) => ({ c: ch === 'x' ? 'var(--cok)' : ch === 'o' ? 'var(--land)' : 'transparent' }));
+
+    const regions = [['Asia', 13, 31], ['Middle East', 5, 18], ['Europe', 6, 45], ['Africa', 4, 56], ['North America', 5, 25], ['South America', 2, 14], ['Oceania', 0, 16]]
+      .map((r) => ({ label: r[0], count: r[1] + '/' + r[2], pct: Math.round(r[1] / r[2] * 100) + '%' }));
+
+    const todo = ['kazakhstan', 'mongolia', 'afghanistan'];
+    const next = all[todo[S.nextIdx % todo.length]];
+
+    // ── recipe
+    const openId = S.openId || 'france';
+    const rd = all[openId] || all.france;
+    const isFrance = openId === 'france';
+    const recipeDish = Object.assign({}, rd, {
+      eyebrow: (rd.week ? 'Week ' + rd.week + ' · ' : '') + rd.country,
+      description: isFrance ? 'Chicken slowly braised in red wine with mushrooms, pearl onions, and bacon until the sauce turns deeply rich and the meat falls off the bone. A rustic Burgundian classic, originally devised to tenderize tough old rooster meat, now a benchmark of French home cooking.' : (rd.cooked ? 'Cooked on ' + rd.date + '.' : 'Still on the list.')
+    });
+    const heroImg = shape === 'Circle' ? 'width: 290px; aspect-ratio: 1 / 1; border-radius: 999px'
+      : shape === 'Arch' ? 'width: 100%; box-sizing: border-box; aspect-ratio: 4 / 5; border-radius: 999px 999px var(--r) var(--r)'
+      : 'width: 100%; box-sizing: border-box; border-radius: var(--r); aspect-ratio: ' + (shape === 'Square' ? '1 / 1' : shape === 'Portrait' ? '4 / 5' : '4 / 3');
+    const stats = [
+      { label: 'Prep', value: '20 min', icon: 'M4 20L15 4c4 3 5 8 2 12l-9 1z' },
+      { label: 'Cook', value: '1 hr', icon: 'M12 3c1 4 6 6 6 11a6 6 0 0 1-12 0c0-3 2-4 3-6 1 2 2 2 2 2 1-2 0-5 1-7z' },
+      { label: 'Serves', value: this.state.doubled ? '8' : '4', icon: 'M3 12h18a9 9 0 0 1-18 0zM8 8c0-2 2-2 2-4M14 8c0-2 2-2 2-4' }
+    ];
+    const x2 = S.doubled;
+    const shop = [['4', '8', ' oz pancetta or bacon, diced'], ['8', '16', ' bone-in, skin-on chicken thighs'], ['', '', 'Salt and black pepper'], ['1', '2', ' onion, chopped'], ['4', '8', ' garlic cloves, chopped'], ['2.5', '5', ' cups red wine (Burgundy or Pinot Noir)'], ['2.5', '5', ' cups chicken broth'], ['1.5', '3', ' tbsp tomato paste'], ['1', '2', ' tbsp fresh thyme leaves'], ['1', '2', ' bay leaf'], ['3', '6', ' carrots, cut into chunks'], ['8', '16', ' oz cremini mushrooms, sliced'], ['8', '16', ' oz pearl onions'], ['4', '8', ' tbsp butter, softened'], ['4', '8', ' tbsp all-purpose flour']]
+      .map((r) => (x2 ? r[1] : r[0]) + r[2]);
+    const prep = ['Dice the bacon or pancetta.', 'Pat the chicken thighs dry and season with salt and pepper.', 'Roughly chop the onion and garlic.', 'Slice the mushrooms and peel the pearl onions if using fresh.', 'Mix softened butter and flour into a paste (beurre manié) for thickening the sauce at the end.'];
+    const method = ['Heat a Dutch oven over medium heat and cook the diced pancetta until crisp, about 5 minutes. Remove and set aside, leaving the rendered fat in the pot.', 'Season the chicken with salt and pepper and brown skin-side down in the bacon fat, working in batches, about 5 minutes per batch. Set the chicken aside.', 'Add the onion and garlic to the pot and cook until softened, then stir in the tomato paste.', 'Pour in the red wine and chicken broth, scraping up any browned bits from the bottom. Add the thyme and bay leaf.', 'Return the chicken and bacon to the pot, along with the carrots. Bring to a simmer, cover, and cook on low for about 45 minutes, until the chicken is tender.', 'Add the mushrooms and pearl onions and continue simmering, uncovered, for 10-15 minutes more.', 'Whisk the softened butter and flour together into a smooth paste, then whisk it into the simmering sauce to thicken.', 'Simmer a few minutes more until the sauce coats the back of a spoon. Taste and adjust seasoning, then serve hot with crusty bread or mashed potatoes.'];
+    const useTabs = this.get('recipeLayout', 'Tabs') === 'Tabs';
+    const block = (key, title, list, numbered, limit) => {
+      const expanded = !!S.more[key];
+      const vis = expanded ? list : list.slice(0, limit);
+      return {
+        title, numbered, checks: !numbered, hasMore: list.length > limit,
+        moreLabel: expanded ? 'Show fewer' : 'Show all ' + list.length,
+        more: () => set({ more: Object.assign({}, S.more, { [key]: !expanded }) }),
+        rows: vis.map((text, i) => {
+          const k = key + i, on = !!S.checks[k];
+          return { text, n: i + 1, on, toggle: () => set({ checks: Object.assign({}, S.checks, { [k]: !on }) }),
+            color: on ? T.mute : T.ink, strike: on ? 'line-through' : 'none', tick: on ? 1 : 0,
+            boxLine: on ? T.cok : T.mute, boxBg: on ? T.cok : 'transparent',
+            numBg: on ? T.cok : acc, numFg: on ? this.on(T.cok) : onacc };
+        })
+      };
+    };
+    let blocks = [block('Shop', 'Shopping list', shop, false, useTabs ? 8 : 6), block('Prep', 'Mise en place', prep, false, useTabs ? 5 : 3), block('Method', 'Method', method, true, useTabs ? 5 : 3)];
+    if (useTabs) blocks = blocks.filter((b, i) => ['Shop', 'Prep', 'Method'][i] === S.tab);
+    const tabs = [['Shop', 'Shopping'], ['Prep', 'Prep'], ['Method', 'Method']].map((t) => ({ label: t[1], on: S.tab === t[0], css: chip(S.tab === t[0]), pick: () => set({ tab: t[0] }) }));
+
+    // ── navigation
+    const goHome = () => set({ screen: 'home' });
+    const navItems = [
+      ['Home', 'M4 11l8-7 8 7v9H4z', goHome, screen === 'home'],
+      ['Map', 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3 12h18M12 3c3 3 3 15 0 18-3-3-3-15 0-18z', goHome, false],
+      ['Recipe', 'M6 3h12v18l-6-4-6 4z', openDish('france'), screen === 'recipe'],
+      ['Surprise', 'M3 7h4l10 10h4M3 17h4l3-3M14 10l3-3h4M18 4l3 3-3 3M18 14l3 3-3 3', () => set({ screen: 'recipe', openId: next.id, nextIdx: S.nextIdx + 1 }), false]
+    ].map((n) => ({ label: n[0], icon: n[1], go: n[2], active: n[3], color: n[3] ? acctext : T.mute, bg: n[3] || boxed ? T.alt : 'transparent', pillBg: n[3] ? acc : 'transparent', pillFg: n[3] ? onacc : T.card }));
+
+    const heroName = this.get('hero', 'Map');
+    const ctaName = this.get('cta', 'Card');
+    const fl = this.get('flourish', 'Divider rule');
+    const rating = this.get('rating', 'Stars');
+    const showsNav = isFull || only === 'nav';
+
+    return {
+      rootStyle, primary, secondary, filterWrap, gridStyle, sections, empty: sections.length === 0, dots, regions,
+      show: {
+        nav: showsNav && (screen === 'home' || !isFull), home: isHome && only !== 'nav', recipe: !isHome,
+        hero: isFull || only === 'hero', tools: isFull, cards: isFull || only === 'cards', buttons: only === 'buttons', cta: isFull || only === 'buttons',
+        tabbar: showsNav && navName === 'Bottom tabs', pill: showsNav && navName === 'Floating pill'
+      },
+      nav: { large: navName === 'Large title', compact: navName === 'Compact bar', centered: navName === 'Centered', bottom: navName === 'Bottom tabs' || navName === 'Floating pill' },
+      hero: { map: heroName === 'Map', number: heroName === 'Big number', ring: heroName === 'Progress ring', latest: heroName === 'Latest cook', bars: heroName === 'Region bars' },
+      cta: { banner: ctaName === 'Banner', card: ctaName === 'Card', bar: ctaName === 'Pill bar', quiet: ctaName === 'Quiet link' },
+      fx: { rule: fl === 'Divider rule', underline: fl === 'Accent underline', numbered: fl === 'Numbered labels', stripe: fl === 'Flag stripe', stamp: fl === 'Stamp' },
+      rate: { stars: rating === 'Stars', dots: rating === 'Dots', number: rating === 'Number' },
+      ic: { show: icons !== 'None' },
+      imgFlag: tone === 'Flag', imgPlate: tone !== 'Flag',
+      latest: decorate(all.sweden, 0),
+      next, openNext: openDish(next.id), shuffle: () => set({ nextIdx: S.nextIdx + 1 }),
+      searchRef: (el) => { this.searchEl = el; },
+      focusSearch: () => { if (this.searchEl) this.searchEl.focus(); },
+      query: S.query, onQuery: (e) => set({ query: e.target.value }),
+      filterItems: [['all', 'All'], ['cooked', 'Cooked'], ['todo', 'To cook']].map((f) => ({ label: f[1], on: S.filter === f[0], css: chip(S.filter === f[0]), pick: () => set({ filter: f[0] }) })),
+      collapseLabel: allClosed ? 'Expand all' : 'Collapse all',
+      toggleAll: () => { const c = {}; if (!allClosed) sections.forEach((s) => { c[s.title] = true; }); set({ closed: c }); },
+      goHome, recipeDish, heroImg, stats, tabs, blocks, useTabs, isFrance, notFrance: !isFrance, navItems,
+      doubled: x2, toggleDouble: () => set({ doubled: !x2 }), servingsLabel: x2 ? 'Doubled · 2×' : 'Double it · 2×',
+      markedCooked: S.cooked, toggleCooked: () => set({ cooked: !S.cooked }), cookedLabel: S.cooked ? 'Cooked ✓' : 'Mark as cooked',
+      liked: S.liked, toggleLike: () => set({ liked: !S.liked }), likeLabel: S.liked ? 'Liked' : 'Like this dish'
+    };
+  }
+}
+</script>
+</body>
+</html>

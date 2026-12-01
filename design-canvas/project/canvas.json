@@ -1,0 +1,30 @@
+{
+  "v": 3,
+  "createdOnFiles": { "v": 1, "at": "2026-11-30T12:00:00Z" },
+  "title": "Cuisine Tracker Design Explorations",
+  "launch": { "view": "canvas" },
+  "pages": [],
+  "boards": {
+    "Main.dc.html": { "x": 0, "y": 0, "w": 390, "h": 2300, "title": "A · Refined original", "is_interactive": true },
+    "Journal.dc.html": { "x": 470, "y": 0, "w": 390, "h": 2300, "title": "B · Field journal", "is_interactive": true },
+    "Night.dc.html": { "x": 940, "y": 0, "w": 390, "h": 2300, "title": "C · Night market", "is_interactive": true },
+    "Passport.dc.html": { "x": 1410, "y": 0, "w": 390, "h": 2300, "title": "D · Passport", "is_interactive": true },
+    "Poster.dc.html": { "x": 1880, "y": 0, "w": 390, "h": 2300, "title": "E · Market poster", "is_interactive": true },
+    "Gallery.dc.html": { "x": 2350, "y": 0, "w": 390, "h": 2300, "title": "F · Gallery", "is_interactive": true },
+    "Recipe-Slate.dc.html": { "x": 0, "y": 2620, "w": 390, "h": 2300, "title": "Recipe · Refined", "is_interactive": true },
+    "Recipe-Journal.dc.html": { "x": 470, "y": 2620, "w": 390, "h": 2300, "title": "Recipe · Journal", "is_interactive": true },
+    "Recipe-Night.dc.html": { "x": 940, "y": 2620, "w": 390, "h": 2300, "title": "Recipe · Night", "is_interactive": true },
+    "Study-Nav.dc.html": { "x": 0, "y": 5240, "w": 1290, "h": 800, "title": "Study · Navbars" },
+    "Study-Heroes.dc.html": { "x": 1370, "y": 5240, "w": 1290, "h": 1100, "title": "Study · Heroes" },
+    "Study-Cards.dc.html": { "x": 0, "y": 6480, "w": 1290, "h": 1560, "title": "Study · Cards and images" },
+    "Study-Buttons.dc.html": { "x": 1370, "y": 6480, "w": 1290, "h": 1300, "title": "Study · Buttons and CTAs" }
+  },
+  "order": ["Main.dc.html", "Journal.dc.html", "Night.dc.html", "Passport.dc.html", "Poster.dc.html", "Gallery.dc.html", "Recipe-Slate.dc.html", "Recipe-Journal.dc.html", "Recipe-Night.dc.html", "Study-Nav.dc.html", "Study-Heroes.dc.html", "Study-Cards.dc.html", "Study-Buttons.dc.html"],
+  "notes": {
+    "t-home": { "x": 0, "y": -250, "text": "Home screen: six directions", "kind": "title1", "maxW": 2740 },
+    "t-recipe": { "x": 0, "y": 2370, "text": "Recipe page", "kind": "title1", "maxW": 1330 },
+    "t-study": { "x": 0, "y": 4990, "text": "Side-by-side comparisons", "kind": "title1", "maxW": 2660 },
+    "how": { "x": -420, "y": 0, "w": 340, "text": "HOW TO PLAY\n\nSelect a screen and open Tweaks. Every version has the same controls: navbar, hero, layout, cards, images, buttons, CTA, type, radius, borders, shadows, spacing, icons, background and accents.\n\nPress Play to try filters, search, collapsing, recipe tabs and tapping into a dish.\n\nDish pictures are drawn stand-ins and the map is a simplified dot map.", "fill": "blue" }
+  },
+  "designSystems": []
+}
