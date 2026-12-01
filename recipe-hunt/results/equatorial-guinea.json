@@ -1,0 +1,195 @@
+{
+  "id": "equatorial-guinea",
+  "country": "Equatorial Guinea",
+  "dish": "Sopa de Pescado",
+  "aliases": [
+    "Pepesup",
+    "Pepe-sup",
+    "Pepe soup",
+    "Fish pepper soup",
+    "Sopa de pescado picante",
+    "Sopa de pescado con cacahuete (peanut variant)"
+  ],
+  "status": "none-found",
+  "winner": {
+    "url": "https://cooking.nytimes.com/recipes/1020281-fish-pepper-soup",
+    "title": "Fish Pepper Soup",
+    "source": "NYT Cooking (Yewande Komolafe)",
+    "score": 52,
+    "scores": {
+      "authenticity": 8,
+      "precision": 19,
+      "testing": 15,
+      "photos": 2,
+      "efficiency": 7,
+      "access": 1
+    },
+    "evidence": {
+      "authenticity": "Traditional pepper soup with a toasted seed spice blend, but the headnote places it in Lagos. It is the Nigerian cousin of Equatorial Guinea's pepesup, with no tomato and no Equatoguinean context.",
+      "precision": "2 whole fish at 1.5-2 lb each, about 1.5 lb onions, 2-inch ginger, spoon amounts for the spices, about 4 quarts water; cues for stock (bones broken down, vegetables softened), spice toasting (crackle, fragrant, 4-5 min) and fish (just cooked through, about 4 min); 'stock pot' and 'small skillet' without sizes; salt unmeasured.",
+      "testing": "NYT Cooking edited recipe, 4 stars from 132 ratings; headnote visible in structured data mentions using the whole fish. Little further food science visible.",
+      "photos": "No step images in structured data; treated as hero shot only.",
+      "efficiency": "1.5 hours stated; spices toasted while stock simmers and stock can be made a day ahead.",
+      "access": "Selim pods (black cardamom listed as alternative), scent leaf (African or Thai basil), grains of paradise, uziza, calabash nutmeg and gbafilo need an African grocer or mail order; no substitutes shown for the last four."
+    },
+    "why": "Its exact amounts, doneness cues and tested publisher put it ahead on points, even though it is the Nigerian form of the soup."
+  },
+  "runnerUp": {
+    "url": "https://myafrorecipes.com/recipes/equatorial-guinea-pepesup/",
+    "title": "Equatorial Guinea Pepesup",
+    "source": "My Afro Recipes (Dan Murunga)",
+    "score": 49,
+    "scores": {
+      "authenticity": 12,
+      "precision": 17,
+      "testing": 5,
+      "photos": 2,
+      "efficiency": 8,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Labelled Equatorial Guinean; tomato, onion, Scotch bonnet, lime and white fish, served with plantain or cassava. Adds cumin, gives no regional background, author has no bio or stated link to the cuisine.",
+      "precision": "WebFetch shows 2 lb fish, 6 cups water and spoon measures (the structured data drops the units); onion and tomatoes unsized; cues on most steps (translucent, fragrant, tomatoes soften, fish flakes); 'wide pot' without a size.",
+      "testing": "Only short notes (use a firm fish, whole chile is milder); no testing statement.",
+      "photos": "One finished-dish photo; no process photos.",
+      "efficiency": "55 minutes, fish marinates during prep, no wasted steps.",
+      "access": "Everything is at a US grocery."
+    },
+    "why": "The most usable recipe labelled Equatorial Guinean, but untested and generic."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://cooking.nytimes.com/recipes/1020281-fish-pepper-soup",
+      "source": "NYT Cooking (Yewande Komolafe)",
+      "score": 52
+    },
+    {
+      "url": "https://myafrorecipes.com/recipes/equatorial-guinea-pepesup/",
+      "source": "My Afro Recipes (Dan Murunga)",
+      "score": 49
+    },
+    {
+      "url": "https://tastecooking.com/recipes/hot-pepe-soup/",
+      "source": "Taste Cooking (Pierre Thiam), general West African seafood version with shrimp and scallops",
+      "score": 48
+    },
+    {
+      "url": "https://cookpad.com/es/recetas/11463429-pepe-sup-comida-tipica-de-guinea-ecuatorial",
+      "source": "Cookpad (Morenaza), user recipe with 2 step photos, mostly unmeasured",
+      "score": 42
+    },
+    {
+      "url": "http://bulgarianfoodsrecipes.blogspot.com/2010/01/equatorial-guinea-pick-pepper-soup.html",
+      "source": "Blogspot 'Pick a Pepper Soup', metric amounts, fish simmered 1 hour, original authorship unclear (same title appears on other blogs)",
+      "score": 40
+    },
+    {
+      "url": "https://nationaldishrecipes.com/national-dish-equatorial-guinea-pepe-soup-recipe/",
+      "source": "National Dish Recipes (Axel)",
+      "score": 40
+    },
+    {
+      "url": "https://www.saltshaker.net/20240228/the-bread-soup-project-55-equatorial-guinea",
+      "source": "SaltShaker (Dan Perlman)",
+      "score": 36,
+      "disqualified": "No ingredient amounts"
+    },
+    {
+      "url": "https://funtimesmagazine.com/?p=30775",
+      "source": "FunTimes Magazine, Fish Stew (generic, no named author)",
+      "score": 36
+    },
+    {
+      "url": "https://viajaraguinea.wordpress.com/2015/05/25/plato-tipico-de-guinea-ecuatorial-pepe-soup/",
+      "source": "viajaraguinea blog",
+      "score": 34,
+      "disqualified": "No ingredient amounts apart from the oil"
+    },
+    {
+      "url": "https://funtimesmagazine.com/?p=30780",
+      "source": "FunTimes Magazine, Pepper Soup (chicken or fish, generic)",
+      "score": 30
+    },
+    {
+      "url": "https://florkloreandflorabyma.blogspot.com/2024/06/sopa-de-pescado-con-cacahuete-taste-of.html",
+      "source": "Unsigned blogspot, peanut fish soup",
+      "score": 30,
+      "disqualified": "Apparent AI content farm: no author, generic text, unrelated posts on the same blog, background contradicts the ingredient list"
+    },
+    {
+      "url": "https://afrotools.com/tools/afrokitchen/recipes/pescado-cacahuete-gq/",
+      "source": "AfroTools AfroKitchen",
+      "score": 22,
+      "disqualified": "Apparent generated filler: garbled ingredient line and four one-line steps"
+    },
+    {
+      "url": "https://www.theflavorvortex.com/international-cooking-food-from-equatorial-guinea/",
+      "source": "The Flavor Vortex",
+      "score": 20,
+      "disqualified": "No ingredient amounts"
+    },
+    {
+      "url": "https://foodieatlas.com/equatorial-guinea/pepesup/",
+      "source": "FoodieAtlas",
+      "score": 15,
+      "disqualified": "Meat soup, not fish; no named author"
+    },
+    {
+      "url": "https://recipebuster.com/recipe/the-perfect-peppersoup-of-equatorial-guinea-you-should-try/",
+      "source": "Recipe Buster (Sedi Djentuh)",
+      "score": 15,
+      "disqualified": "Goat meat soup, not fish"
+    },
+    {
+      "url": "https://www.internationalcuisine.com/equatorial-guinea-peanut-sauce",
+      "source": "International Cuisine",
+      "score": 0,
+      "disqualified": "Peanut sauce, not a fish soup"
+    },
+    {
+      "url": "https://www.wholefoodsmarket.com/recipes/fish-and-peanut-soup",
+      "source": "Whole Foods Market",
+      "score": 0,
+      "disqualified": "Ecuadorian soup, not the Equatorial Guinea dish"
+    },
+    {
+      "url": "https://www.countryreports.org/es/country/EquatorialGuinea/recipes/1532",
+      "source": "CountryReports",
+      "score": 0,
+      "disqualified": "Fried plantain dish (loco), not a fish soup"
+    }
+  ],
+  "searches": [
+    "sites: Sopa de Pescado",
+    "sites: pepper soup fish",
+    "Equatorial Guinea sopa de pescado recipe fish soup",
+    "sopa de pescado Guinea Ecuatorial receta tradicional",
+    "Equatoguinean fish soup recipe peanut OR tomato \"Equatorial Guinea\" soup Bioko",
+    "\"Equatorial Guinea\" \"sopa de pescado\" recipe",
+    "pepesup Guinea Ecuatorial receta pescado ingredientes gramos",
+    "Equatorial Guinea pepper soup fish recipe with step-by-step photos pepesoup Guinean cook",
+    "196 flavors OR \"international cuisine\" Equatorial Guinea fish soup recipe \"pepe soup\" Malabo",
+    "receta pepe-soup ecuatoguineano pescado picante cómo preparar cocinera guineana Malabo",
+    "Travel by Stove Equatorial Guinea \"pepper soup\" fish recipe",
+    "caldo de pescado picante guineano \"pepe sup\" receta fang bubi casera pasos fotos",
+    "\"Guinea Ecuatorial\" sopa de pescado con tomate y plátano receta chef ecuatoguineano gastronomía"
+  ],
+  "notes": "No tested, precise recipe from an Equatoguinean cook or recognized authority turned up. The top scorer (52) is Nigerian-style and needs several specialty spices. For a home cook wanting the Equatorial Guinea version with ordinary US ingredients, the My Afro Recipes pepesup (49) is the practical fallback; compare it with the Cookpad pepe-sup (fish, onion, garlic, parsley, Maggi, chile, green plantain). A Badia Spices heritage page with a pepesup recipe, and the pepesup pages on elsabordelmundo and cocinadelmundo, appeared in search but failed to load with `read`, so they were not scored; the Badia page may be worth opening by hand. Wikipedia also names a peanut version (sopa de pescado con cacahuete), but the recipes seen for it were unreliable.",
+  "verification": {
+    "state": "pass",
+    "checkedAt": "2026-11-30T20:57:03.812Z",
+    "winner": {
+      "state": "pass",
+      "status": 200,
+      "name": "Fish Pepper Soup",
+      "rating": 4,
+      "ratingCount": 132
+    },
+    "runnerUp": {
+      "state": "pass",
+      "status": 200,
+      "name": "Equatorial Guinea Pepesup"
+    }
+  }
+}

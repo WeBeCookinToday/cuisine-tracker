@@ -1,0 +1,168 @@
+{
+  "id": "bahamas",
+  "country": "Bahamas",
+  "dish": "Conch Salad",
+  "aliases": [
+    "Bahamian Conch Salad",
+    "Konk salad",
+    "Tropical conch salad (fruit variant)"
+  ],
+  "status": "found",
+  "winner": {
+    "url": "https://www.aspicyperspective.com/bahamian-conch-salad/",
+    "title": "Bahamian Conch Salad Recipe",
+    "source": "A Spicy Perspective (Sommer Collier)",
+    "score": 65,
+    "scores": {
+      "authenticity": 16,
+      "precision": 15,
+      "testing": 9,
+      "photos": 11,
+      "efficiency": 9,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Raw queen conch with tomato, sweet peppers, onion, hot pepper, orange and lime. Author is not Bahamian; she describes family visits to the Bahamas and the harbor 'Conch Man' who makes salads to order. Uses sweet orange and habanero instead of sour orange and goat pepper.",
+      "precision": "1 lb conch; cup measures for all 4 vegetables; 1/4-inch conch dice; 1 habanero (half for mild); citrus by fruit count (1 orange, 2 limes); salt to taste. No marinating time or visual cue; step says only 'chill until ready to serve'.",
+      "testing": "Author describes herself as a cooking instructor and professional recipe developer; 5.0 rating from 13 reviews. Explains that lime juice 'cooks' the conch, heat control, pinch of sugar if using lemon, do not make more than 24 hours ahead. Little deeper reasoning.",
+      "photos": "Four process photos confirmed by alt text: conch steaks on a board, diced conch, diced vegetables, adding citrus juice.",
+      "efficiency": "Chop, combine, juice, season, chill; 15 minutes stated, realistic for pre-tenderized conch.",
+      "access": "Links an online seafood seller for conch; subs given: lemon for lime, jalapeno for habanero, shrimp or fish for conch."
+    },
+    "why": "It edges That Girl Cooks Healthy on precision (cup measures and a 1/4-inch dice against unmeasured produce) while still showing four process photos."
+  },
+  "runnerUp": {
+    "url": "https://thatgirlcookshealthy.com/bahamian-conch-salad-recipe/",
+    "title": "Bahamian Conch Salad Recipe",
+    "source": "That Girl Cooks Healthy (Charla)",
+    "score": 64,
+    "scores": {
+      "authenticity": 17,
+      "precision": 12,
+      "testing": 8,
+      "photos": 14,
+      "efficiency": 8,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Calls for Bahamian goat pepper with orange and lime; author is a Caribbean food writer, not identified as Bahamian, and says it is her first Bahamian recipe on the site.",
+      "precision": "1 lb conch; produce by count and size only (1 large red pepper, 2 medium tomatoes); no dice size, no marinating time or doneness cue.",
+      "testing": "Explains that the pepper membrane holds the heat and that citrus 'pickles' the conch; mallet tip for tough thawed conch. No testing claim.",
+      "photos": "Ingredient photo plus five grouped step photos covering steps 1-20.",
+      "efficiency": "Short method, though it splits simple additions into many steps and suggests a juice extractor.",
+      "access": "Scotch bonnet for goat pepper, calamari or scallops for conch, frozen conch noted."
+    },
+    "why": "Better photos and the goat pepper, but looser measurements than the winner."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://www.aspicyperspective.com/bahamian-conch-salad/",
+      "source": "A Spicy Perspective",
+      "score": 65
+    },
+    {
+      "url": "https://thatgirlcookshealthy.com/bahamian-conch-salad-recipe/",
+      "source": "That Girl Cooks Healthy",
+      "score": 64
+    },
+    {
+      "url": "https://thisbagogirl.com/bahamian-conch-salad/",
+      "source": "This Bago Girl (Renee Robley, says she grew up in the Bahamas)",
+      "score": 62
+    },
+    {
+      "url": "https://www.nassauparadiseisland.com/blog/recipe-conch-salad",
+      "source": "Nassau Paradise Island Promotion Board",
+      "score": 55
+    },
+    {
+      "url": "https://www.publix.com/recipe/bahamian-style-conch-salad",
+      "source": "Publix (boils the conch, unlike the raw traditional dish)",
+      "score": 52
+    },
+    {
+      "url": "https://www.fieryfoodscentral.com/recipe/bahamian-conch-salad/",
+      "source": "Fiery Foods Central (Dave DeWitt)",
+      "score": 52
+    },
+    {
+      "url": "https://caribsoulbites.com/the-perfect-bahamian-conch-salad-recipe/",
+      "source": "Caribbean Soul Food (Wendy Wilson)",
+      "score": 50
+    },
+    {
+      "url": "https://www.anexplorerskitchen.com/recipes/bahamian-conch-salad-traditional-recipe-and-tropical-twist",
+      "source": "An Explorer's Kitchen (JoEllen Strump, from a Bimini conch stand)",
+      "score": 48
+    },
+    {
+      "url": "https://thetopmeal.com/conch-salad/",
+      "source": "The Top Meal (Tatiana)",
+      "score": 41
+    },
+    {
+      "url": "https://catamaranguru.com/bahamian-conch-salad/",
+      "source": "Catamaran Guru",
+      "score": 40
+    },
+    {
+      "url": "https://jamaicans.com/chef-sians-conch-salad-recipe/",
+      "source": "Jamaicans.com (Jamaican version with vinegar and Worcestershire)",
+      "score": 35
+    },
+    {
+      "url": "https://nassauguardian.net/food-drink/conch-every-way-salad-fritters-cracked-stew",
+      "source": "nassauguardian.net, 'Nassau & Beyond' magazine (Simone Bethel)",
+      "score": 62,
+      "disqualified": "Suspected content farm on a look-alike domain: not the Nassau Guardian newspaper (thenassauguardian.com), no named owner, affiliate links, hero image only; author could not be verified"
+    },
+    {
+      "url": "https://www.worldfoodwine.com/recipe/bahamian-conch-salad",
+      "source": "World Food and Wine",
+      "score": 32,
+      "disqualified": "No named author, implausible ratio (10 conch to about 2 cups vegetables); looks like generated content"
+    },
+    {
+      "url": "https://www.foodnetwork.com/recipes/conch-salad-recipe-2103585",
+      "source": "Food Network",
+      "score": 25,
+      "disqualified": "Not the Bahamian dish: pressure-cooked conch with sweet pickles and vinaigrette"
+    },
+    {
+      "url": "https://bobvivant.com/2011/06/09/bahamian-conch-salad/",
+      "source": "Bob Vivant (Harbour Island restaurant version)",
+      "score": 35,
+      "disqualified": "No ingredient amounts"
+    }
+  ],
+  "searches": [
+    "sites: Conch Salad",
+    "sites: Bahamian conch",
+    "Bahamian conch salad recipe",
+    "authentic Bahamas conch salad recipe scorched conch sour orange goat pepper",
+    "conch salad recipe",
+    "Bahamas conch salad how to make Bahamian chef recipe sour orange goat pepper step by step photos",
+    "Bahamian conch salad recipe Immaculate Bites OR Saveur OR \"Food & Wine\" conch salad Nassau",
+    "Saveur Bahamian conch salad recipe Potter's Cay",
+    "Bahamian chef conch salad recipe grandmother Nassau born cook \"conch salad\" step-by-step pictures",
+    "Nassau Guardian official website Bahamas newspaper thenassauguardian.com nassauguardian.net"
+  ],
+  "notes": "No test-kitchen version exists on Serious Eats, NYT Cooking, ATK or BBC Good Food, so the winner only modestly clears 60. For a more traditional bowl, use sour orange (or sweet orange plus extra lime) and goat or scotch bonnet pepper in the winner. The conch is eaten raw, so buy very fresh or good frozen cleaned conch and serve soon. This Bago Girl (62) has the strongest Bahamian authorship but gives no onion amount and conflicting storage advice. nassauguardian.net had a detailed recipe but was disqualified as a suspected look-alike content site. bahamaschartercenter.com and mensjournal.com returned HTTP 403.",
+  "verification": {
+    "state": "pass",
+    "checkedAt": "2026-12-01T14:16:21.143Z",
+    "winner": {
+      "state": "pass",
+      "status": 200,
+      "name": "Bahamian Conch Salad Recipe",
+      "rating": 5,
+      "ratingCount": 13
+    },
+    "runnerUp": {
+      "state": "pass",
+      "status": 200,
+      "name": "Bahamian Conch Salad Recipe"
+    }
+  }
+}

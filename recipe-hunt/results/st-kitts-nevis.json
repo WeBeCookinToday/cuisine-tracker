@@ -1,0 +1,164 @@
+{
+  "id": "st-kitts-nevis",
+  "country": "Saint Kitts and Nevis",
+  "dish": "Goat Water",
+  "aliases": [
+    "Goat water stew",
+    "Kiddy stew",
+    "Goat Water Stew (St. Kitts and Nevis)"
+  ],
+  "status": "found",
+  "winner": {
+    "url": "https://www.bbcgoodfood.com/recipes/goat-water",
+    "title": "Goat water",
+    "source": "BBC Good Food (Keshia Sakarah)",
+    "score": 65,
+    "scores": {
+      "authenticity": 21,
+      "precision": 17,
+      "testing": 13,
+      "photos": 2,
+      "efficiency": 8,
+      "access": 4
+    },
+    "evidence": {
+      "authenticity": "Author Keshia Sakarah is a chef and writer of Montserratian and Barbudan heritage and wrote Caribe: A Caribbean Cookbook with History. Cloves, pimento, mace, thyme, Scotch bonnet, browning, rum, long simmer. The description frames it as Montserrat's national dish with African and Irish roots, so it is the Montserrat style, not specifically Kittitian (no breadfruit, papaya or droppers). Thickened with cornflour rather than the flour paste in the Montserrat Cookbook version.",
+      "precision": "1 kg goat in 5cm chunks, 1 litre water, spoon measures for spices; vegetables by count with no weights, 'a few thyme sprigs', 'a large saucepan or casserole' with no size. Cues: sugar golden and caramelised, meat browned all over, meat very tender (2-2.5 hrs), sauce the consistency of single cream. Ingredient list has a stray second thickener line ('1-2 tsp plain flour or cornflour').",
+      "testing": "BBC Good Food publishes through its own test kitchen process; the page data gives no explanation of why for any step.",
+      "photos": "No step images in the structured data; the Middle East edition of the same recipe shows one main photo only. BBC page could not be fetched with WebFetch to check further.",
+      "efficiency": "Three steps; vegetable paste is blended while the goat comes to a boil; stated 30 min prep and 2.5 hr cook match the method.",
+      "access": "Goat needs a halal, Caribbean or Latin butcher; Scotch bonnet and gravy browning are specialty-aisle items with no substitute given; 'pimento' means allspice and is not explained for US cooks; molasses offered for brown sugar."
+    },
+    "why": "It beat Explorers Kitchen because it is by a cook of Montserratian heritage on a tested publication and keeps the clove, mace and Scotch bonnet profile, while the runner-up swaps in papaya, Thai chilies and a pressure cooker."
+  },
+  "runnerUp": {
+    "url": "https://explorers.kitchen/recipes/goat-water-stew/",
+    "title": "St. Kitts and Nevis: Goat Water Stew",
+    "source": "Explorers Kitchen (Patrick Jaszewski)",
+    "score": 53,
+    "scores": {
+      "authenticity": 13,
+      "precision": 18,
+      "testing": 9,
+      "photos": 2,
+      "efficiency": 6,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Written as the St. Kitts version with droppers and gravy browning, but by an outside home blogger; papaya doubled because breadfruit was unavailable, Thai chilies instead of Scotch bonnet, no cloves, pressure cooker.",
+      "precision": "Weights for goat (1.8 kg), papaya and flour, volumes elsewhere; cues for shimmering oil, knife-tender meat and grape-size droppers; no pressure cooker size.",
+      "testing": "One cook's trial with reasoning on stock over Maggi cubes, homemade browning, red vs green papaya and Dutch oven timing.",
+      "photos": "Two images in the article, no labeled process steps.",
+      "efficiency": "Pressure cooker shortens cooking; stated prep time is zero and the total omits browning in batches and pressure build-up.",
+      "access": "Substitutes given for breadfruit, buttermilk and the pressure cooker; sourcing tips for goat and green papaya; homemade browning method."
+    },
+    "why": "It is the only measured St. Kitts-labelled recipe read, but it departs further from the traditional dish."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://www.bbcgoodfood.com/recipes/goat-water",
+      "source": "BBC Good Food (Keshia Sakarah)",
+      "score": 65
+    },
+    {
+      "url": "https://www.bbcgoodfoodme.com/recipes/goat-water",
+      "source": "BBC Good Food Middle East (Keshia Sakarah), regional edition of the winner with a slightly shorter ingredient list",
+      "score": 63
+    },
+    {
+      "url": "https://explorers.kitchen/recipes/goat-water-stew/",
+      "source": "Explorers Kitchen (Patrick Jaszewski)",
+      "score": 53
+    },
+    {
+      "url": "https://discovermni.com/?p=21279",
+      "source": "Discover Montserrat, class with Dr. Gregory Julius (almost no amounts)",
+      "score": 49,
+      "disqualified": "No ingredient amounts for most ingredients"
+    },
+    {
+      "url": "https://discovermni.com/?p=21148",
+      "source": "Discover Montserrat, reprint of the Montserrat Cookbook recipe",
+      "score": 48
+    },
+    {
+      "url": "https://goodfoodonbadplates.wordpress.com/2017/12/05/not-for-the-faint-hearted-montserratian-goat-water/",
+      "source": "Good Food on Bad Plates (mash29), adapted from an Epicurious member recipe; commenters dispute authenticity",
+      "score": 46
+    },
+    {
+      "url": "https://www.fabulousfusionfood.com/recipes/misc-montserrat-goat-water",
+      "source": "FabulousFusionFood (no named author), close to the Montserrat Cookbook version",
+      "score": 44
+    },
+    {
+      "url": "https://funtimesmagazine.com/?p=31126",
+      "source": "FunTimes Magazine",
+      "score": 28,
+      "disqualified": "Generic text with no named author; soy sauce, carrots and Worcestershire version that appears templated across countries"
+    },
+    {
+      "url": "https://myvietkitchen.com/goat-water-recipe/",
+      "source": "My Viet Kitchen",
+      "score": 0,
+      "disqualified": "No named author on a Vietnamese-focused site; looks like content-farm text"
+    },
+    {
+      "url": "https://love2feed.me/recipe/goat-water/",
+      "source": "Love2Feed",
+      "score": 0,
+      "disqualified": "Reworded copy of the BBC Good Food recipe"
+    },
+    {
+      "url": "https://caribbeanbluebook.com/discover/what-to-do/cuisine-and-recipes/detail/montserrat-goat-water/",
+      "source": "Caribbean BlueBook",
+      "score": 0,
+      "disqualified": "Republished from Discover Montserrat"
+    },
+    {
+      "url": "https://app.ckbk.com/recipe/cari62159c05s001r018/goat-water",
+      "source": "ckbk (Elisabeth Lambert Ortiz)",
+      "score": 0,
+      "disqualified": "Paywalled; no ingredient amounts or steps"
+    },
+    {
+      "url": "https://myforkinglife.com/?p=21131",
+      "source": "My Forking Life",
+      "score": 0,
+      "disqualified": "Jamaican mannish water, a different dish"
+    }
+  ],
+  "searches": [
+    "sites: Goat Water",
+    "sites: goat water stew Caribbean",
+    "Goat Water recipe St. Kitts",
+    "goat water stew recipe Saint Kitts and Nevis traditional",
+    "goat water recipe Caribbean Montserrat Nevis step by step",
+    "Kittitian goat water recipe breadfruit dumplings cloves Nevisian cook",
+    "\"goat water\" recipe pounds goat meat flour cloves thyme authentic West Indian blog",
+    "Nevis goat water recipe breadfruit droppers \"goat water\" Kittitian chef how to cook at home",
+    "caribbeanpot OR \"immaculate bites\" goat water soup recipe",
+    "196 flavors goat water recipe",
+    "international cuisine \"St. Kitts\" goat water stew breadfruit green papaya droppers recipe",
+    "Antigua goat water recipe with measurements Antiguan cook blog",
+    "my grandmother's goat water recipe Nevis OR Montserrat food blog cloves mace \"droppers\" homemade",
+    "\"goat water\" St Kitts recipe \"breadfruit\" \"green papaya\" \"tomato paste\" ingredients cups pounds",
+    "Keshia Sakarah chef Caribbean heritage cookbook Caribe"
+  ],
+  "notes": "No strong Kittitian-authored recipe turned up. The winner is the Montserrat style (no breadfruit, green papaya or droppers). For a St. Kitts feel, borrow the droppers and papaya or breadfruit from the runner-up. The winner clears 60 only modestly; it has no process photos. US cooks: pimento means ground allspice, and cornflour means cornstarch. caribbeanrecipes.net (403) and boondockingrecipes.com (timeout, then 522) did not load.",
+  "verification": {
+    "state": "pass",
+    "checkedAt": "2026-12-01T16:47:05.716Z",
+    "winner": {
+      "state": "pass",
+      "status": 200,
+      "name": "Goat water"
+    },
+    "runnerUp": {
+      "state": "pass",
+      "status": 200,
+      "name": "St. Kitts and Nevis: Goat Water Stew"
+    }
+  }
+}

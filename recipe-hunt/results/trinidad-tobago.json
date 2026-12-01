@@ -1,0 +1,155 @@
+{
+  "id": "trinidad-tobago",
+  "country": "Trinidad and Tobago",
+  "dish": "Callaloo",
+  "aliases": [
+    "Trinidad callaloo",
+    "Trini callaloo",
+    "Crab and callaloo",
+    "Dasheen bush callaloo"
+  ],
+  "status": "found",
+  "winner": {
+    "url": "https://cookingwithria.com/2011/10/trinidad-callaloo/",
+    "title": "Trinidad Callaloo Recipe",
+    "source": "Cooking With Ria (Ria)",
+    "score": 75,
+    "scores": {
+      "authenticity": 23,
+      "precision": 17,
+      "testing": 12,
+      "photos": 10,
+      "efficiency": 8,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Author states she was born and raised in Trinidad and cooks in New York. Dasheen bush (or frozen spinach), ochro, pumpkin, coconut milk, green seasoning, pimento, whole hot pepper, optional crab or salted meat, swizzle stick (dhal ghutney). Explains Sunday lunch and Christmas serving and how it differs from Jamaican callaloo.",
+      "precision": "18 ingredients with amounts: 2 x 10 oz frozen spinach or 1.5-2 lb dasheen bush, 0.5-1 lb pumpkin, 0.5-1 lb okra, 1 medium carrot and onion, 2 cups coconut milk, 2 cups water, 3 tsp salt. Some ranges are wide. Cues are limited ('fully cooked and soft', very soft leaves and stems); about 1 hour on low, stir every 10-15 minutes. Heavy-bottomed pot with no capacity.",
+      "testing": "Explains keeping the pepper whole, salting lightly with salted meat, swizzle stick versus blender, cooking dasheen until very soft, thinning with hot water, freezing. 4.86 rating from only 7 votes. No test-kitchen process.",
+      "photos": "WebFetch showed ingredient shot, chopped prep, aromatics in pot, greens with thyme and peppers in pot, and swizzling, plus serving shots. No photo of the simmer or pepper removal.",
+      "efficiency": "One pot, everything added at the start, 15 minutes prep and 60 minutes cook. Optional crab or meat goes in at the start, so crab cooks the full hour.",
+      "access": "Frozen spinach for dasheen bush, calabaza fresh or frozen, Scotch bonnet, habanero or any hot pepper, canned coconut milk. Green seasoning is the one specialty item; pimentos are optional."
+    },
+    "why": "It edges the Caribbean Pot crab version by including pumpkin, aromatics and a dasheen bush quantity, with more complete amounts and better US substitutions, though it has fewer process photos."
+  },
+  "runnerUp": {
+    "url": "https://caribbeanpot.com/callaloo-the-true-spirt-of-the-islands/",
+    "title": "Trinidad Callaloo Recipe, The True Spirit Of The Islands.",
+    "source": "CaribbeanPot (Chris De La Rosa)",
+    "score": 73,
+    "scores": {
+      "authenticity": 21,
+      "precision": 16,
+      "testing": 12,
+      "photos": 13,
+      "efficiency": 7,
+      "access": 4
+    },
+    "evidence": {
+      "authenticity": "Caribbean cuisine authority; crab in shell, coconut milk, ochro, whole pepper, swizzle stick; explains Sunday lunch role and difference from Jamaican callaloo. Uses baby spinach, and the fetched ingredient list had no pumpkin.",
+      "precision": "2 x 400 ml cans coconut milk plus 2 cans water, 2 lb baby spinach, 1 lb okra, 6 garlic cloves, 2 crabs. Cue is mostly 'tender' after about 1 hour; frequent sticking means heat is too high. Deep pot, no size.",
+      "testing": "Explains why baby spinach, why whole crab over crab meat, pulsing the blender to avoid foam.",
+      "photos": "About a dozen images including ingredients, coconut milk, okra and aromatics, simmering, seasoned crab and final dish (from WebFetch).",
+      "efficiency": "One pot; crab added for the last 15 minutes.",
+      "access": "Spinach replaces dasheen; whole crab may take a fish counter; Golden Ray butter is optional."
+    },
+    "why": "Best process photos, but it is spinach-only with a leaner ingredient list and no pumpkin."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://cookingwithria.com/2011/10/trinidad-callaloo/",
+      "source": "Cooking With Ria",
+      "score": 75
+    },
+    {
+      "url": "https://caribbeanpot.com/callaloo-the-true-spirt-of-the-islands/",
+      "source": "CaribbeanPot (Chris De La Rosa)",
+      "score": 73
+    },
+    {
+      "url": "https://caribbeanpot.com/salted-pigtail-callaloo-recipe/",
+      "source": "CaribbeanPot (Chris De La Rosa), salted pigtail version",
+      "score": 72
+    },
+    {
+      "url": "https://thisbagogirl.com/tobago-crab-callaloo-recipe/",
+      "source": "This Bago Girl (Renee Robley)",
+      "score": 63
+    },
+    {
+      "url": "https://www.foodienationtt.com/single-post/2019/04/05/how-to-make-trini-callaloo",
+      "source": "Foodie Nation TT",
+      "score": 58
+    },
+    {
+      "url": "https://oldwayspt.org/recipe/trinidadian-callaloo/",
+      "source": "Oldways (Brianne Brathwaite)",
+      "score": 50
+    },
+    {
+      "url": "https://www.foodienationtt.com/single-post/trini-callaloo-with-crab-recipe-by-chef-jeremy-lovell",
+      "source": "Foodie Nation TT (Chef Jeremy Lovell)",
+      "score": 50
+    },
+    {
+      "url": "https://palatablepastime.com/2013/10/09/trinidad-callaloo-soup/",
+      "source": "Palatable Pastime (Sue Lau)",
+      "score": 48
+    },
+    {
+      "url": "https://www.simplytrinicooking.com/callaloo/",
+      "source": "Simply Trini Cooking (Felix)",
+      "score": 44
+    },
+    {
+      "url": "https://caribsoulbites.com/trinidadian-callaloo-crab-recipe-for-sunday-lunch/",
+      "source": "Caribbean Soul Food (Wendy Wilson)",
+      "score": 42
+    },
+    {
+      "url": "https://eatahfoodtt.com/mmhmm/callaloo-dasheen/",
+      "source": "EatAhFood TT",
+      "score": 41
+    },
+    {
+      "url": "https://www.foodnetwork.com/recipes/crab-and-callaloo-recipe-1914843",
+      "source": "Food Network",
+      "score": 31
+    },
+    {
+      "url": "https://www.ciaprochef.com/trinidadandtobago/trinidads-callaloo/",
+      "source": "CIA ProChef (Chef Khalid Muhammad)",
+      "score": 0,
+      "disqualified": "No ingredient amounts or steps on the page"
+    }
+  ],
+  "searches": [
+    "sites: Callaloo",
+    "Trinidad callaloo recipe dasheen leaves ochro coconut milk",
+    "Trinidadian callaloo recipe",
+    "Trini callaloo recipe with crab, swizzle stick, step by step photos",
+    "Trinidad callaloo recipe Simply Trini Cooking OR Trini Gourmet dasheen bush",
+    "Saveur OR \"Food & Wine\" Trinidad callaloo soup recipe dasheen okra crab Trinidadian chef",
+    "Trinidad callaloo recipe Immaculate Bites OR Food52 OR \"Bon Appetit\" OR Simply Recipes dasheen okra",
+    "Trini callaloo recipe Foodie Nation Trini Cooking With Natasha dasheen bush swizzle",
+    "caribbeanpot Chris De La Rosa callaloo recipe dasheen bush pumpkin pigtail step-by-step"
+  ],
+  "notes": "No test-kitchen recipe for the Trinidadian dish turned up; Serious Eats, ATK and BBC Good Food had none, and the one NYT Cooking hit ('Leafy Greens With Tomato and Onion') was not read, its title suggesting a different style of callaloo. The top three are close. If using real dasheen bush it must be cooked thoroughly (raw or undercooked leaves irritate the mouth and throat). In the winner, consider adding crab for only the final stretch of cooking (the runner-up uses 15 minutes). Taste the Islands (tastetheislandstv.com/trinidadian-callaloo/) came back as unreadable compressed data and was not scored. The Food Network version adds dasheen leaves after the simmer with no further cooking, so avoid it.",
+  "verification": {
+    "state": "pass",
+    "checkedAt": "2026-11-30T20:57:15.076Z",
+    "winner": {
+      "state": "pass",
+      "status": 200,
+      "name": "Trinidad Callaloo Recipe",
+      "rating": 4.86,
+      "ratingCount": 7
+    },
+    "runnerUp": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    }
+  }
+}

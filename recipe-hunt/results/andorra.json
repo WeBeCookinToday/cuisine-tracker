@@ -1,0 +1,216 @@
+{
+  "id": "andorra",
+  "country": "Andorra",
+  "dish": "Trinxat",
+  "aliases": [
+    "Trinxat de la Cerdanya",
+    "Trinxat amb rosta",
+    "Trinxat de muntanya",
+    "Pyrenean potato and cabbage cake"
+  ],
+  "status": "found",
+  "winner": {
+    "url": "https://teresafoodrecipes.blogspot.com/2020/08/trinxat-de-cerdanya-traditional-catalan.html?m=0",
+    "title": "Trinxat de Cerdanya (traditional Catalan recipe)",
+    "source": "Homecooking with Teresa (blog)",
+    "score": 64,
+    "scores": {
+      "authenticity": 18,
+      "precision": 14,
+      "testing": 6,
+      "photos": 14,
+      "efficiency": 8,
+      "access": 4
+    },
+    "evidence": {
+      "authenticity": "Boil cabbage and potatoes, mash, fry speck and garlic, brown omelette-style in the pork fat; gives the traditional serving with speck and garlic on top; names Cerdanya and winter cabbage. Author used wombok (napa) instead and shows no personal tie to the region.",
+      "precision": "1 kg potatoes, 300 g speck, 5 garlic cloves; cabbage is '1/2 wombok' with no weight; oil, lard and salt unmeasured; 25-minute boil; golden-brown cues for speck and garlic, 'gently brown' for the cake; no pan size.",
+      "testing": "Author cooked and photographed it; little reasoning beyond cabbage choice and the dish's cold-weather origin.",
+      "photos": "About 10 step photos mapped to boiling, draining, speck cutting and frying, garlic, mixing, portioning, pan cooking and serving.",
+      "efficiency": "Potatoes and cabbage boil in one pot; speck pan reused for the cakes; short, no extra steps.",
+      "access": "All at a US grocery (wombok is napa cabbage; speck or bacon; lard); says any cabbage works."
+    },
+    "why": "Its step-by-step photos plus metric weights for potato and pork put it ahead of Lianna's post, which shows only two actual cooking-stage photos and gives weaker cues."
+  },
+  "runnerUp": {
+    "url": "https://whereintheworldislianna.com/food/recipes-food/andorra-trinxat-recipe/",
+    "title": "Andorra - Trinxat Recipe",
+    "source": "Where in the World is Lianna (blog)",
+    "score": 56,
+    "scores": {
+      "authenticity": 18,
+      "precision": 14,
+      "testing": 6,
+      "photos": 8,
+      "efficiency": 7,
+      "access": 3
+    },
+    "evidence": {
+      "authenticity": "Says it is based on the Visit Andorra recipe; includes salted herring, bacon, onion and garlic.",
+      "precision": "1.5 kg potatoes in 1-inch chunks, 1 winter cabbage, 6 bacon slices, 3 herrings; about 20 min boil and 5 min per batch; no browning cue; 'medium frying pan' only.",
+      "testing": "Author cooked it and reports she would serve the herring on the side next time; no technique reasoning.",
+      "photos": "Captioned photos, but only mashing and pan cooking are cooking stages; the rest are raw ingredients and a hero shot.",
+      "efficiency": "One pot, then 2-3 pan batches.",
+      "access": "Salted herring is specialty and no substitute is given."
+    },
+    "why": "Tied on points with the Arguinano recipe but wins on precision."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://teresafoodrecipes.blogspot.com/2020/08/trinxat-de-cerdanya-traditional-catalan.html?m=0",
+      "source": "Homecooking with Teresa",
+      "score": 64
+    },
+    {
+      "url": "https://whereintheworldislianna.com/food/recipes-food/andorra-trinxat-recipe/",
+      "source": "Where in the World is Lianna",
+      "score": 56
+    },
+    {
+      "url": "https://www.cocinatis.com/receta/trinxat.html",
+      "source": "Hogarmania (Karlos Arguinano), redirect target of this URL; 7 process photos, vague amounts, adds onion, paprika and chilli",
+      "score": 56
+    },
+    {
+      "url": "https://receptesdecasa.wordpress.com/2015/02/24/trinxat-de-cerdanya-lautentic/",
+      "source": "Receptes de casa (Montse), Catalan; weights and reasoning, no process photos, pressure cooker",
+      "score": 55
+    },
+    {
+      "url": "https://www.thefooddictator.com/the-hirshon-andorran-trinxat-with-romesco-sauce/",
+      "source": "The Food Dictator; most precise (pounds, 10-inch skillet, cues) but no process photos",
+      "score": 52
+    },
+    {
+      "url": "https://cookpad.com/eeuu/recetas/17257981",
+      "source": "Cookpad (Marisa Marcos Ortega); 6 step photos, very vague amounts",
+      "score": 50
+    },
+    {
+      "url": "http://www.cocinandoconcatman.com/recetas/recetas-verduras-hortalizas/trinxat.html",
+      "source": "Cocinando con CatMan",
+      "score": 49
+    },
+    {
+      "url": "https://www.sbs.com.au/food/recipe/pork-belly-with-potato-and-cabbage-mash-trinxat-de-la-cerdanya/bt3lxe9nq",
+      "source": "SBS Food (Luis Leon); served as pork belly with loose mash, no crisped cake",
+      "score": 48
+    },
+    {
+      "url": "https://www.barcelona-metropolitan.com/eating-and-drinking/recipe-trinxat/",
+      "source": "Barcelona Metropolitan (Toni Rocamora)",
+      "score": 47
+    },
+    {
+      "url": "https://visitandorra.com/en/gastronomy/andorran-recipes/trinxat-amb-rosta-cabbage-potato-and-pork-crackling/",
+      "source": "Visit Andorra (from M. Dolors Ribes Roige, Cuina casolana d'Andorra); most authentic, but thin method and onion missing from ingredient list",
+      "score": 46
+    },
+    {
+      "url": "https://globaltableadventure.com/recipe/recipe-trinxat/",
+      "source": "Global Table Adventure (Sasha Martin)",
+      "score": 46
+    },
+    {
+      "url": "https://www.publico.es/culturas/recetas/receta-trinxat-pirineo.html",
+      "source": "Publico (Javier Rada)",
+      "score": 44
+    },
+    {
+      "url": "https://www.tapasmagazine.es/en/how-to-prepare-trinxat-the-catalan-recipe-proposed-by-jose-andres-for-the-winter-season/",
+      "source": "Tapas Magazine (after Jose Andres)",
+      "score": 43
+    },
+    {
+      "url": "https://www.directoalpaladar.com/recetas-de-legumbres-y-verduras/trinxat-cerdanya-deliciosa-receta-tradicional-apenas-tres-ingredientes",
+      "source": "Directo al Paladar",
+      "score": 42
+    },
+    {
+      "url": "https://www.elnacional.cat/en/gastronomy/catalan-classics-trinxat-four-ingredients_408859_102.html",
+      "source": "ElNacional.cat (chef Oscar Manresa); video-led with brief text",
+      "score": 41
+    },
+    {
+      "url": "https://anglophone-direct.com/trinxat-cabbage-and-potato-cake/",
+      "source": "P-O Life (Kate)",
+      "score": 41
+    },
+    {
+      "url": "https://www.foodnetwork.com/recipes/trinxat-recipe-1940465",
+      "source": "Food Network; kale and chard, served as an unfried mound",
+      "score": 39
+    },
+    {
+      "url": "https://www.directoalpaladar.com/recetas-de-verduras/barata-facil-nutritiva-recetas-iconicas-cataluna-este-plato-todoterreno-panceta-todo-que-tu-finde-necesita",
+      "source": "Directo al Paladar (Jaime de las Heras, 2024)",
+      "score": 0,
+      "disqualified": "No ingredient amounts"
+    },
+    {
+      "url": "https://www.directoalpaladar.com/recetas-de-legumbres-y-verduras/panceta-patata-sabor-plato-catalan-que-sabe-a-alta-montana-que-facil-como-barato",
+      "source": "Directo al Paladar (Jaime de las Heras, 2026)",
+      "score": 0,
+      "disqualified": "No ingredient amounts"
+    },
+    {
+      "url": "https://www.mangiamccann.com/post/soul-warming-trinxat-potatoes-and-cabbage-and-pancetta",
+      "source": "Mangia McCann (adapted from Williams Sonoma); leeks and napa served as a loose saute",
+      "score": 37
+    },
+    {
+      "url": "https://travelshelper.com/world-of-food/andorras-national-food/trinxat/",
+      "source": "Travel S Helper",
+      "score": 0,
+      "disqualified": "Generic text with no named author; appears to be content-farm material"
+    },
+    {
+      "url": "https://forkandsalt.com/recipes/andorran/trinxat",
+      "source": "Fork and Salt",
+      "score": 0,
+      "disqualified": "Signs of AI generation (keyword stuffing, self-contradicting tips, implausible calories)"
+    },
+    {
+      "url": "https://joseandres.substack.com/p/easy-catalan-comfort-food-perfect",
+      "source": "Longer Tables (Jose Andres)",
+      "score": 0,
+      "disqualified": "Paywalled: amounts and steps not readable"
+    },
+    {
+      "url": "https://app.ckbk.com/recipe/span39942c10s001r009/pyrenean-potato-and-kale-cake",
+      "source": "ckbk (Anya von Bremzen, The New Spanish Table)",
+      "score": 0,
+      "disqualified": "Method not accessible (structured data has ingredients but no steps; page fetch returned 403)"
+    }
+  ],
+  "searches": [
+    "sites: Trinxat",
+    "Trinxat recipe Andorra cabbage potato bacon",
+    "trinxat de la Cerdanya receta col patata panceta",
+    "Trinxat recipe",
+    "recepta trinxat de la Cerdanya col d'hivern patates rosta pas a pas",
+    "trinxat receta paso a paso con fotos blog de cocina catalana col patata rosta",
+    "196 flavors trinxat Andorra traditional recipe OR Saveur OR \"Food & Wine\" trinxat Pyrenees potato cabbage cake",
+    "trinxat savoy cabbage russet potatoes fatback salt pork 10-inch skillet recipe Saveur",
+    "Colman Andrews Catalan Cuisine trinxat de la Cerdanya recipe",
+    "\"trinxat\" Spain on a Fork OR \"The Spruce Eats\" OR \"Spanish Sabores\" Catalan potato cabbage cake step by step photos",
+    "Saveur trinxat Catalan cabbage and potato cake recipe (saveur.com, food52.com)"
+  ],
+  "notes": "The winner is only a modest pass (64). It uses napa (wombok) cabbage; for a traditional result use savoy or another sturdy winter cabbage, as the page allows. No test-kitchen version turned up on Serious Eats, NYT, ATK or BBC Good Food. If you prefer precision over photos, the Food Dictator recipe (52) gives pound weights, a 10-inch skillet and doneness cues; a search snippet suggested a similar text is attributed to Saveur, but that original was not found or verified. Anya von Bremzen's version on ckbk may be worth checking with a ckbk login or in The New Spanish Table. The official Visit Andorra recipe is the best authenticity reference.",
+  "verification": {
+    "state": "warn",
+    "reason": "page loads but has no Recipe structured data",
+    "checkedAt": "2026-12-01T16:46:48.779Z",
+    "winner": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    },
+    "runnerUp": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    }
+  }
+}

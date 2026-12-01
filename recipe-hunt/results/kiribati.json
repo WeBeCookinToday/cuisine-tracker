@@ -1,0 +1,175 @@
+{
+  "id": "kiribati",
+  "country": "Kiribati",
+  "dish": "Coconut Reef Fish",
+  "aliases": [
+    "te ika mata (Kiribati raw fish in coconut cream, per travel and recipe sites)",
+    "ika mata",
+    "ika vakalolo / fish lolo (Fijian cooked equivalent)"
+  ],
+  "status": "none-found",
+  "winner": {
+    "url": "https://tasty.co/recipe/fijian-fish-lolo",
+    "title": "Fijian Fish Lolo Recipe by Tasty",
+    "source": "Tasty (Ronica Rupan-Tompkins)",
+    "score": 54,
+    "scores": {
+      "authenticity": 11,
+      "precision": 19,
+      "testing": 10,
+      "photos": 1,
+      "efficiency": 8,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "A Fijian cooked fish in coconut milk, not a Kiribati recipe. Pan-fried floured fish simmered with coconut milk and cream, served with cassava, taro or rice. Adds bok choy and spinach; no author bio or regional background seen.",
+      "precision": "1.5 lb fish; spoon, cup and 13.5 oz can measures; produce counted (1/2 onion, 2 roma tomatoes) without weights; sensory cues on most steps (golden crust, translucent onion, gentle simmer, fish flakes easily); 'large skillet' with no size; no temperatures.",
+      "testing": "Publisher recipe with a few reasons (do not boil or the coconut milk may split; layering order keeps fish from breaking). No testing notes on the page. Schema rating 5 from 9 ratings.",
+      "photos": "No step photos; hero image only.",
+      "efficiency": "30 minutes stated (15 prep, 15 cook), one skillet, 10-minute marinade; plausible but tight.",
+      "access": "All items at a US grocery; cassava and taro are optional sides with rice as an alternative."
+    },
+    "why": "It has more complete measurements and doneness cues than the LACMA ika vakalolo, though LACMA has the stronger cultural context."
+  },
+  "runnerUp": {
+    "url": "https://unframed.lacma.org/2020/10/09/cooking-lacma%E2%80%94fijian-dish-ika-vakalolo-fish-coconut-cream",
+    "title": "Cooking with LACMA: Fijian Dish Ika Vakalolo (fish with coconut cream)",
+    "source": "LACMA Unframed (Vivian Lin, with chef Chandra Williams)",
+    "score": 52,
+    "scores": {
+      "authenticity": 13,
+      "precision": 17,
+      "testing": 7,
+      "photos": 2,
+      "efficiency": 8,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Fijian-born chef (Indo-Fijian) and restaurant owner; explains ika and lolo and the usual cassava or taro sides. Fijian, not Kiribati; uses salmon, bok choy and spinach.",
+      "precision": "24 oz fish in four 6 oz pieces, cup and spoon measures; golden-brown cue for frying, other steps mostly timed; pan size not given.",
+      "testing": "Chef-developed for a museum exhibition; little reasoning about technique.",
+      "photos": "Finished-plate photos and a video demonstration; no photos between the steps.",
+      "efficiency": "One pan, short cook, no wasted steps.",
+      "access": "All US grocery items."
+    },
+    "why": "Better sourced than Tasty but less precise on doneness."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://tasty.co/recipe/fijian-fish-lolo",
+      "source": "Tasty (Ronica Rupan-Tompkins)",
+      "score": 54
+    },
+    {
+      "url": "https://unframed.lacma.org/2020/10/09/cooking-lacma%E2%80%94fijian-dish-ika-vakalolo-fish-coconut-cream",
+      "source": "LACMA Unframed",
+      "score": 52
+    },
+    {
+      "url": "https://nadialim.com/fijian-coconut-fish-with-tomato-spinach-and-rice/",
+      "source": "Nadia Lim",
+      "score": 46
+    },
+    {
+      "url": "https://fabulousfusionfood.com/recipes/misc-kirabati-ika-mata",
+      "source": "Fabulous Fusion Food (Kiribati ika mata, no named author)",
+      "score": 43
+    },
+    {
+      "url": "https://www.rnz.co.nz/collections/recipes/oka-raw-fish-with-coconut-cream",
+      "source": "RNZ Recipes (Timena Apa, Samoan oka)",
+      "score": 43
+    },
+    {
+      "url": "https://www.sbs.com.au/food/recipes/rarotonga-raw-fish-salad-coconut-ika-mata",
+      "source": "SBS Food (Chelsey Davies, Rarotongan ika mata)",
+      "score": 42
+    },
+    {
+      "url": "https://www.oneworldwhisk.com/post/kiribati-coconut-tuna-ceviche-with-taro-chips-ika-mata",
+      "source": "One World Whisk (Kiribati ika mata)",
+      "score": 39
+    },
+    {
+      "url": "https://www.agonline.co.nz/recipes/creamy-coconut-raw-fish-ika-mata-kokonati-kirimi",
+      "source": "AG Online (no named author)",
+      "score": 39
+    },
+    {
+      "url": "https://sites.google.com/isn.school.fj/sustainable-fish-seafood-recip/tagici",
+      "source": "Fijian school recipe site (Tagici Sowane)",
+      "score": 34
+    },
+    {
+      "url": "https://www.sbs.com.au/food/recipes/umu-cooked-fish",
+      "source": "SBS Food (Peter Kuruvita)",
+      "score": 32
+    },
+    {
+      "url": "https://www.midweekkauai.com/entertainment/fish-dish-with-a-marshallese-flair/",
+      "source": "MidWeek Kaua'i (Diana Helfand)",
+      "score": 32
+    },
+    {
+      "url": "https://www.thecoconet.tv/coco-cookbook/coco-cooking/ika-lolo-fijian-fish-in-coconut-cream/",
+      "source": "The Coconet TV",
+      "score": 31
+    },
+    {
+      "url": "https://www.sbs.com.au/food/recipe/wai-tom-donu/j95i9jfvf",
+      "source": "SBS Food (Lance Seeto)",
+      "score": 31
+    },
+    {
+      "url": "https://cooking.nytimes.com/recipes/1025936-malaay-qumbe-coconut-fish-curry",
+      "source": "NYT Cooking (Ifrah F. Ahmed)",
+      "score": 0,
+      "disqualified": "Not the dish: Somali spiced coconut fish curry"
+    },
+    {
+      "url": "https://www.196flavors.com/kiribati-te-bua-toro-ni-baukin/",
+      "source": "196 flavors",
+      "score": 0,
+      "disqualified": "Not the dish: Kiribati pumpkin, cabbage and tinned meat bake with no fish or coconut"
+    }
+  ],
+  "searches": [
+    "sites: Coconut Reef Fish",
+    "sites: fish in coconut cream",
+    "sites: ika vakalolo",
+    "sites: poisson cru",
+    "sites: kokoda",
+    "Kiribati coconut fish recipe",
+    "Kiribati te ika fish in coconut cream recipe traditional I-Kiribati",
+    "coconut reef fish recipe Pacific Islands",
+    "Kiribati traditional food fish boiled in coconut cream \"te ika\" recipe Tarawa cooking",
+    "Pacific Community SPC fish recipe Kiribati reef fish coconut cream cookbook",
+    "I-Kiribati cook recipe fish coconut cream onion \"Kiribati\" home cooking \"te ika\" tuna soup coconut milk",
+    "Pasifika Plates SPC Kiribati recipe fish coconut cream",
+    "Pacific fish simmered in coconut cream recipe lolo reef fish authentic Tuvalu Kiribati Micronesia",
+    "ika vakalolo recipe fish in coconut milk step by step photos",
+    "Samoan or Pacific \"coconut fish\" recipe snapper coconut cream Peter Kuruvita OR Robert Oliver \"Me'a Kai\" fish lolo",
+    "Marshall Islands OR Kiribati fish cooked in coconut milk onion simple island recipe jaibo reef fish soup coconut",
+    "Fijian fish in lolo recipe snapper coconut cream authentic Fijian cook step by step",
+    "\"coconut fish\" Pacific recipe pan fried snapper coconut cream sauce process photos Pacific Islander food blog fish lolo \"step\"",
+    "\"Kiribati\" recipe fish internationalcuisine OR \"global table adventure\" OR \"cooking the world\" coconut fish with step-by-step photos"
+  ],
+  "notes": "No tested or authoritative Kiribati recipe for coconut reef fish turned up; nothing reached 60. The Kiribati-labelled recipes read are raw ika mata from small blogs. The best cooked options are Fijian. A 99dinner 'Te Bua Toro' coconut fish stew returned HTTP 403 and was not scored. The SPC Pasifika Plates PDF, a possible lead for a Kiribati recipe, also returned 403 on WebFetch. If a raw dish is acceptable, the Fabulous Fusion Food ika mata (43) is the best Kiribati-labelled page read.",
+  "verification": {
+    "state": "pass",
+    "checkedAt": "2026-12-01T16:46:52.418Z",
+    "winner": {
+      "state": "pass",
+      "status": 200,
+      "name": "Fijian Fish Lolo Recipe by Tasty",
+      "rating": 5,
+      "ratingCount": 9
+    },
+    "runnerUp": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    }
+  }
+}

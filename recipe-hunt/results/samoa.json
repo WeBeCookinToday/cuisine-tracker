@@ -1,0 +1,183 @@
+{
+  "id": "samoa",
+  "country": "Samoa",
+  "dish": "Palusami",
+  "aliases": [
+    "palu sami",
+    "lu'au palusami"
+  ],
+  "status": "found",
+  "winner": {
+    "url": "https://www.foodandwine.co.nz/about-us/news/chef-marlenes-palusami-recipe",
+    "title": "Chef Marlene's Palusami Recipe",
+    "source": "New Zealand School of Food and Wine (Chef Marlene)",
+    "score": 66,
+    "scores": {
+      "authenticity": 13,
+      "precision": 18,
+      "testing": 11,
+      "photos": 12,
+      "efficiency": 8,
+      "access": 4
+    },
+    "evidence": {
+      "authenticity": "Young taro leaves, coconut cream and onion in baked foil parcels, served with green bananas or taro. Adds lemon juice and optional chilli. The page never mentions Samoa, the umu or the author's background.",
+      "precision": "12 parcels: 36-48 young leaves (3-4 each), 600 ml coconut cream, 120 ml coconut milk, about 2 tbsp lemon, about 1 tsp salt, 1 medium onion (no weight); 30 x 30 cm foil squares, 1/4 cup filling per parcel, just under 1 cm water in a deep dish (dish size not given); 180C/350F for 1.5-2 hours until leaves are deep dark green and very tender.",
+      "testing": "Cooking-school recipe. Explains that calcium oxalate in raw taro requires the full cooking time, and that the water in the dish makes steam to stop drying and scorching.",
+      "photos": "About seven process and serving photos: filling spooned onto leaves, leaf prep, wrapped parcels, twisting the foil, unpacking and opening a parcel, finished dish.",
+      "efficiency": "Simple mix, wrap and bake with little hands-on waste; the long bake is realistic for taro leaves.",
+      "access": "Fresh young taro leaves are the hard item (Asian or Pacific markets); blanched cabbage leaves are offered as a substitute. The rest is standard grocery."
+    },
+    "why": "It has the best mix of measured quantities, a doneness cue, safety reasoning and real assembly photos, ahead of the Polynesian Cultural Center version, which has fewer photos, a weaker doneness cue and a 4-hour cook."
+  },
+  "runnerUp": {
+    "url": "https://www.polynesia.com/blog/palusami-recipe",
+    "title": "Easy Palusami Recipe",
+    "source": "Polynesian Cultural Center blog (no named author)",
+    "score": 61,
+    "scores": {
+      "authenticity": 17,
+      "precision": 16,
+      "testing": 11,
+      "photos": 6,
+      "efficiency": 6,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Polynesian institution; young taro leaves stacked in the palm, coconut milk, onion, salt; ti-leaf wrapping given as the authentic variation. No named author and little Samoa-specific context seen.",
+      "precision": "4-6 leaves per serving, two 13.5 oz cans, 1 medium-large onion, salt to taste, 1/2 to 1 cup filling, 8x13 pan with 1.5 in water, 350 degrees for 3.5-4 hours or steam at least 4 hours; doneness is only 'tender'. The filling volume does not quite cover 8 servings at the upper amount.",
+      "testing": "Explains oxalate irritation, which leaves to discard (red stems, thick stem and stem junction), and a can-chilling trick to get thick coconut cream.",
+      "photos": "Two process photos (ingredients, folding the leaf) plus a hero and a ti-leaf parcel photo.",
+      "efficiency": "3.5-4 hours or more of cooking, far longer than other versions.",
+      "access": "Canned coconut milk; full spinach version for mainland cooks."
+    },
+    "why": "Strong safety guidance and a mainland spinach option, but thinner photos and vaguer doneness than the winner."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://www.foodandwine.co.nz/about-us/news/chef-marlenes-palusami-recipe",
+      "source": "New Zealand School of Food and Wine (Chef Marlene)",
+      "score": 66
+    },
+    {
+      "url": "https://www.polynesia.com/blog/palusami-recipe",
+      "source": "Polynesian Cultural Center",
+      "score": 61
+    },
+    {
+      "url": "https://stfrancis.school.nz/wp-content/uploads/2021/06/Palusami.pdf",
+      "source": "Garden to Table PDF, adapted from Robert Oliver's Mea'ai Samoa (hosted by St Francis School)",
+      "score": 58
+    },
+    {
+      "url": "https://cdn.thorneharbour.org/media/documents/PALUSAMI_by_Latoya_Hoeg_reduced.pdf",
+      "source": "Latoya Hoeg (Samoan cook), Thorne Harbour Health 'The Bent Spoon'",
+      "score": 47
+    },
+    {
+      "url": "https://www.heartfoundation.org.nz/wellbeing/healthy-recipes/palusami-taro-leaves-with-lite-coconut-cream",
+      "source": "Heart Foundation New Zealand (8 serves)",
+      "score": 46
+    },
+    {
+      "url": "https://veganphysicist.com/kiribati-vegan-palusami/",
+      "source": "Vegan Physicist (Kiribati version)",
+      "score": 40
+    },
+    {
+      "url": "https://sites.google.com/uci.edu/sharingcomfortandcare/recipes/palusami",
+      "source": "Aleni Fepulea'i, collected by Shine Kim (UCI)",
+      "score": 38
+    },
+    {
+      "url": "https://dinnerbydennis.com/palusami/",
+      "source": "Dinner by Dennis (Fijian, Swiss chard and corned beef)",
+      "score": 38
+    },
+    {
+      "url": "https://www.heartfoundation.org.nz/wellbeing/healthy-recipes/palusami",
+      "source": "Heart Foundation New Zealand (1 serve)",
+      "score": 37
+    },
+    {
+      "url": "https://palms.org.au/2018/04/09/palusami-recipe/",
+      "source": "Palms Australia (Peace Corps Samoa recipe book); 30-minute bake looks too short for taro leaf",
+      "score": 36
+    },
+    {
+      "url": "https://www.angsarap.net/2017/10/06/palu-sami/",
+      "source": "Ang Sarap (Raymund), corned beef version",
+      "score": 33
+    },
+    {
+      "url": "https://travelfoodatlas.com/palusami-recipe",
+      "source": "Travel Food Atlas",
+      "score": 30
+    },
+    {
+      "url": "https://thekokosamoa.com/blogs/recipes/palusami-recipe-history-tips-serving-ideas-the-koko-samoa",
+      "source": "The Koko Samoa",
+      "score": 33,
+      "disqualified": "No ingredient amounts"
+    },
+    {
+      "url": "https://notjuststew.com/d/OC-12/palusami-samoa/",
+      "source": "Not Just Stew",
+      "score": 25,
+      "disqualified": "Reads as machine-compiled research with no named author; no leaf amounts and four bare steps"
+    },
+    {
+      "url": "https://pacificislandrecipe.com/palusami-recipe/",
+      "source": "Pacific Island Recipe",
+      "score": 20,
+      "disqualified": "Generic content-farm text with no named author"
+    },
+    {
+      "url": "https://galavante.com/food-drink-recipes/recipes/palusami/",
+      "source": "Galavante (Laucala Island, Fiji)",
+      "score": 20,
+      "disqualified": "No ingredient amounts"
+    },
+    {
+      "url": "https://app.ckbk.com/recipe/trad38196c09s001r002/palusami",
+      "source": "ckbk (Jennifer Brennan)",
+      "score": 20,
+      "disqualified": "Method is paywalled and not returned; collard and spinach adaptation"
+    },
+    {
+      "url": "https://www.thecoconet.tv/coco-cookbook/pacific-recipes-and-food-tips/fijian-palusami-recipe/",
+      "source": "The Coconet TV",
+      "score": 0,
+      "disqualified": "No recipe on the page, only a link elsewhere (video-based)"
+    }
+  ],
+  "searches": [
+    "sites: Palusami",
+    "Samoan palusami recipe taro leaves coconut cream",
+    "palusami recipe",
+    "faalifu palusami fa'asamoa recipe lu'au pe'epe'e traditional umu",
+    "how to make Samoan palusami step by step photos Samoan cook blog umu oven",
+    "palusami recipe Samoan chef OR author \"palusami\" taro leaves corned beef home oven grams",
+    "Robert Oliver OR Henrietta palusami recipe Samoa Me'a Kai Pacific cookbook",
+    "\"palusami\" recipe Samoan family \"my mum\" OR \"my nana\" step-by-step pictures taro leaves bake 2 hours foil",
+    "Samoan food blog palusami recipe \"luau\" leaves \"pe'epe'e\" coconut cream how to wrap",
+    "SBS Food OR Saveur OR RNZ palusami recipe Samoan chef taro leaves baked coconut cream"
+  ],
+  "notes": "No test-kitchen version turned up on Serious Eats, NYT Cooking, ATK or BBC Good Food. The winner is not framed as Samoan and adds lemon and optional chilli; leave the chilli out for a plainer parcel. For a Samoan-rooted cross-check, see the Garden to Table PDF adapted from Robert Oliver's Mea'ai Samoa (58, no photos) or Latoya Hoeg's PDF (47, loose amounts). Taro leaves must be cooked until very soft because of calcium oxalate, so do not rely on 30-45 minute versions. In the US, look for fresh taro (luau) leaves at Asian, Pacific or Hawaiian markets; cabbage, spinach or chard are the substitutes sources use, with shorter cooking for spinach.",
+  "verification": {
+    "state": "warn",
+    "reason": "page loads but has no Recipe structured data",
+    "checkedAt": "2026-12-01T16:47:02.225Z",
+    "winner": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    },
+    "runnerUp": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    }
+  }
+}

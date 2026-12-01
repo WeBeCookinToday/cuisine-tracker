@@ -1,0 +1,166 @@
+{
+  "id": "luxembourg",
+  "country": "Luxembourg",
+  "dish": "Judd mat Gaardebounen",
+  "aliases": [
+    "Judd mat Gaardebounen",
+    "Smoked pork collar with broad beans",
+    "Smoked pork neck with fava beans",
+    "Collet de porc fumé aux fèves des marais",
+    "Räucherhals mit Saubohnen"
+  ],
+  "status": "found",
+  "winner": {
+    "url": "https://anneskitchen.lu/judd-mat-gaardebounen/",
+    "title": "Judd mat Gaardebounen",
+    "source": "Anne's Kitchen (Anne Faber, Luxembourg)",
+    "score": 60,
+    "scores": {
+      "authenticity": 22,
+      "precision": 16,
+      "testing": 10,
+      "photos": 0,
+      "efficiency": 9,
+      "access": 3
+    },
+    "evidence": {
+      "authenticity": "Luxembourg site tied to cookbook author Anne Faber (no byline on the page; links point to Anne Faber); recipe filmed for RTL Today 'Tastes of Luxembourg'. Traditional method: bring uncooked smoked Judd to a boil and drain to desalt, simmer 2 h with carrot, leek, bay, onion and cloves, browned-flour sauce with white wine, broth, cream and summer savoury (Bounekraitchen), served with boiled potatoes and Luxembourg mustard. Little regional history.",
+      "precision": "1 kg Judd, 400 g jarred broad beans, 30 g butter, 30 g flour, 100 ml wine, 40 ml cream, 3 tsp savoury, about 280 ml broth; aromatics by count only; serves 4. Cue: flour fried about 5 min until browning and nutty; wine cooked until it thickens. Meat is time only (2 h), no temperature or tenderness cue, no pot size.",
+      "testing": "Published cookbook author and TV recipe; minimal reasoning (desalting, keeping the meat in the broth until serving and reserving some for the sauce, browning the flour).",
+      "photos": "Hero image only (confirmed by WebFetch); no step photos and no embedded video.",
+      "efficiency": "Sauce is made while the meat is done and resting; jarred beans avoid podding; no wasted steps.",
+      "access": "Offers boneless smoked gammon if Judd is unavailable (British term; a US cook would use a smoked pork shoulder or cottage ham). Jarred broad beans can be hard to find in the US and no frozen option is given."
+    },
+    "why": "It is the only candidate from a Luxembourg cookery authority with a complete, metric, traditional method, edging The Foreign Fork, which swaps in pre-sliced supermarket ham."
+  },
+  "runnerUp": {
+    "url": "https://foreignfork.com/judd-mat-gaardebounen/",
+    "title": "Judd Mat Gaardebounen",
+    "source": "The Foreign Fork (Alexandria Drzazgowski)",
+    "score": 58,
+    "scores": {
+      "authenticity": 7,
+      "precision": 17,
+      "testing": 8,
+      "photos": 12,
+      "efficiency": 9,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "US author; replaces the boiled smoked collar with warmed pre-sliced hickory-smoked ham, uses canned beans, bacon and chicken stock. Short background paragraph.",
+      "precision": "Cups, tablespoons and pounds for all 11 ingredients (1.5 lb canned broad beans, 2 lb ham); cues such as bacon crispy, dark roux, liquid thickens; 'medium pot', no pan size.",
+      "testing": "Substitution notes and make-ahead warning about cream separating; no rating count.",
+      "photos": "Four step photos plus ingredient and finished shots.",
+      "efficiency": "25 minutes total; ham warms while beans cook.",
+      "access": "All US grocery items, with subs for beans, herb and meat."
+    },
+    "why": "Better photos and US access, but the ham shortcut changes what the dish is and it falls just under 60."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://anneskitchen.lu/judd-mat-gaardebounen/",
+      "source": "Anne's Kitchen",
+      "score": 60
+    },
+    {
+      "url": "https://foreignfork.com/judd-mat-gaardebounen/",
+      "source": "The Foreign Fork",
+      "score": 58
+    },
+    {
+      "url": "https://fricoteurope.wordpress.com/2015/01/12/legendary-dishes-judd-mad-gaardebounen/",
+      "source": "Fricot Europe (Fricot Editors)",
+      "score": 57
+    },
+    {
+      "url": "https://goodfoodonbadplates.wordpress.com/2018/10/11/labour-of-luxembourg-judd-mat-gaardebounen/",
+      "source": "Good Food on Bad Plates",
+      "score": 0,
+      "disqualified": "Re-post of the Fricot Europe recipe (credited, with the blogger's own step photos); original scored instead"
+    },
+    {
+      "url": "https://newdailycompass.com/en/judd-mat-gaardebounen-1-1",
+      "source": "Daily Compass (Liana Marabini)",
+      "score": 47
+    },
+    {
+      "url": "https://www.lesfrontaliers.lu/detente/recette-du-plat-le-plus-typique-du-luxembourg-le-judd-mat-gaardebounen/",
+      "source": "Les Frontaliers (Chrystelle Thevenot, credits Maison Steffen)",
+      "score": 47
+    },
+    {
+      "url": "https://www.kochwiki.org/wiki/Judd_mat_Gaardebounen",
+      "source": "Koch-Wiki",
+      "score": 44
+    },
+    {
+      "url": "https://www.fabulousfusionfood.com/recipes/misc-judd-mat-gaardebounen",
+      "source": "FabulousFusionFood",
+      "score": 0,
+      "disqualified": "Same ingredients, method and background text as the Daily Compass article; no author"
+    },
+    {
+      "url": "https://carneo-online.de/recipes/judd-mat-gaardebounen/",
+      "source": "Carneo",
+      "score": 0,
+      "disqualified": "Near copy of the Koch-Wiki recipe with a stock hero photo and no author"
+    },
+    {
+      "url": "https://kochesswohnzimmer.wordpress.com/2020/09/04/judd-mat-gaardebounen/",
+      "source": "KochEssWohnzimmer",
+      "score": 30
+    },
+    {
+      "url": "https://menuculture.com/recipeshop/2023/11/03/judd-mat-gaardebounen/",
+      "source": "MenuCulture",
+      "score": 29
+    },
+    {
+      "url": "https://www.creatable.de/rezept/judd-mat-gaardebounen-raeucherhals-mit-saubohnen/",
+      "source": "CreaTable",
+      "score": 0,
+      "disqualified": "No author, generic text, implausible amounts (800 g meat per 1 serving); looks machine-generated"
+    },
+    {
+      "url": "https://akihart.wordpress.com/2012/10/06/judd-mat-gaardebounen/",
+      "source": "akihart blog",
+      "score": 0,
+      "disqualified": "Most ingredients have no amounts"
+    },
+    {
+      "url": "https://www.thegutsygourmet.net/natl-luxembourg.html",
+      "source": "The Gutsy Gourmet",
+      "score": 0,
+      "disqualified": "No ingredient amounts"
+    }
+  ],
+  "searches": [
+    "sites: Judd mat Gaardebounen",
+    "Judd mat Gaardebounen recipe",
+    "Luxembourg smoked pork collar with broad beans recipe",
+    "Judd mat Gaardebounen Rezept Luxemburg geräucherter Schweinenacken dicke Bohnen Bohnenkraut",
+    "Judd mat Gaardebounen recette luxembourgeoise collet de porc fumé fèves",
+    "Judd mat Gaardebounen step by step recipe photos Luxembourgish cook soak smoked collar savory roux",
+    "Judd mat Gaardebounen Rezept Zutaten Saubohnen Kasseler Nacken Mehlschwitze Luxemburger Art",
+    "Judd mat Gaardebounen recette kachen.lu OR visitluxembourg OR 196 flavors chef luxembourgeois collet fumé fèves sarriette étapes",
+    "\"smoked pork collar\" \"broad beans\" Luxembourg national dish recipe 196 flavors OR international cuisine tested recipe photos",
+    "maisonsteffen.lu recette Judd mat Gaardebounen Steffen traiteur"
+  ],
+  "notes": "Marginal winner (exactly 60) with a hero photo only. No test kitchen covers the dish. regional.lu and nordmad.dk returned 403. For step photos, Good Food on Bad Plates cooks through the Fricot Europe recipe. US cooks: use an uncooked or smoked pork shoulder butt / cottage ham for Judd and frozen fava beans for jarred (scout's suggestion, not from the recipe).",
+  "verification": {
+    "state": "warn",
+    "reason": "page loads but has no Recipe structured data",
+    "checkedAt": "2026-12-01T14:16:34.369Z",
+    "winner": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    },
+    "runnerUp": {
+      "state": "pass",
+      "status": 200,
+      "name": "Judd Mat Gaardebounen"
+    }
+  }
+}
