@@ -1,0 +1,170 @@
+{
+  "id": "djibouti",
+  "country": "Djibouti",
+  "dish": "Skoudehkaris",
+  "aliases": [
+    "Skoudekharis",
+    "Skoudeh karis",
+    "Skudahkharis",
+    "Isku dheh karis / Iskudhexkaris",
+    "Riz djiboutien"
+  ],
+  "status": "found",
+  "winner": {
+    "url": "https://www.munatycooking.com/skoudehkaris/",
+    "title": "Skoudehkaris",
+    "source": "Munaty Cooking (Muna Kenny)",
+    "score": 63,
+    "scores": {
+      "authenticity": 15,
+      "precision": 17,
+      "testing": 7,
+      "photos": 11,
+      "efficiency": 8,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Stovetop one-pot: lamb browned in oil and ghee, onion, garlic, tomato, spices, simmered, then soaked basmati cooked in the same pot. Notes it is the national dish, lamb is traditional, regional influences, French colonial history, kinship with biryani. No stated personal link to Djibouti.",
+      "precision": "500 g lamb; 2 medium onions; 1 1/4 cups rice; 3 1/2 cups boiling water split 2 + 1 1/2; spoon measures for spices. Cues: brown patches (7-8 min, medium), onion translucent and soft, oil comes to the surface, rice 17 min on lowest heat. No lamb cut or cube size, no pot size ('a large pot'), no tenderness cue at the 40 min simmer, no weight for tomatoes.",
+      "testing": "Author reports her own salt amount (2 teaspoons), warns that beef takes longer and high heat burns, gives storage advice. Little reasoning behind rice soaking or water ratio; no reader reviews.",
+      "photos": "5 step photos confirmed by WebFetch: meat with garlic and onion, adding tomato paste, adding water, adding rice, fluffing rice.",
+      "efficiency": "75 min total; rice soaks while the lamb simmers; no wasted steps. 40 min may be short for larger lamb pieces, which the page acknowledges.",
+      "access": "All items are standard US grocery items."
+    },
+    "why": "It is the only candidate that combines usable quantities and liquid amounts, several doneness cues, process photos and a coherent one-pot method, ahead of the runner-up's single-serving lamb shank version."
+  },
+  "runnerUp": {
+    "url": "https://maryamsculinarywonders.blogspot.com/2014/09/678-djibouti-rice-skoudehkaris.html?m=0",
+    "title": "Djibouti Rice Skoudehkaris",
+    "source": "Maryam's Culinary Wonders (Maryam), MENA Cooking Club",
+    "score": 49,
+    "scores": {
+      "authenticity": 11,
+      "precision": 12,
+      "testing": 5,
+      "photos": 11,
+      "efficiency": 5,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Lamb shank boiled, seared in ghee, rice cooked in the reserved broth with tomato, onion, garlic, cumin, cardamom; no cinnamon; no regional background.",
+      "precision": "Single serving: 1 lamb shank (no weight), 1 tomato, 1/2 small onion, 1/4 cup rice, 1/2 cup broth. Cues: fork-tender, browned all over, soft and reduced, liquid absorbed. 'Small pot' only.",
+      "testing": "Author cooked it and offers a pressure-cooker option; little reasoning.",
+      "photos": "WebFetch reports 7 numbered photos, 6 of steps plus the finished dish.",
+      "efficiency": "About 2 hours of boiling the shank (or 30-40 min pressure cooking) before the rest begins.",
+      "access": "All US grocery items."
+    },
+    "why": "Good step photos, but a one-person adaptation with loose sizing."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://www.munatycooking.com/skoudehkaris/",
+      "source": "Munaty Cooking (Muna Kenny)",
+      "score": 63
+    },
+    {
+      "url": "https://maryamsculinarywonders.blogspot.com/2014/09/678-djibouti-rice-skoudehkaris.html?m=0",
+      "source": "Maryam's Culinary Wonders",
+      "score": 49
+    },
+    {
+      "url": "https://www.196flavors.com/djibouti-skoudehkaris/",
+      "source": "196 flavors (Vera Abitbol)",
+      "score": 47
+    },
+    {
+      "url": "https://www.tastesfromtheroad.com/post/skoudehkaris-from-djibouti",
+      "source": "Tastes From The Road (Ben Pierce Jones)",
+      "score": 45
+    },
+    {
+      "url": "https://marga.org/food/int/djibouti/lamb.html",
+      "source": "Margarita's International Recipes (adapted from Global Table Adventure)",
+      "score": 44
+    },
+    {
+      "url": "https://funtimesmagazine.com/?p=30754",
+      "source": "FunTimes Magazine",
+      "score": 42
+    },
+    {
+      "url": "https://snehasrecipe.blogspot.com/2014/09/skoudehkaris.html",
+      "source": "Sneha's Recipe (adapted from Global Table Adventure)",
+      "score": 42
+    },
+    {
+      "url": "https://globaltableadventure.com/recipe/recipe-skoudehkaris/",
+      "source": "Global Table Adventure (Sasha Martin)",
+      "score": 40
+    },
+    {
+      "url": "http://lacuisinedeoumi.blogspot.com/2008/08/riz-djiboutien-skoudehkaris.html",
+      "source": "La cuisine de oumi en Egypte",
+      "score": 38
+    },
+    {
+      "url": "https://www.recipica.org/2024/04/skoudehkaris-recipe-of-djibouti.html",
+      "source": "Encyclopedia Recipica",
+      "score": 38
+    },
+    {
+      "url": "https://world.food/recipes/djibouti/skoudehkaris",
+      "source": "world.food",
+      "score": 38,
+      "disqualified": "appears to be generated content: no human author, generic text"
+    },
+    {
+      "url": "https://www.remitly.com/blog/lifestyle-culture/nationaldishes-skoudehkaris-fascinating-facts-djibouti/",
+      "source": "Remitly blog (Irene Keliher)",
+      "score": 32
+    },
+    {
+      "url": "https://spotcovery.com/how-to-prepare-authentic-skoudehkaris/",
+      "source": "Spotcovery",
+      "score": 30
+    },
+    {
+      "url": "https://cupofyum.com/recipes/skoudehkaris",
+      "source": "Cup of Yum",
+      "score": 0,
+      "disqualified": "aggregator copy of the 196 flavors recipe"
+    },
+    {
+      "url": "https://bonvoyageurs.com/2014/09/12/skoudehkaris/",
+      "source": "Bon Voyageurs",
+      "score": 0,
+      "disqualified": "repost of the 196 flavors recipe"
+    },
+    {
+      "url": "https://martymadeit.com/2017/05/16/048-djibouti-skoudekharis/",
+      "source": "Marty Made It",
+      "score": 0,
+      "disqualified": "copy of Global Table Adventure; instructions never cook the rice"
+    }
+  ],
+  "searches": [
+    "sites: Skoudehkaris",
+    "Skoudehkaris recipe Djibouti rice with lamb",
+    "Skoudehkaris recette djiboutienne riz à la viande",
+    "skudahkharis Djiboutian lamb and rice recipe",
+    "\"isku dhex karis\" Djibouti rice recipe skudahkharis xawaash goat",
+    "sites: Djiboutian lamb and rice",
+    "Skoudehkaris recette de Djibouti authentique cuisinière djiboutienne photos étapes xawash"
+  ],
+  "notes": "Narrow pass (63). No test-kitchen or Djiboutian-authored recipe was found; Serious Eats, NYT, ATK and BBC Good Food have nothing. When cooking the winner, check lamb tenderness before adding rice (40 min may be short) and watch the liquid: 1 1/2 cups water is added on top of whatever remains from the simmer. Amira's Pantry (likely a strong candidate) returned HTTP 403 and was not read or scored; glutenevasion.fr returned 404 and glance-magazine.com redirects to a suspended page.",
+  "verification": {
+    "state": "pass",
+    "checkedAt": "2026-11-30T20:57:02.515Z",
+    "winner": {
+      "state": "pass",
+      "status": 200,
+      "name": "Skoudehkaris"
+    },
+    "runnerUp": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    }
+  }
+}

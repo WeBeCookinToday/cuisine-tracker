@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Button and CTA study</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Archivo+Black&family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&family=Fraunces:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&family=Source+Sans+3:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>body{margin:0}</style>
+</helmet>
+<div style="width: 1290px; height: 1300px; box-sizing: border-box; padding: 30px; background: #E7E7E4; color: #17171A; font-family: Inter, sans-serif; display: grid; grid-template-columns: repeat(3, 390px); gap: 30px; align-content: start; align-items: start">
+  <div style="display: flex; flex-direction: column; gap: 10px"><h2 style="margin: 0; font-size: 18px">1 · Solid, outline, segmented, card CTA</h2><dc-import name="Main" only="buttons" primary-btn="Solid" secondary-btn="Outline" filter-style="Segmented" cta="Card" theme="{{ theme }}" accent="{{ accent }}" font="{{ font }}" radius="{{ radius }}" hint-size="390px,400px"></dc-import></div>
+  <div style="display: flex; flex-direction: column; gap: 10px"><h2 style="margin: 0; font-size: 18px">2 · Pill, soft, chips, banner CTA</h2><dc-import name="Main" only="buttons" primary-btn="Pill" secondary-btn="Soft" filter-style="Chips" cta="Banner" theme="{{ theme }}" accent="{{ accent }}" font="{{ font }}" radius="{{ radius }}" hint-size="390px,420px"></dc-import></div>
+  <div style="display: flex; flex-direction: column; gap: 10px"><h2 style="margin: 0; font-size: 18px">3 · Raised, elevated, pill bar CTA</h2><dc-import name="Main" only="buttons" primary-btn="Raised" secondary-btn="Elevated" filter-style="Chips" cta="Pill bar" theme="{{ theme }}" accent="{{ accent }}" font="{{ font }}" radius="{{ radius }}" hint-size="390px,260px"></dc-import></div>
+  <div style="display: flex; flex-direction: column; gap: 10px"><h2 style="margin: 0; font-size: 18px">4 · Ink, text link, quiet CTA</h2><dc-import name="Main" only="buttons" primary-btn="Ink" secondary-btn="Text link" filter-style="Underline" cta="Quiet link" theme="{{ theme }}" accent="{{ accent }}" font="{{ font }}" radius="{{ radius }}" hint-size="390px,330px"></dc-import></div>
+  <div style="display: flex; flex-direction: column; gap: 10px"><h2 style="margin: 0; font-size: 18px">5 · Soft, dashed, card CTA</h2><dc-import name="Main" only="buttons" primary-btn="Soft" secondary-btn="Dashed" filter-style="Segmented" cta="Card" theme="{{ theme }}" accent="{{ accent }}" font="{{ font }}" radius="{{ radius }}" hint-size="390px,400px"></dc-import></div>
+  <div style="display: flex; flex-direction: column; gap: 10px"><h2 style="margin: 0; font-size: 18px">6 · Raised, soft, underline, banner CTA</h2><dc-import name="Main" only="buttons" primary-btn="Raised" secondary-btn="Soft" filter-style="Underline" cta="Banner" theme="{{ theme }}" accent="{{ accent }}" font="{{ font }}" radius="{{ radius }}" hint-size="390px,420px"></dc-import></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{
+"theme":{"editor":"enum","options":["Slate","Paper","Midnight","Passport","Citrus","Mono"],"default":"Slate"},
+"accent":{"editor":"color","options":["#3D5BD9","#A8431F","#FF9F45","#1F7A55"],"default":"#3D5BD9"},
+"font":{"editor":"enum","options":["Poppins","Fraunces","Space Grotesk","DM Serif","Archivo"],"default":"Poppins"},
+"radius":{"editor":"range","min":0,"max":32,"step":1,"unit":"px","default":16},
+"$preview":{"width":1290,"height":1300}
+}'>
+class Component extends DCLogic {
+  renderVals() {
+    return { theme: this.props.theme ?? 'Slate', accent: this.props.accent ?? '#3D5BD9', font: this.props.font ?? 'Poppins', radius: this.props.radius ?? 16 };
+  }
+}
+</script>
+</body>
+</html>

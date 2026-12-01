@@ -1,0 +1,193 @@
+{
+  "id": "north-macedonia",
+  "country": "North Macedonia",
+  "dish": "Tavce Gravce",
+  "aliases": [
+    "Tavče gravče",
+    "Tavche Gravche",
+    "Gravče na tavče",
+    "Тавче гравче",
+    "Гравче тавче",
+    "Macedonian baked beans"
+  ],
+  "status": "found",
+  "winner": {
+    "url": "https://bakinghermann.com/tavce-gravce-macedonian-baked-beans/",
+    "title": "Tavče Gravče (Macedonian Baked Beans)",
+    "source": "Baking Hermann (Julius Fiedler)",
+    "score": 77,
+    "scores": {
+      "authenticity": 18,
+      "precision": 22,
+      "testing": 12,
+      "photos": 12,
+      "efficiency": 8,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Soaked dried beans simmered with onion, garlic, bay and dried chillies, then a paprika and flour sauce, baked in a 28 cm terracotta dish. Notes Tetovo beans, clay pot and Orthodox Friday fasting. Author is not Macedonian; adds tomato paste and mixes in sliced red peppers.",
+      "precision": "Grams for beans (320 g), onions (400 g), peppers (200 g), salt, tomato paste, flour and paprika; water volumes given; 28 cm dish; oven 200 C (180 C in brackets); cues such as tender, translucent, aromatic, onions slightly charred, beans look gnarly; 7 sensory cues over 6 steps.",
+      "testing": "Explains salted soak, why to simmer dried beans with aromatics, mashing cooked onion and garlic back in, resting to thicken; gives pressure-cooker and jarred-bean routes and sauce thickness fixes. No rating in the structured data.",
+      "photos": "WebFetch reports numbered images beside the soak, bean-cooking, sauce, assembly and baking steps. Judged from filenames and placement; images have no descriptive alt text.",
+      "efficiency": "Sauce is made while beans finish and the oven preheats; 35 min prep, 165 min total plus overnight soak; pressure cooker option.",
+      "access": "All US grocery items; cannellini or butter beans in place of Tetovo; chilli powder in place of dried chillies; other peppers allowed for Romano."
+    },
+    "why": "It beat Balkan Lunch Box on precision (weights for nearly everything, a stated dish size, a consistent oven temperature) and on explained reasoning, while keeping process photos."
+  },
+  "runnerUp": {
+    "url": "https://balkanlunchbox.com/pan-baked-beans-balkan-macedonian-baked-beans-tavce-gravce/",
+    "title": "Macedonian Baked Beans (Tavče Gravče)",
+    "source": "Balkan Lunch Box (Aida)",
+    "score": 70,
+    "scores": {
+      "authenticity": 19,
+      "precision": 16,
+      "testing": 10,
+      "photos": 13,
+      "efficiency": 7,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Balkan-cuisine blog; names Tetovo beans; about 1:1 beans to onions by weight; stock powder or Vegeta; meat optional.",
+      "precision": "14 oz each of beans and onions, 5-6 oz oil; paprika is a loose 3-5 teaspoons, water 6-8 cups; no pan size; good cues (pinch test, onion not browned, fluid in lower third). Oven step says 480 F, then lower to '390 F (180 C)', which do not match.",
+      "testing": "Pinch test, skim foam, bean choice and substitutes; baking soda and ratio given with little reasoning. Rating 5 from only 2 reviews.",
+      "photos": "Process photos of soaking, doneness test, frying onions and assembling; baking marked as not pictured.",
+      "efficiency": "Onions fried while beans cook; 105 min plus overnight soak.",
+      "access": "US grocery items with bean substitutes listed."
+    },
+    "why": "Strong photos and a traditional onion-heavy method, but looser measures, no pan size and a temperature inconsistency."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://bakinghermann.com/tavce-gravce-macedonian-baked-beans/",
+      "source": "Baking Hermann (Julius Fiedler)",
+      "score": 77
+    },
+    {
+      "url": "https://balkanlunchbox.com/pan-baked-beans-balkan-macedonian-baked-beans-tavce-gravce/",
+      "source": "Balkan Lunch Box",
+      "score": 70
+    },
+    {
+      "url": "https://www.macedoniancuisine.com/2016/01/tavche-gravche-baked-beans.html",
+      "source": "Macedonian Cuisine blog",
+      "score": 62
+    },
+    {
+      "url": "https://www.rnz.co.nz/collections/recipes/white-bean-stew-tavche-gravche",
+      "source": "RNZ (Katerina Nitsou)",
+      "score": 61
+    },
+    {
+      "url": "https://www.sitnoseckano.com/baked-beans/",
+      "source": "Sitno Seckano (Macedonian-language page)",
+      "score": 58
+    },
+    {
+      "url": "https://sekaigohan.com/en/recipes/east-europe/north-macedonia/tavce-gravce",
+      "source": "Sekai Gohan editorial team",
+      "score": 55,
+      "disqualified": "No individual author on a multilingual recipe-magazine site; suspected AI-generated text and images (not confirmed)"
+    },
+    {
+      "url": "https://diethood.com/savory-sundays-macedonian-style-baked-beans-tavce-gravce/",
+      "source": "Diethood",
+      "score": 54
+    },
+    {
+      "url": "https://foodsadventures.com/2026/08/28/north-macedonian-tavce-gravce/",
+      "source": "Foods Adventures (Mike S.)",
+      "score": 53
+    },
+    {
+      "url": "https://sezahrana.mk/%D0%BF%D0%BE%D1%81%D0%BD%D0%BE-%D0%BC%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D1%81%D0%BA%D0%BE-%D1%82%D0%B0%D0%B2%D1%87%D0%B5-%D0%B3%D1%80%D0%B0%D0%B2%D1%87%D0%B5/",
+      "source": "sezahrana.mk (Marija Kocovska, Macedonian)",
+      "score": 52
+    },
+    {
+      "url": "https://moirecepti.mk/post/%D0%B3%D1%80%D0%B0%D0%B2%D1%87%D0%B5-%D1%82%D0%B0%D0%B2%D1%87%D0%B5-%D0%BF%D0%BE%D1%81%D0%BD%D0%BE",
+      "source": "Moirecepti.mk (Macedonian)",
+      "score": 50
+    },
+    {
+      "url": "https://www.macedoniancuisine.com/2023/05/tavche-gravche.html",
+      "source": "Macedonian Cuisine blog (2023 post)",
+      "score": 47
+    },
+    {
+      "url": "https://www.cutoutandkeep.net/projects/macedonian-baked-beans-or-tavce-gravce",
+      "source": "Cut Out + Keep (Maya Kuzman)",
+      "score": 47
+    },
+    {
+      "url": "https://pulses.org/recipes/worlds-greatest-pulse-dishes/recipe/228-tavce-gravce",
+      "source": "Pulses.org",
+      "score": 44
+    },
+    {
+      "url": "https://www.196flavors.com/macedonia-tavce-gravce/",
+      "source": "196 flavors",
+      "score": 43
+    },
+    {
+      "url": "https://thefoodhog.com/tavce-gravce-recipe/",
+      "source": "The Food Hog",
+      "score": 40
+    },
+    {
+      "url": "https://curiouscuisine.media/recipe-macedonia-tavche-gravche-en/",
+      "source": "CuriousCuisine (credited to the Macedonian Embassy in Japan)",
+      "score": 45,
+      "disqualified": "Ingredients and steps closely match the Diethood recipe; treated as a copy"
+    },
+    {
+      "url": "https://balkanrecipes.com/tavce-gravce/",
+      "source": "balkanrecipes.com",
+      "score": 35,
+      "disqualified": "Rewrite of the 196 flavors recipe (same ingredient list); no named author"
+    },
+    {
+      "url": "https://www.vesnarohrrecepti.com/mk/dobredojdovte/%D0%BC%D0%BE%D0%B5%D1%82%D0%BE-%D0%BF%D0%B8%D0%BA%D0%B0%D0%BD%D1%82%D0%BD%D0%BE-%D1%82%D0%B0%D0%B2%D1%87%D0%B5-%D0%B3%D1%80%D0%B0%D0%B2%D1%87%D0%B5/",
+      "source": "Vesna Rohr recepti",
+      "score": 30,
+      "disqualified": "No amounts for most ingredients"
+    },
+    {
+      "url": "https://www.177milkstreet.com/recipes/baked-white-beans-sausages-paprika-onions-sweet-peppers?token=130",
+      "source": "Milk Street (Courtney Hill)",
+      "score": 0,
+      "disqualified": "Paywalled: only 3 ingredients and 1 step readable; canned-bean and sausage adaptation"
+    }
+  ],
+  "searches": [
+    "sites: Tavce Gravce",
+    "Tavče Gravče Macedonian baked beans recipe",
+    "тавче гравче рецепт традиционален",
+    "tavce gravce recipe",
+    "Macedonian baked beans tavče gravče authentic recipe from Macedonia clay pot step by step photos",
+    "тавче гравче рецепт грав на тавче печен во рерна македонски",
+    "Macedonian tavce gravce recipe grandmother Macedonian food blogger step-by-step photos beans paprika roux",
+    "тавче гравче рецепт со слики чекор по чекор",
+    "Macedonian cookbook author tavche gravche recipe (Food52 OR Saveur OR \"Great British Chefs\" OR Katerina Nitsou \"Macedonia\")",
+    "Македонска кујна тавче гравче со суви пиперки 500 гр тетовски грав блог рецепт фото",
+    "tavche gravche Macedonian mom's recipe with photos Tetovo beans blog \"my mother\" baked beans Macedonia"
+  ],
+  "notes": "Winner is metric only (200 C is about 400 F; 28 cm is about 11 in). It uses 2 tbsp (28 g) salt, half in the soak that gets drained and half in the dish, so consider adding the second half to taste. It is a vegan blogger's version with tomato paste and mixed-in peppers; Macedonian-language versions are simpler (beans, onion, dried peppers, paprika, mint) but give loose measures. sites search found nothing on Serious Eats, NYT, ATK or BBC Good Food. Katerina Nitsou's Kitchen Press page returned 403 to WebFetch, so her recipe was scored from the RNZ copy credited to her.",
+  "verification": {
+    "state": "pass",
+    "checkedAt": "2026-11-30T20:57:11.617Z",
+    "winner": {
+      "state": "pass",
+      "status": 200,
+      "name": "Tavče Gravče (Macedonian Baked Beans)"
+    },
+    "runnerUp": {
+      "state": "pass",
+      "status": 200,
+      "name": "Macedonian Baked Beans (Tavče Gravče)",
+      "rating": 5,
+      "ratingCount": 2
+    }
+  }
+}

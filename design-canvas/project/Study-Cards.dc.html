@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Card and image study</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Archivo+Black&family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&family=Fraunces:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&family=Source+Sans+3:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>body{margin:0}</style>
+</helmet>
+<div style="width: 1290px; height: 1560px; box-sizing: border-box; padding: 30px; background: #E7E7E4; color: #17171A; font-family: Inter, sans-serif; display: grid; grid-template-columns: repeat(3, 390px); gap: 30px; align-content: start; align-items: start">
+  <div style="display: flex; flex-direction: column; gap: 10px"><h2 style="margin: 0; font-size: 18px">1 · Overlay</h2><dc-import name="Main" only="cards" card="Overlay" theme="{{ theme }}" accent="{{ accent }}" font="{{ font }}" radius="{{ radius }}" hint-size="390px,270px"></dc-import></div>
+  <div style="display: flex; flex-direction: column; gap: 10px"><h2 style="margin: 0; font-size: 18px">2 · Caption below</h2><dc-import name="Main" only="cards" card="Caption" theme="{{ theme }}" accent="{{ accent }}" font="{{ font }}" radius="{{ radius }}" hint-size="390px,330px"></dc-import></div>
+  <div style="display: flex; flex-direction: column; gap: 10px"><h2 style="margin: 0; font-size: 18px">3 · Framed print</h2><dc-import name="Main" only="cards" card="Framed print" theme="{{ theme }}" accent="{{ accent }}" font="{{ font }}" radius="{{ radius }}" hint-size="390px,330px"></dc-import></div>
+  <div style="display: flex; flex-direction: column; gap: 10px"><h2 style="margin: 0; font-size: 18px">4 · Ticket</h2><dc-import name="Main" only="cards" card="Ticket" theme="{{ theme }}" accent="{{ accent }}" font="{{ font }}" radius="{{ radius }}" hint-size="390px,330px"></dc-import></div>
+  <div style="display: flex; flex-direction: column; gap: 10px"><h2 style="margin: 0; font-size: 18px">5 · Arch images, dot ratings</h2><dc-import name="Main" only="cards" card="Caption" image-shape="Arch" rating="Dots" theme="{{ theme }}" accent="{{ accent }}" font="{{ font }}" radius="{{ radius }}" hint-size="390px,370px"></dc-import></div>
+  <div style="display: flex; flex-direction: column; gap: 10px"><h2 style="margin: 0; font-size: 18px">6 · Duotone, portrait</h2><dc-import name="Main" only="cards" card="Overlay" image-shape="Portrait" image-tone="Duotone" theme="{{ theme }}" accent="{{ accent }}" font="{{ font }}" radius="{{ radius }}" hint-size="390px,310px"></dc-import></div>
+  <div style="display: flex; flex-direction: column; gap: 10px"><h2 style="margin: 0; font-size: 18px">7 · Feature layout: list</h2><dc-import name="Main" only="cards" layout="List" card="Caption" image-shape="Square" theme="{{ theme }}" accent="{{ accent }}" font="{{ font }}" radius="{{ radius }}" hint-size="390px,320px"></dc-import></div>
+  <div style="display: flex; flex-direction: column; gap: 10px"><h2 style="margin: 0; font-size: 18px">8 · Feature layout: hero + grid</h2><dc-import name="Main" only="cards" layout="Feature + grid" card="Overlay" theme="{{ theme }}" accent="{{ accent }}" font="{{ font }}" radius="{{ radius }}" hint-size="390px,520px"></dc-import></div>
+  <div style="display: flex; flex-direction: column; gap: 10px"><h2 style="margin: 0; font-size: 18px">9 · Feature layout: carousel, flags</h2><dc-import name="Main" only="cards" layout="Carousel" card="Caption" image-tone="Flag" theme="{{ theme }}" accent="{{ accent }}" font="{{ font }}" radius="{{ radius }}" hint-size="390px,330px"></dc-import></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{
+"theme":{"editor":"enum","options":["Slate","Paper","Midnight","Passport","Citrus","Mono"],"default":"Slate"},
+"accent":{"editor":"color","options":["#3D5BD9","#A8431F","#FF9F45","#1F7A55"],"default":"#3D5BD9"},
+"font":{"editor":"enum","options":["Poppins","Fraunces","Space Grotesk","DM Serif","Archivo"],"default":"Poppins"},
+"radius":{"editor":"range","min":0,"max":32,"step":1,"unit":"px","default":18},
+"$preview":{"width":1290,"height":1560}
+}'>
+class Component extends DCLogic {
+  renderVals() {
+    return { theme: this.props.theme ?? 'Slate', accent: this.props.accent ?? '#3D5BD9', font: this.props.font ?? 'Poppins', radius: this.props.radius ?? 18 };
+  }
+}
+</script>
+</body>
+</html>

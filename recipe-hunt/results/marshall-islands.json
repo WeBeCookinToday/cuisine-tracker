@@ -1,0 +1,152 @@
+{
+  "id": "marshall-islands",
+  "country": "Marshall Islands",
+  "dish": "Coconut Crab",
+  "aliases": [
+    "barulep (bar̗ulep, Marshallese)",
+    "robber crab",
+    "ayuyu (Chamorro)",
+    "Birgus latro"
+  ],
+  "status": "none-found",
+  "winner": {
+    "url": "https://www.sbs.com.au/food/recipe/coconut-crab-and-seafood-platter/mlw7n3grd",
+    "title": "Coconut crab and seafood platter",
+    "source": "SBS Food (Peter Kuruvita)",
+    "score": 46,
+    "scores": {
+      "authenticity": 18,
+      "precision": 13,
+      "testing": 9,
+      "photos": 0,
+      "efficiency": 5,
+      "access": 1
+    },
+    "evidence": {
+      "authenticity": "Whole coconut crab simmered in second-extract coconut milk with chillies and lime, served with seawater and coconut cream sauces and boiled cassava; tagged Pacific Islander but names no country and is not Marshallese.",
+      "precision": "Weights or volumes for crab (1.5 kg), coconut milk (1 L), fish, land crabs, snails, seawater and coconut cream; crab cooked 'comes to the boil' then 9 minutes with no doneness cue; fish 'until just cooked through'; 'large saucepan' with no size; salt to taste; whole method is one block of text.",
+      "testing": "Professional chef on a national broadcaster's food site; note explains first and second coconut milk extraction; no reasoning about crab timing or what goes wrong.",
+      "photos": "One main dish photo only; no step images.",
+      "efficiency": "Uses 'meanwhile' for parallel work, but the stated 15 min prep and 25 min cook is unrealistic if grating and squeezing coconut and cleaning the seafood.",
+      "access": "Coconut crab, parrotfish, land crabs and sea snails are not US grocery items and none has a substitute; only seawater has one (salted water)."
+    },
+    "why": "Beat the Chamorro soup (43) on weights and on a professional author, though both fall well short of 60."
+  },
+  "runnerUp": {
+    "url": "https://chamorrorecipes.blogspot.com/2006/08/kadun-ayuyu-coconut-crab-soup.html",
+    "title": "Kadun Ayuyu - Coconut Crab Soup",
+    "source": "Chamorro Recipes blog (posted by 'Si Pete')",
+    "score": 43,
+    "scores": {
+      "authenticity": 17,
+      "precision": 10,
+      "testing": 4,
+      "photos": 0,
+      "efficiency": 7,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Chamorro (Micronesian) coconut crab soup with onion, water and coconut milk; uses butter; no account of the dish's roots.",
+      "precision": "1 large crab, 1/2 onion, 4 cups water, 1 cup coconut milk, 4 tbsp butter; simmer about 20 minutes; no doneness cue; no pot size; no crab weight.",
+      "testing": "Little reasoning: crack leg shells so broth penetrates; says which parts to keep and discard.",
+      "photos": "No food photos.",
+      "efficiency": "Short, direct method with no wasted steps.",
+      "access": "Gives Dungeness crab or 2 Alaskan king crab legs as substitutes."
+    },
+    "why": "The most practical option for a US cook, but thinner on precision and testing."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://www.sbs.com.au/food/recipe/coconut-crab-and-seafood-platter/mlw7n3grd",
+      "source": "SBS Food (Peter Kuruvita)",
+      "score": 46
+    },
+    {
+      "url": "https://chamorrorecipes.blogspot.com/2006/08/kadun-ayuyu-coconut-crab-soup.html",
+      "source": "Chamorro Recipes blog",
+      "score": 43
+    },
+    {
+      "url": "https://thehowarths.net/galley-slave/snacks-light-meals/285-coconut-crab",
+      "source": "The Howarths sailing blog",
+      "score": 55,
+      "disqualified": "No ingredient amounts ('As many coconut crabs as you can find'). Otherwise the most useful technique guide: boiled whole, as shown by locals in the Tuamotus, with handling and cleaning photos and a bright-red doneness cue."
+    },
+    {
+      "url": "https://www.fabulousfusionfood.com/recipes/misc-jebta-coconut-crab",
+      "source": "FabulousFusionFood",
+      "score": 31
+    },
+    {
+      "url": "https://foodieatlas.com/tuvalu/coconut-crab/",
+      "source": "FoodieAtlas",
+      "score": 25,
+      "disqualified": "Generic text with no named author; appears to be an AI-generated content farm"
+    },
+    {
+      "url": "https://www.internationalcuisine.com/nauru-crabs-in-coconut-milk/",
+      "source": "International Cuisine",
+      "score": 20,
+      "disqualified": "Not the dish: generic crab claws warmed in coconut milk, with mayonnaise-sriracha dip"
+    },
+    {
+      "url": "https://www.food.com/recipe/french-polynesia-coconut-crab-stew-455089",
+      "source": "Food.com (Baby Kato, reposting Patty Inglish)",
+      "score": 22,
+      "disqualified": "Repost of another author's recipe on an aggregator"
+    },
+    {
+      "url": "https://app.ckbk.com/recipe/trad38196c05s001r011/coconut-crab-in-coconut-cream-and-garlic-sauce",
+      "source": "ckbk (Jennifer Brennan)",
+      "score": 30,
+      "disqualified": "Paywalled: ingredients readable but no method steps, so it cannot be judged as a recipe"
+    },
+    {
+      "url": "https://q-zine.blogspot.com/2023/02/tuvalu-coconut-crab-meata-lolo-pacific.html",
+      "source": "Q Zine blog (Rosalie)",
+      "score": 40,
+      "disqualified": "Not the dish: mud crab in coconut cream; the author says it is not a recipe for the coconut crab species"
+    },
+    {
+      "url": "https://www.guampedia.com/panglao-stuffed-land-crab/",
+      "source": "Guampedia (recipe from Sen. Pilar Lujan)",
+      "score": 25,
+      "disqualified": "Not the dish (stuffed land crab, pang'lao) and no amounts apart from a coconut milk to water ratio"
+    },
+    {
+      "url": "https://www.saveur.com/mozambican-coconut-crab-curry-recipe/",
+      "source": "Saveur (Khalid Aziz)",
+      "score": 20,
+      "disqualified": "Not the dish: Mozambican curry of king crab legs in coconut milk"
+    }
+  ],
+  "searches": [
+    "sites: Coconut Crab",
+    "sites: barulep",
+    "coconut crab recipe Marshall Islands",
+    "Marshallese barulep coconut crab recipe cooked in coconut milk",
+    "coconut crab recipe",
+    "coconut crab ayuyu recipe Guam OR Chamorro kadun ayuyu coconut milk",
+    "\"coconut crab\" Pacific Islands recipe uga OR \"ayuyu\" OR \"barulep\" how to cook Birgus latro boiled coconut cream",
+    "Marshallese food \"coconut crab\" \"barulep\" OR \"baru\" recipe Majuro cooking",
+    "Vanuatu OR Niue \"coconut crab\" recipe uga coconut cream ingredients method chef",
+    "\"jebta\" Marshall Islands coconut crab dish",
+    "how to cook coconut crab steamed island style Pacific cook explains cleaning coconut crab recipe photos step by step"
+  ],
+  "notes": "No tested Marshallese coconut crab recipe turned up. Coconut crab (Birgus latro) is not a US grocery item and is listed as Vulnerable by the IUCN, so a US cook would need a substitute such as Dungeness crab or king crab legs (suggested by the Chamorro post). The Howarths page (disqualified for lack of amounts) is the best reference for boiling and cleaning a real coconut crab. FabulousFusionFood calls its version 'jebta', a name a search could not corroborate.",
+  "verification": {
+    "state": "pass",
+    "checkedAt": "2026-12-01T16:46:57.852Z",
+    "winner": {
+      "state": "pass",
+      "status": 200,
+      "name": "Coconut crab and seafood platter"
+    },
+    "runnerUp": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    }
+  }
+}

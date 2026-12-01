@@ -1,0 +1,180 @@
+{
+  "id": "grenada",
+  "country": "Grenada",
+  "dish": "Oil Down",
+  "aliases": [
+    "Oildown",
+    "Oil-down",
+    "Grenadian Oil Down"
+  ],
+  "status": "found",
+  "winner": {
+    "url": "https://caribbeanpot.com/an-unconventional-grenadian-oil-down/",
+    "title": "An Unconventional Grenadian Oil Down",
+    "source": "CaribbeanPot (Chris De La Rosa)",
+    "score": 65,
+    "scores": {
+      "authenticity": 18,
+      "precision": 12,
+      "testing": 10,
+      "photos": 13,
+      "efficiency": 8,
+      "access": 4
+    },
+    "evidence": {
+      "authenticity": "Author is Trinidad-born and says a Grenadian friend passed him the recipe about 20 years ago. Salted pigtail, breadfruit, turmeric ('saffron') in coconut milk, layered pot, no stirring, callaloo on top. His own changes: chicken breast, curry powder, sauteed aromatic base, dumplings optional.",
+      "precision": "Pounds for pigtail (2) and chicken (3); cups for coconut milk (3), pumpkin and callaloo; breadfruit only 'medium', eddoes and bananas by count; no pot size ('a deep pot'); boil 40 min, simmer 35-40 min with no tenderness or liquid cue; no dumpling amounts; Scotch bonnet listed but not used in the steps.",
+      "testing": "Explains the pigtail pre-boil (tenderizes, removes curing salt), why no salt is added, why not to stir, and why cut provisions sit in water. No formal test-kitchen process.",
+      "photos": "WebFetch counted 11 process photos in the body (pre-cook, prep, aromatics, layering, boil, simmer), plus a header shot. Alt text is generic and the images were not viewed.",
+      "efficiency": "Chicken marinates while the pigtails boil; no wasted steps.",
+      "access": "Suggests yams, dasheen or cassava where breadfruit is hard to find, and spinach or other greens for dasheen leaves. No substitute for salted pigtail."
+    },
+    "why": "It has process photos of the layered pot, a recipe handed down by a Grenadian and clearer reasoning than The Foreign Fork, though The Foreign Fork is more precise on amounts."
+  },
+  "runnerUp": {
+    "url": "https://foreignfork.com/oil-down/",
+    "title": "Oil Down: Grenada's National Dish",
+    "source": "The Foreign Fork (Alexandria Drzazgowski)",
+    "score": 63,
+    "scores": {
+      "authenticity": 15,
+      "precision": 15,
+      "testing": 7,
+      "photos": 13,
+      "efficiency": 8,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Layered, unstirred pot with pigtail, chicken, turmeric coconut milk, breadfruit and dumplings. Author is not Grenadian and learned from online videos and a Caribbean grocer; a Grenadian commenter praised it. Only 1 lb breadfruit against 4 lb meat.",
+      "precision": "Weights or cups for most items including a dumpling formula; carrots and bananas by count; 'very large pot'; mostly timed steps, with a dough texture cue and 'small amount of liquid left' at the end.",
+      "testing": "Short tips (pre-boil removes salt, do not stir, thighs preferred over wings). Rating 4.67 from 6.",
+      "photos": "10 process photos across six steps, confirmed by captions.",
+      "efficiency": "Marinade, coconut milk and dumplings are prepared around the boil and simmer.",
+      "access": "Subs for callaloo (spinach), breadfruit (frozen or potatoes), fresh turmeric (ground) and homemade coconut milk (canned)."
+    },
+    "why": "Easiest to follow for a US cook, but its authority and breadfruit ratio are weaker than the winner's."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://caribbeanpot.com/an-unconventional-grenadian-oil-down/",
+      "source": "CaribbeanPot (Chris De La Rosa)",
+      "score": 65
+    },
+    {
+      "url": "https://foreignfork.com/oil-down/",
+      "source": "The Foreign Fork",
+      "score": 63
+    },
+    {
+      "url": "https://stabroeknews.com/?p=410802",
+      "source": "Stabroek News, Tastes Like Home (Cynthia Nelson)",
+      "score": 60
+    },
+    {
+      "url": "https://cookingwithria.com/2023/08/breadfruit-oil-down/",
+      "source": "Cooking With Ria (Trinidad version)",
+      "score": 60
+    },
+    {
+      "url": "https://goodfoodonbadplates.wordpress.com/2017/08/08/an-adventure-in-ingredients-grenadian-oil-down/",
+      "source": "Good Food on Bad Plates (adapted from Meat Loves Salt)",
+      "score": 46
+    },
+    {
+      "url": "https://www.dbenational.org/recipes/oil-down",
+      "source": "DBE (adapted from Government of Grenada)",
+      "score": 41
+    },
+    {
+      "url": "https://classicbakes.com/recipes/oil-down-recipe-grenadas-national-dish",
+      "source": "Classic Bakes (Rachael Ottier Hart)",
+      "score": 39
+    },
+    {
+      "url": "https://www.uncommoncaribbean.com/grenada/oil-down/",
+      "source": "Uncommon Caribbean (Grenada Tourist Board recipe)",
+      "score": 38
+    },
+    {
+      "url": "https://shanellcampbell.com/2017/04/13/caribbean-cooking-oil-down/",
+      "source": "Shanell C. Campbell",
+      "score": 37
+    },
+    {
+      "url": "https://www.196flavors.com/oil-down/",
+      "source": "196 Flavors",
+      "score": 34
+    },
+    {
+      "url": "https://www.farawayworlds.com/recipes/oil-down",
+      "source": "Faraway Worlds",
+      "score": 31
+    },
+    {
+      "url": "https://villagevoicenews.com/2021/09/26/recipe-grenadian-oil-down/",
+      "source": "Village Voice News (reprint credited to Loop News St Lucia)",
+      "score": 31,
+      "disqualified": "reprint of another outlet's recipe"
+    },
+    {
+      "url": "https://caribbeantoday.com/sections/food/oil-down-is-a-delicious-one-pot-meal-that-is-the-national-dish-of-grenada",
+      "source": "Caribbean Today (no byline)",
+      "score": 31
+    },
+    {
+      "url": "https://spiceislander.com/grenada-national-dish-oil-down/",
+      "source": "Spiceislander (byline 'admin')",
+      "score": 27
+    },
+    {
+      "url": "https://www.simplytrinicooking.com/oil-down-recipe/",
+      "source": "Simply Trini Cooking",
+      "score": 20,
+      "disqualified": "no method steps in the recipe data (Trinidad version; page not checked further)"
+    },
+    {
+      "url": "https://www.realfoodtraveler.com/how-to-make-oil-down-grenada-national-dish/",
+      "source": "Real Food Traveler (Pamela Dittmer McKuen; chef Janice Edwards)",
+      "score": 0,
+      "disqualified": "no ingredient amounts"
+    },
+    {
+      "url": "https://www.islandlearning.gd/post/grenada-national-dish",
+      "source": "Island Learning (Grenada)",
+      "score": 0,
+      "disqualified": "no ingredient amounts"
+    }
+  ],
+  "searches": [
+    "sites: Oil Down",
+    "Grenada oil down recipe",
+    "Grenadian oil down breadfruit salted meat callaloo dumplings coconut milk turmeric traditional recipe",
+    "oil down recipe",
+    "Grenadian chef oil down recipe step by step photos \"Grenada\" national dish how to make authentic",
+    "caribbeanpot Grenadian oil down recipe Chris De La Rosa",
+    "\"oildown\" Grenada recipe Grenadian cook salt meat dasheen bush \"saffron\" dumplings blog",
+    "Grenadian oil down recipe with process photos food blogger born in Grenada breadfruit pot layering pictures",
+    "Grenada oil down recipe Omega OR \"Dexter Burris\" OR \"Belinda\" Grenadian chef recipe cups pounds Saveur OR \"Food & Wine\" oil down",
+    "\"oil down\" Grenada recipe breadfruit globaltableadventure OR internationalcuisine OR immaculate bites Grenadian one pot",
+    "Grenada Tourism Authority oil down recipe ingredients pounds breadfruit coconut milk GreenGrenada chef"
+  ],
+  "notes": "Modest winner: no test-kitchen or Serious Eats/NYT/ATK/BBC Good Food recipe turned up in the sites search. The winner has no dumpling recipe (it only says to add flour dumplings for the last 15 minutes); The Foreign Fork gives a dumpling formula (1 cup flour, 1/2 tsp salt, 1/4 cup water). Cynthia Nelson's Stabroek News version (60) is the fullest traditional large-batch one (10-12 servings, salt beef, pigtail, salt fish, fresh turmeric) but has no process photos. Breadfruit and salted pigtail usually need a Caribbean grocer.",
+  "verification": {
+    "state": "warn",
+    "reason": "page loads but has no Recipe structured data",
+    "checkedAt": "2026-12-01T16:46:51.894Z",
+    "winner": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    },
+    "runnerUp": {
+      "state": "pass",
+      "status": 200,
+      "name": "Oil Down: Grenada's National Dish",
+      "rating": 4.67,
+      "ratingCount": 6
+    }
+  }
+}

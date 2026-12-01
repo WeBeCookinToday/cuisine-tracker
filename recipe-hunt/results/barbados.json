@@ -1,0 +1,274 @@
+{
+  "id": "barbados",
+  "country": "Barbados",
+  "dish": "Cou-Cou and Flying Fish",
+  "aliases": [
+    "Cou Cou",
+    "Coo Coo",
+    "Coucou",
+    "Cookoo and Flying Fish",
+    "Bajan Cou-Cou"
+  ],
+  "status": "none-found",
+  "winner": {
+    "url": "https://www.whats4eats.com/?p=2909",
+    "title": "Coo-Coo (Bajan cornmeal mush with okra)",
+    "source": "Whats4eats (author 'chefgod')",
+    "score": 52,
+    "scores": {
+      "authenticity": 17,
+      "precision": 17,
+      "testing": 4,
+      "photos": 0,
+      "efficiency": 9,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Plain Bajan method (okra simmered, cornmeal streamed in, bowl-moulded, buttered), identified as half of the Barbados national dish served with steamed flying fish; author is pseudonymous and not shown to be Bajan; no cou-cou stick",
+      "precision": "1/2 lb okra in 1/2-inch rounds, 3 cups water, 1 cup cornmeal, 1 tbsp butter; salt to taste; heavy-bottomed large saucepan; cues 'okra just tender' (8-10 min) and 'thickens and pulls away from the sides' (5-7 min); no weight for cornmeal",
+      "testing": "No reasoning beyond stirring to prevent lumps; optional stock; no sign of testing",
+      "photos": "Only a stock (iStockphoto) cup of cornmeal",
+      "efficiency": "One pot, four steps, realistic times",
+      "access": "Okra, cornmeal and butter at any US grocery; cou-cou only"
+    },
+    "why": "Edges Global Kitchen Travels on Precision (okra weight, pan type and a pull-away doneness cue), though both are well under 60."
+  },
+  "runnerUp": {
+    "url": "https://globalkitchentravels.com/bajan-coo-coo/",
+    "title": "Bajan Cou Cou",
+    "source": "Global Kitchen Travels (Chef Mireille)",
+    "score": 51,
+    "scores": {
+      "authenticity": 17,
+      "precision": 13,
+      "testing": 8,
+      "photos": 0,
+      "efficiency": 8,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Simple five-ingredient Bajan version by a chef instructor and food historian with a Caribbean (Dutch Caribbean) background, not Bajan; places it in Flying Fish and Coo-Coo",
+      "precision": "12 okra, 3 1/2 cups water, 1 cup cornmeal, 1 tsp salt, 1 tbsp butter; large pot; okra 8 min; only cue is 'until thickened' (about 5 min)",
+      "testing": "Explains that okra gel binds the cornmeal, reheating with water, white cornmeal absorbency",
+      "photos": "Finished-dish and unrelated fish photos; no step photos",
+      "efficiency": "Short and direct; step text and card differ slightly on okra time",
+      "access": "All at a US grocery"
+    },
+    "why": "Better explanation than the winner but weaker doneness cues and sizing."
+  },
+  "companions": [
+    {
+      "part": "flying fish (steamed in sauce, with Bajan chopped seasoning)",
+      "url": "https://www.greatbritishchefs.com/recipes/cou-cou-flying-fish-recipe",
+      "title": "Cou-cou and flying fish",
+      "source": "Great British Chefs (Jason Howard, Barbados-born chef)",
+      "score": 50,
+      "why": "Only version read from a named Bajan-born chef with the chopped seasoning written out, rolled fish steamed 12-15 minutes in stew, and a sea bass substitute; hero photo only.",
+      "check": "pass"
+    },
+    {
+      "part": "fried flying fish",
+      "url": "https://www.bajanthings.com/fried-flying-fish",
+      "title": "Bajan Flying Fish",
+      "source": "BajanThings Team",
+      "score": 48,
+      "why": "Bajan site's traditional lime-salt soak, seasoned, egg-and-crumb fried fillets; Bajan seasoning amount not given and no process photos.",
+      "check": "warn"
+    }
+  ],
+  "candidates": [
+    {
+      "url": "https://www.whats4eats.com/?p=2909",
+      "source": "Whats4eats",
+      "score": 52
+    },
+    {
+      "url": "https://globalkitchentravels.com/bajan-coo-coo/",
+      "source": "Global Kitchen Travels (Chef Mireille)",
+      "score": 51
+    },
+    {
+      "url": "https://www.greatbritishchefs.com/recipes/cou-cou-flying-fish-recipe",
+      "source": "Great British Chefs (Jason Howard)",
+      "score": 50
+    },
+    {
+      "url": "https://medium.com/@IsleandDine/bajan-bites-cou-cou-flying-fish-82d3ffc8a079",
+      "source": "Isle&Dine on Medium",
+      "score": 50
+    },
+    {
+      "url": "https://www.pratesiliving.com/a-bajan-specialty-flying-fish-cou-cou-the-sandpiper-barbados/2/",
+      "source": "Pratesi Living (Gwen Pratesi, after The Sandpiper's chef)",
+      "score": 50
+    },
+    {
+      "url": "https://www.insidethetravellab.com/bajan-recipes/",
+      "source": "Inside the Travel Lab (Abigail King)",
+      "score": 49
+    },
+    {
+      "url": "https://www.bajanthings.com/fried-flying-fish",
+      "source": "BajanThings (fish only)",
+      "score": 48
+    },
+    {
+      "url": "https://tasty.co/recipe/flying-fish-and-cou-cou",
+      "source": "Tasty (credited to Guinness)",
+      "score": 48
+    },
+    {
+      "url": "http://www.marga.org/food/int/barbados/coucou.html",
+      "source": "Margarita's International Recipes",
+      "score": 48
+    },
+    {
+      "url": "https://barbados.org/barbados-recipes-cou-cou.htm",
+      "source": "Barbados.org",
+      "score": 46
+    },
+    {
+      "url": "https://www.foodnetwork.com/recipes/steamed-flying-fish-and-cou-cou-recipe-1914879",
+      "source": "Food Network (credited to Paul Norville in search result; rating 2.9)",
+      "score": 46
+    },
+    {
+      "url": "https://dbenational.org/recipes/flying-fish-and-cou-cou",
+      "source": "DBE Recipes",
+      "score": 46
+    },
+    {
+      "url": "https://foreignfork.com/cou-cou/",
+      "source": "The Foreign Fork",
+      "score": 45
+    },
+    {
+      "url": "https://totallybarbados.com/articles/barbados-recipes/cou-cou",
+      "source": "Totally Barbados (Brett Callaghan)",
+      "score": 45
+    },
+    {
+      "url": "https://blog.thecrane.com/blog/2016/07/13/barbados-recipes-cou-cou-flying-fish",
+      "source": "The Crane Blog",
+      "score": 44
+    },
+    {
+      "url": "https://metemgee.com/coo-coo/",
+      "source": "Metemgee (coconut-milk coo coo; step photos could not be confirmed, WebFetch 403)",
+      "score": 43
+    },
+    {
+      "url": "https://jehancancook.com/2016/01/stewed-beef-and-cou-cou/",
+      "source": "Jehan Can Cook (cou cou with stewed beef)",
+      "score": 43
+    },
+    {
+      "url": "https://www.africanbites.com/cornmeal-coo-coo/",
+      "source": "Immaculate Bites (coconut-milk version; step photos could not be confirmed, WebFetch 403)",
+      "score": 42
+    },
+    {
+      "url": "https://www.insandoutsbarbados.com/recipe/cou-cou-and-flying-fish",
+      "source": "Ins and Outs of Barbados (internal inconsistencies)",
+      "score": 40
+    },
+    {
+      "url": "https://www.foodnetwork.com/recipes/bajan-cou-cou-1909465",
+      "source": "Food Network (B. Smith)",
+      "score": 38
+    },
+    {
+      "url": "https://caribbeansydney.com.au/cou-cou-recipe/",
+      "source": "Caribbean Sydney (uses masarepa)",
+      "score": 37
+    },
+    {
+      "url": "https://bouncebackfood.co.uk/recipe/cou-cou-and-flying-fish/",
+      "source": "Bounceback Food CIC (basa adaptation, steps omit ingredients)",
+      "score": 35
+    },
+    {
+      "url": "https://funtimesmagazine.com/recipes/barbados-cou-cou-and-flying-fish/",
+      "source": "FunTimes Magazine (generic)",
+      "score": 30
+    },
+    {
+      "url": "https://myvietkitchen.com/flying-fish-and-cou-cou-recipe/",
+      "source": "My Viet Kitchen",
+      "score": 0,
+      "disqualified": "Suspected AI content farm: no author, Vietnamese-food site, 2026 post; has six labelled step images whose originality could not be verified"
+    },
+    {
+      "url": "https://www.caribbeannationalweekly.com/posts/recipe-cou-cou-barbados",
+      "source": "Caribbean National Weekly",
+      "score": 0,
+      "disqualified": "Near copy of the Barbados.org recipe"
+    },
+    {
+      "url": "https://curvycarnivalnation.wixsite.com/curvy/post/caribbean-nations-national-dish-barbados-flying-fish-cou-cou",
+      "source": "Curvy Carnival Nation",
+      "score": 0,
+      "disqualified": "Copy of the Great British Chefs recipe"
+    },
+    {
+      "url": "https://www.parlourtravel.com/content/2012/09/flying-fish-and-cou-cou-barbados-national-dish",
+      "source": "Parlour Travel",
+      "score": 0,
+      "disqualified": "Repost of the Food Network recipe"
+    },
+    {
+      "url": "https://www.nhs.uk/healthier-families/recipes/bajan-cou-cou-with-spicy-fish/",
+      "source": "NHS Healthier Families",
+      "score": 0,
+      "disqualified": "Self-described low-fat adaptation; read returned no method steps"
+    },
+    {
+      "url": "https://app.ckbk.com/recipe/twof65245c05s001r020/cou-cou",
+      "source": "ckbk (Clarissa Dickson Wright)",
+      "score": 0,
+      "disqualified": "Paywalled: no method visible"
+    },
+    {
+      "url": "https://app.ckbk.com/recipe/cari62159c07s001ss001r002/coo-coo-barbados",
+      "source": "ckbk (Elisabeth Lambert Ortiz)",
+      "score": 0,
+      "disqualified": "Paywalled: no method visible"
+    }
+  ],
+  "searches": [
+    "sites: Cou-Cou and Flying Fish",
+    "sites: cou cou",
+    "Cou-Cou and Flying Fish recipe Barbados",
+    "Bajan cou cou recipe okra cornmeal Barbadian cook step by step photos",
+    "Bajan steamed flying fish recipe with gravy",
+    "Barbados coo coo and flying fish authentic recipe Bajan chef blog \"Bajan seasoning\"",
+    "\"cou cou\" \"flying fish\" recipe step by step Bajan mum \"cou cou stick\" photos blog",
+    "Bajan food blogger cou cou recipe with process photos \"turn cornmeal\" okra water Barbadian grandmother",
+    "Caribbean Pot cou cou recipe Barbados Chris De La Rosa flying fish",
+    "196 flavors OR Saveur OR \"Immaculate Bites\" cou-cou and flying fish Barbados national dish recipe",
+    "how to make Bajan cou cou step by step pictures homemade Barbados kitchen blog",
+    "Alica's Pepperpot OR Cooking With Ria cou cou cornmeal okra Barbados style recipe with step photos",
+    "Bajan fried flying fish recipe Bajan seasoning authentic",
+    "\"coo coo\" Barbados recipe \"pictures\" okra cornmeal Bajan mother taught me turn the coo coo",
+    "africanbites cornmeal coo coo recipe Immaculate Bites",
+    "Jehan Powell OR \"That Girl Cooks Healthy\" Bajan cou cou recipe",
+    "jehancancook cou cou flying fish Bajan recipe"
+  ],
+  "notes": "Nothing reached 60: no Bajan or test-kitchen recipe read had confirmed process photos plus precise cues. Serious Eats, NYT and ATK had nothing relevant, and the BBC Good Food flying fish URL now redirects to an unrelated fish stew. Practical option if cooking anyway: Great British Chefs (Jason Howard) for the whole dish and fish, with the whats4eats or Isle&Dine doneness cues for the cou-cou. Pages worth a manual browser look (blocked to the fetch tools, so unscored or photos unconfirmed): metemgee.com and africanbites.com for step photos; sandals.com, gobarbados.org, chefexotic.com, pescamama.com and notesfromamessykitchen.com returned errors on read or WebFetch. Flying fish is generally unavailable in the US; sea bass, lemon sole or flounder are the suggested substitutes.",
+  "verification": {
+    "state": "pass",
+    "checkedAt": "2026-12-01T14:16:23.485Z",
+    "winner": {
+      "state": "pass",
+      "status": 200,
+      "name": "Coo-Coo (Bajan cornmeal mush with okra)"
+    },
+    "runnerUp": {
+      "state": "pass",
+      "status": 200,
+      "name": "Bajan Cou Cou",
+      "rating": 5,
+      "ratingCount": 3
+    }
+  }
+}

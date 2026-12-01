@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Recipe, journal</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Archivo+Black&family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&family=Fraunces:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&family=Source+Sans+3:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>body{margin:0}</style>
+</helmet>
+<div style="width: 390px">
+<dc-import name="Main" screen="recipe" recipe-layout="{{ recipeLayout }}" image-shape="{{ imageShape }}" image-tone="{{ imageTone }}" primary-btn="{{ primaryBtn }}" secondary-btn="{{ secondaryBtn }}" filter-style="{{ filterStyle }}" theme="{{ theme }}" accent="{{ accent }}" background="{{ background }}" border="{{ border }}" shadow="{{ shadow }}" radius="{{ radius }}" density="{{ density }}" side-pad="{{ sidePad }}" font="{{ font }}" heading-scale="{{ headingScale }}" body-size="{{ bodySize }}" icons="{{ icons }}" flourish="{{ flourish }}" hint-size="390px,2300px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{
+"recipeLayout":{"editor":"enum","options":["Tabs","Stacked"],"default":"Stacked","section":"Layout"},
+"imageShape":{"editor":"enum","options":["Landscape","Square","Portrait","Circle","Arch"],"default":"Arch","section":"Images"},
+"imageTone":{"editor":"enum","options":["Natural","Muted","Duotone","Flag"],"default":"Natural","section":"Images"},
+"primaryBtn":{"editor":"enum","options":["Solid","Pill","Raised","Ink","Soft"],"default":"Ink","section":"Buttons"},
+"secondaryBtn":{"editor":"enum","options":["Outline","Soft","Elevated","Text link","Dashed"],"default":"Text link","section":"Buttons"},
+"filterStyle":{"editor":"enum","options":["Segmented","Chips","Underline"],"default":"Underline","section":"Buttons"},
+"theme":{"editor":"enum","options":["Slate","Paper","Midnight","Passport","Citrus","Mono"],"default":"Paper","section":"Color and surface"},
+"accent":{"editor":"color","options":["#A8431F","#3D5BD9","#1F7A55","#8A2D5C"],"default":"#A8431F","section":"Color and surface"},
+"background":{"editor":"enum","options":["Plain","Dots","Grid","Ruled","Top band","Contour rings"],"default":"Plain","section":"Color and surface"},
+"border":{"editor":"enum","options":["Hairline","None","Bold","Dashed","Double"],"default":"Hairline","section":"Color and surface"},
+"shadow":{"editor":"enum","options":["Soft","Flat","Deep","Hard offset"],"default":"Flat","section":"Color and surface"},
+"radius":{"editor":"range","min":0,"max":32,"step":1,"unit":"px","default":4,"section":"Shape and space"},
+"density":{"editor":"enum","options":["Compact","Regular","Airy"],"default":"Regular","section":"Shape and space"},
+"sidePad":{"editor":"range","min":10,"max":32,"step":1,"unit":"px","default":22,"section":"Shape and space"},
+"font":{"editor":"enum","options":["Poppins","Fraunces","Space Grotesk","DM Serif","Archivo"],"default":"Fraunces","section":"Type"},
+"headingScale":{"editor":"range","min":0.8,"max":1.35,"step":0.05,"default":1.1,"section":"Type"},
+"bodySize":{"editor":"range","min":13,"max":19,"step":1,"unit":"px","default":17,"section":"Type"},
+"icons":{"editor":"enum","options":["Line","Bold line","Filled","In circles","In squares","None"],"default":"Line","section":"Details"},
+"flourish":{"editor":"enum","options":["Divider rule","Accent underline","None"],"default":"Accent underline","section":"Details"},
+"$preview":{"width":390,"height":2300}
+}'>
+class Component extends DCLogic {
+  renderVals() {
+    const preset = { recipeLayout: 'Stacked', imageShape: 'Arch', imageTone: 'Natural', primaryBtn: 'Ink', secondaryBtn: 'Text link', filterStyle: 'Underline', theme: 'Paper', accent: '#A8431F', background: 'Plain', border: 'Hairline', shadow: 'Flat', radius: 4, density: 'Regular', sidePad: 22, font: 'Fraunces', headingScale: 1.1, bodySize: 17, icons: 'Line', flourish: 'Accent underline' };
+    const out = {};
+    Object.keys(preset).forEach((k) => { out[k] = this.props[k] ?? preset[k]; });
+    return out;
+  }
+}
+</script>
+</body>
+</html>

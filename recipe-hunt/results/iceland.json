@@ -1,0 +1,197 @@
+{
+  "id": "iceland",
+  "country": "Iceland",
+  "dish": "Kjotsupa",
+  "aliases": [
+    "Kjötsúpa",
+    "Íslensk kjötsúpa",
+    "Icelandic lamb soup",
+    "Icelandic meat soup"
+  ],
+  "status": "found",
+  "winner": {
+    "url": "https://adamantkitchen.com/icelandic-lamb-soup-kjotsupa/",
+    "title": "Kjötsúpa (Traditional Icelandic Lamb Soup)",
+    "source": "Adamant Kitchen (Ashley Adamant)",
+    "score": 67,
+    "scores": {
+      "authenticity": 19,
+      "precision": 17,
+      "testing": 14,
+      "photos": 3,
+      "efficiency": 9,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Plain traditional method: bone-in lamb or mutton, cold water, no browning, no stock, rutabaga, carrots, potatoes and onion. Explains the name and Nordic context, serves with rugbraud, and cites Magnus Nilsson's The Nordic Cookbook. Author lives in Vermont and states no visit to Iceland.",
+      "precision": "2 to 2 1/2 lb lamb, 2 quarts water (1 inch over meat), 6-quart Dutch oven. Cues: surface barely moving, skim grey foam in first 10 minutes, meat beginning to fall from bones, test the rutabaga for tenderness. Vegetables sized only as '1 large rutabaga', '4 large carrots', '6 medium potatoes', with no weights.",
+      "testing": "Explains why for cut, cold start, gentle simmer, skimming, no searing, waxy potatoes and late salting; lists common failures (cloudy broth, hard rutabaga, mushy potatoes). Author reports repeated home cooking; rating 4.48 from 48 votes. No formal test kitchen.",
+      "photos": "About seven images, all raw meat or finished bowls; none shows a cooking stage.",
+      "efficiency": "Seven short steps, 20 min prep and about 100 min cooking, which is realistic.",
+      "access": "All ordinary US grocery items; gives swaps for rutabaga (parsnip or turnip), neck (shoulder chops or roast) and lamb (mutton)."
+    },
+    "why": "It has far more reasoning about why the method works than the runner-up, plus a stated pot size and better doneness cues, while keeping the plain traditional method."
+  },
+  "runnerUp": {
+    "url": "https://lukeanddavidalden.com/eat/recipes/icelandic-lamb-soup-kjotsupa/",
+    "title": "Icelandic Lamb Soup (Kjötsúpa)",
+    "source": "Luke and David Alden, from Nanna Rögnvaldardóttir's Icelandic Food and Cookery",
+    "score": 61,
+    "scores": {
+      "authenticity": 21,
+      "precision": 17,
+      "testing": 7,
+      "photos": 2,
+      "efficiency": 9,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Credited to Nanna Rögnvaldardóttir's Icelandic Food and Cookery (per search result text): lamb on the bone, salt, pepper, celery leaves, onion, rutabaga, potatoes, carrots, cabbage.",
+      "precision": "Weights in lb for the lamb and all four main vegetables, 6 cups water. Cues: skim several times, partly covered simmer, 'until all of the vegetables are tender'. Pot is only 'a large soup pot'; no meat tenderness cue.",
+      "testing": "No explanation of why; a published cookbook source is the only sign of testing. One rating.",
+      "photos": "3 images on the page; no stage photos in the recipe data.",
+      "efficiency": "Four steps, 80 minutes total, vegetables prepped while the meat simmers.",
+      "access": "All available at a US grocery."
+    },
+    "why": "Best weighted ingredient list from an authoritative Icelandic source, but it gives no reasoning and few cues."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://adamantkitchen.com/icelandic-lamb-soup-kjotsupa/",
+      "source": "Adamant Kitchen",
+      "score": 67
+    },
+    {
+      "url": "https://lukeanddavidalden.com/eat/recipes/icelandic-lamb-soup-kjotsupa/",
+      "source": "Luke and David Alden (after Nanna Rögnvaldardóttir)",
+      "score": 61
+    },
+    {
+      "url": "https://icelandmat.no/post/kjotsupa-icelandic-lamb-soup",
+      "source": "Icelandic MAT (Sigrún Ólafsdóttir)",
+      "score": 59
+    },
+    {
+      "url": "https://icecook.blogspot.com/2006/01/kjtspa-traditional-icelandic-lamb.html",
+      "source": "Icelandic cooking, recipes and food (blog profile 'Bibliophile')",
+      "score": 58
+    },
+    {
+      "url": "https://icelanddc.com/kjotsupa-icelandic-lamb-soup/",
+      "source": "Icelandic Association of Washington D.C. (Veronika Kolomichuk)",
+      "score": 58
+    },
+    {
+      "url": "https://islensktlambakjot.is/uppskriftir/islensk-kjotsupa-2/",
+      "source": "Íslenskt lambakjöt (official Icelandic Lamb, in Icelandic)",
+      "score": 56
+    },
+    {
+      "url": "https://islenskt.is/uppskrift/islenskt-kjotsupa/",
+      "source": "islenskt.is (Hafliði Halldórsson, in Icelandic; same recipe as Íslenskt lambakjöt)",
+      "score": 56
+    },
+    {
+      "url": "https://www.sbs.com.au/food/recipe/lamb-soup-kjotsupa/8okp4l500",
+      "source": "SBS Food (Alice Storey)",
+      "score": 52
+    },
+    {
+      "url": "https://www.thekitchenwitchblog.com/2016/10/29/kjotsupa-icelandic-lamb-soup/",
+      "source": "The Kitchen Witch",
+      "score": 50
+    },
+    {
+      "url": "https://justbjorn.com/blogs/b-your-best-blog/kjotsupa-traditional-icelandic-lamb-soup",
+      "source": "Just Björn (Björn Skúlason)",
+      "score": 50
+    },
+    {
+      "url": "https://www.classicjourneys.com/blog/icelandic-culinary-adventures-lamb-soup/",
+      "source": "Classic Journeys (Julie Gennaro)",
+      "score": 48
+    },
+    {
+      "url": "https://wildhunt.org/2018/12/by-popular-demand-a-recipe-for-kjotsupa.html",
+      "source": "The Wild Hunt (Eric O. Scott)",
+      "score": 45
+    },
+    {
+      "url": "https://www.dishitgirl.com/recipes/lamb-soup",
+      "source": "Dish It Girl",
+      "score": 42
+    },
+    {
+      "url": "https://www.foodiequine.co.uk/2017/02/icelandic-lamb-soup-and-trip-round.html",
+      "source": "Foodie Quine",
+      "score": 40
+    },
+    {
+      "url": "http://culinary-adventures-with-cam.blogspot.com/2020/01/kjotsupa-icelandic-meat-soup.html",
+      "source": "Culinary Adventures with Camilla",
+      "score": 35,
+      "disqualified": "uses beef and ground lamb, browned, with long extra cooking; changes what the dish is"
+    },
+    {
+      "url": "https://fitmencook.com/kjotsupa-icelandic-lamb-soup/",
+      "source": "Fit Men Cook (Kevin Curry)",
+      "score": 30,
+      "disqualified": "recipe data has no ingredient amounts; slow-cooker sear-and-garlic adaptation"
+    },
+    {
+      "url": "https://kronan.is/uppskriftir/islensk_kjotsupa",
+      "source": "Krónan (in Icelandic)",
+      "score": 30,
+      "disqualified": "recipe data returned ingredients but no method steps"
+    },
+    {
+      "url": "https://www.jillianleiboff.com/2016/08/icelandic-meat-soup.html",
+      "source": "Delicious Bites (Jillian Leiboff)",
+      "score": 45,
+      "disqualified": "re-post of the SBS Food recipe"
+    },
+    {
+      "url": "https://veitingageirinn.is/uppskrift-klassisk-islensk-kjotsupa/",
+      "source": "Veitingageirinn.is (in Icelandic)",
+      "score": 48,
+      "disqualified": "re-post credited to islensktlambakjot.is"
+    }
+  ],
+  "searches": [
+    "sites: Kjotsupa",
+    "sites: Icelandic lamb soup",
+    "Kjötsúpa Icelandic lamb soup recipe",
+    "íslensk kjötsúpa uppskrift",
+    "Kjotsupa recipe",
+    "Icelandic meat soup recipe traditional lamb swede rice rolled oats",
+    "kjötsúpa uppskrift lambakjöt gulrófur hrísgrjón súpujurtir",
+    "Icelandic lamb soup recipe step by step photos Icelandic cook grandmother kjötsúpa",
+    "Nanna Rögnvaldardóttir kjötsúpa Icelandic meat soup recipe",
+    "Icelandic lamb soup recipe Saveur OR Food52 OR \"Food & Wine\" OR \"196 flavors\" kjötsúpa",
+    "hefðbundin íslensk kjötsúpa uppskrift súpukjöt gulrófur kartöflur gulrætur hvítkál",
+    "Icelandic lamb soup recipe with step-by-step photos \"kjotsupa\" pot skim foam rutabaga how to make",
+    "Icelandic lamb soup Curious Cuisiniere OR \"Daring Gourmet\" OR \"International Cuisine\" OR \"Where Is My Spoon\" kjotsupa",
+    "gotteri.is kjötsúpa uppskrift Berglind",
+    "kjötsúpa uppskrift Gotterí og gersemar súpujurtir bankabygg"
+  ],
+  "notes": "No test-kitchen version turned up on Serious Eats, NYT Cooking, ATK or BBC Good Food, and no candidate read had full stage photos. The winner leaves out the optional grain and cabbage from its main ingredient list (both are covered as additions) and omits the dried soup herbs (supujurtir) that many Icelandic recipes use; the runner-up includes cabbage. icelandmat.no scored 59 but may be AI-generated (vague sourcing, no testing evidence, author not verifiable). An Instructables version advertising step photos could not be read (title only), and Nordmad returned 403.",
+  "verification": {
+    "state": "pass",
+    "checkedAt": "2026-12-01T14:16:31.300Z",
+    "winner": {
+      "state": "pass",
+      "status": 200,
+      "name": "Kjötsúpa (Traditional Icelandic Lamb Soup)",
+      "rating": 4.48,
+      "ratingCount": 48
+    },
+    "runnerUp": {
+      "state": "pass",
+      "status": 200,
+      "name": "Icelandic Lamb Soup (Kjötsúpa)",
+      "rating": 5,
+      "ratingCount": 1
+    }
+  }
+}

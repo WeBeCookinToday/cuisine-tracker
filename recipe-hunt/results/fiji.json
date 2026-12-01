@@ -1,0 +1,189 @@
+{
+  "id": "fiji",
+  "country": "Fiji",
+  "dish": "Kokoda",
+  "aliases": [
+    "Kokonda (pronunciation)",
+    "Fijian kokoda",
+    "Fijian ceviche",
+    "Fijian raw fish salad"
+  ],
+  "status": "found",
+  "winner": {
+    "url": "https://www.rnz.co.nz/collections/recipes/kokoda",
+    "title": "Kokoda",
+    "source": "RNZ Recipes (Robert Oliver with Tracy Berno and Shiri Ram, from Me'a Kai)",
+    "score": 69,
+    "scores": {
+      "authenticity": 24,
+      "precision": 20,
+      "testing": 9,
+      "photos": 2,
+      "efficiency": 9,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "From the Pacific cookbook Me'a Kai; gives the older lime, chilli, onion and seawater marinade, walu as the preferred fish, the account that a Suva restaurant owner added coconut milk in the 1930s, and the names of related dishes in Samoa, Tahiti, the Cook Islands and Tonga.",
+      "precision": "1 kg fish cut to 1 cm dice; juice of 10 limes and 3 lemons; 2 medium onions; 3 chillies; 2 cups tomato; 4 cups coconut milk; 1/2 tbsp sea salt; 2-3 hours with 'turns opaque' as the cue. Spring onions and coriander are loosely measured ('several', 'a few stems'). No weights for produce.",
+      "testing": "Published cookbook recipe with good historical context; trims bloody tissue. Little explanation of why the ratios or times work.",
+      "photos": "One photo of the finished dish only.",
+      "efficiency": "Four short steps: dice, cure, drain, mix and chill. No wasted work.",
+      "access": "Walu with mahimahi or snapper as alternatives; parsley for coriander; the rest is standard US grocery produce."
+    },
+    "why": "It beat Global Table Adventure (68) on authority, regional context and a fuller traditional ingredient set, despite having no process photos."
+  },
+  "runnerUp": {
+    "url": "https://globaltableadventure.com/recipe/fijian-coconut-ceviche-kokoda/",
+    "title": "Fijian Coconut Ceviche | Kokoda",
+    "source": "Global Table Adventure (Sasha Martin)",
+    "score": 68,
+    "scores": {
+      "authenticity": 14,
+      "precision": 17,
+      "testing": 9,
+      "photos": 14,
+      "efficiency": 9,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Basic lime, coconut milk, tomato, green onion and jalapeno version; author is not Fijian and gives little Fijian context; no onion.",
+      "precision": "1/2 lb mahi mahi, 2 limes, 1/4 tsp salt, 1/4 to 1/2 inch dice, toss at 30 minutes of a 1 hour cure. Coconut milk (1/3 cup) appears on the page but not in the structured data. No written opacity cue in the structured steps.",
+      "testing": "Explains that lime juice only cooks the fish it touches, hence small dice and a mid-cure toss.",
+      "photos": "About 9 images covering ingredients, diced fish, salting, lime, cured white fish, vegetables, coconut milk and serving (stages matched by image order and adjacent text; no captions).",
+      "efficiency": "Four steps, about an hour of passive curing.",
+      "access": "All at a US grocery."
+    },
+    "why": "Best process photos found and easy to follow, but weaker on authenticity than the winner."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://www.rnz.co.nz/collections/recipes/kokoda",
+      "source": "RNZ (Robert Oliver, Me'a Kai)",
+      "score": 69
+    },
+    {
+      "url": "https://globaltableadventure.com/recipe/fijian-coconut-ceviche-kokoda/",
+      "source": "Global Table Adventure (Sasha Martin)",
+      "score": 68
+    },
+    {
+      "url": "https://foreignfork.com/ceviche-kokoda/",
+      "source": "The Foreign Fork (Alexandria Drzazgowski)",
+      "score": 64
+    },
+    {
+      "url": "https://www.clairekcreations.com/kokoda-a-fijian-specialty/",
+      "source": "Claire K Creations (recipe from Likuliku Resort; adds palm sugar, fish sauce, rice vinegar)",
+      "score": 64
+    },
+    {
+      "url": "https://thenightly.com.au/lifestyle/food/fijian-born-cook-arrnott-olssens-shares-the-flavour-of-fiji-with-barramundi-kokoda-and-coconut-caramel-cake-c-22646383",
+      "source": "The Nightly (Fijian-born cook Arrnott Olssen)",
+      "score": 64
+    },
+    {
+      "url": "https://www.bloggeratlarge.com/two-ways-make-kokoda-fijian-raw-fish-salad/",
+      "source": "Blogger at Large (Chef Lance Seeto's scorched coconut version)",
+      "score": 62
+    },
+    {
+      "url": "https://www.rnz.co.nz/collections/recipes/kokoda-fiji-style",
+      "source": "RNZ (Lynette Mercer)",
+      "score": 62
+    },
+    {
+      "url": "https://tasteofelsewhere.com/recipes/cool-down-the-fijian-way-tolus-kokoda-recipe/",
+      "source": "Taste of Elsewhere (Raajan Kumar of Tolu Seattle)",
+      "score": 61
+    },
+    {
+      "url": "https://www.sbs.com.au/food/recipe/kokoda-with-sweet-potato-and-cassava-chips/o6ify4d5n",
+      "source": "SBS Food (Peter Kuruvita)",
+      "score": 59
+    },
+    {
+      "url": "https://www.saveur.com/fijian-ceviche-kokoda-recipe/",
+      "source": "Saveur (Farideh Sadeghin; white vinegar cure)",
+      "score": 59
+    },
+    {
+      "url": "https://www.sbs.com.au/food/recipe/fijian-ceviche-kokoda/fnh3cvfuv",
+      "source": "SBS Food (Louis Tikaram)",
+      "score": 58
+    },
+    {
+      "url": "https://www.meatandtravel.com/kokoda-traditional-fijian-recipe/",
+      "source": "Meat and Travel (Matt Dobson)",
+      "score": 58
+    },
+    {
+      "url": "https://www.turtlefiji.com/fresh-fijian-kokoda/",
+      "source": "Turtle Island Fiji resort blog",
+      "score": 55
+    },
+    {
+      "url": "https://eatliveescape.com/fijian-kokoda-recipe-fish-ceviche/",
+      "source": "Eat Live Escape (Nanuku Resort cooking class)",
+      "score": 54
+    },
+    {
+      "url": "https://www.thegutsygourmet.net/natl-fiji.html",
+      "source": "The Gutsy Gourmet (adapted from A Fiji Table, 1989)",
+      "score": 51
+    },
+    {
+      "url": "https://www.internationalcuisine.com/fiji-kokoda/",
+      "source": "International Cuisine",
+      "score": 41
+    },
+    {
+      "url": "https://www.thisislandlife.com/travel/how-to-make-kokoda-recipe/",
+      "source": "This Island Life",
+      "score": 0,
+      "disqualified": "Ingredients and method match the Robert Oliver recipe published on RNZ nearly word for word, though credited to resort chefs; use the original"
+    },
+    {
+      "url": "https://www.agfg.com.au/recipe/fijian-kokoda-recipe-by-nanuku-resort",
+      "source": "AGFG (Nanuku Resort)",
+      "score": 0,
+      "disqualified": "No ingredient amounts"
+    },
+    {
+      "url": "https://pacificislandrecipe.com/kokoda/",
+      "source": "Pacific Island Recipe",
+      "score": 0,
+      "disqualified": "Generic four-line recipe with no named author; looks like content-farm output"
+    }
+  ],
+  "searches": [
+    "sites: Kokoda",
+    "Kokoda recipe Fijian raw fish coconut milk",
+    "authentic Fijian kokoda recipe miti lolo walu fish lime",
+    "kokoda recipe grams coconut cream step by step photos Fiji home cook",
+    "Kokoda Fijian ceviche recipe RecipeTin OR \"Food52\" OR \"Bon Appetit\" OR \"Food & Wine\" OR \"taste.com.au\"",
+    "\"kokoda\" recipe Fijian chef Lance Seeto OR \"Me'a Kai\" Robert Oliver kokoda recipe",
+    "Fijian kokoda recipe from Fiji-born cook, miti, step by step photos, why rinse lime juice",
+    "Kokoda Fiji Rezept OR ika vakalolo kokoda recipe Pacific cook tested",
+    "Fijian kokoda recipe walu coconut cream blog from Fiji \"my mum\" OR \"growing up in Fiji\" kokoda",
+    "Peter Kuruvita kokoda recipe Flying Fish Fiji walu",
+    "greenbottletree Fijian kokoda recipe walu step by step",
+    "196 flavors kokoda Fiji recipe"
+  ],
+  "notes": "Serious Eats, NYT Cooking, ATK and BBC Good Food returned no kokoda recipe. No single page is strong on both authority and process photos; for photos, glance at the runner-up. The winner makes 8 generous servings and uses 4 cups coconut milk to 1 kg fish, so it is fairly soupy and scales down easily. The fish is cured in citrus, not heat-cooked, and the winner does not discuss parasite safety; use fish suitable for eating raw (The Foreign Fork advises sushi-grade or previously frozen). Fiji Tourism, Outrigger, Sydney Fish Market, The Food Show and Pure pages could not be read (403, 404 or 429).",
+  "verification": {
+    "state": "warn",
+    "reason": "page loads but has no Recipe structured data",
+    "checkedAt": "2026-11-30T20:57:05.924Z",
+    "winner": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    },
+    "runnerUp": {
+      "state": "pass",
+      "status": 200,
+      "name": "Fijian Coconut Ceviche | Kokoda"
+    }
+  }
+}

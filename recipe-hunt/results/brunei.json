@@ -1,0 +1,162 @@
+{
+  "id": "brunei",
+  "country": "Brunei",
+  "dish": "Ambuyat with Cacah Dip",
+  "aliases": [
+    "Ambuyat",
+    "Linut (Sarawak / Melanau)",
+    "Cacah",
+    "Cacah binjai",
+    "Ambulung (the sago starch)",
+    "Ambuyat dan cacah"
+  ],
+  "status": "none-found",
+  "winner": {
+    "url": "https://sekaigohan.com/en/recipes/southeast-asia/brunei/ambuyat",
+    "title": "Ambuyat",
+    "source": "Sekai Gohan editorial team (KARAKURI, Japan)",
+    "score": 56,
+    "scores": {
+      "authenticity": 13,
+      "precision": 19,
+      "testing": 7,
+      "photos": 4,
+      "efficiency": 8,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Sago starch, boiling water, candas, sour-hot tamarind and belacan cacah, swallowed without chewing. Anonymous Japanese editorial team working from secondary sources (Brunei Tourism, Wikipedia, DBE, Will Fly for Food, Migrationology); binjai replaced with tamarind and lime; spinach as the side.",
+      "precision": "300 g sago flour, 90 ml cool water, about 270 ml boiling water, 20 g tamarind in 100 ml water; 14 ingredients, 6 with weights; good cues (slurry turns pearly and translucent, falls in a ribbon, shrimp paste turns crumbly and aromatic). Chilies and shallots unsized; bowl size not given.",
+      "testing": "No kitchen testing described on the recipe, editorial policy or about page. Explains water temperature, holding water back, the rescue over low heat, and that it stiffens in about 10 minutes.",
+      "photos": "6 step images in the schema, but the editorial policy says article images include real photographs, team-made images and generated images, so these cannot be confirmed as real process photos.",
+      "efficiency": "30 min total; dip and greens made before the starch, which is the right order.",
+      "access": "Tapioca starch for sago, tamarind paste for block, kapi or terasi for belacan, green mango note for binjai."
+    },
+    "why": "It is the only candidate with weights, clear doneness cues, troubleshooting and a complete cacah with substitutes, ahead of the Am Carmen's Kitchen post, but it shows no testing or verifiable photos."
+  },
+  "runnerUp": {
+    "url": "https://amcarmenskitchen.com/2021/01/06/ambuyat-sticky-sago/",
+    "title": "Ambuyat (Sticky Sago)",
+    "source": "Am Carmen's Kitchen (Ally; says she was born and raised in Brunei for 26 years)",
+    "score": 51,
+    "scores": {
+      "authenticity": 17,
+      "precision": 13,
+      "testing": 5,
+      "photos": 4,
+      "efficiency": 8,
+      "access": 4
+    },
+    "evidence": {
+      "authenticity": "Author lived in Brunei 26 years; serves it with a tempoyak (fermented durian) dip and side dishes. No dip labelled cacah; cassava starch listed with sago preferred.",
+      "precision": "3 cups starch, 2 1/2 cups water (1/2 cup cool, 2 cups hot), 50 g tempoyak; only cue is 'firm and starchy'; no bowl size.",
+      "testing": "Personal recipe; little reasoning beyond preparing sauces and sides before the starch.",
+      "photos": "About 8 images (header, mosque, durian, tempoyak, ingredients, side dishes); none clearly step-by-step.",
+      "efficiency": "Sauce first, then starch; 40 min stated.",
+      "access": "Sago, tapioca or potato starch accepted; gives a homemade tempoyak ratio."
+    },
+    "why": "Strongest first-hand Brunei connection, but too thin on cues and process photos."
+  },
+  "companions": [
+    {
+      "part": "cacah (binjai and tempoyak version)",
+      "url": "http://thesharkpublication.blogspot.com/2017/12/makanan-tradisi-masyarakat-brunei-karya.html",
+      "title": "Makanan Tradisi Masyarakat Brunei (Malay)",
+      "source": "The Shark Publication blog (Nurhidayu binti Othman)",
+      "score": 39,
+      "why": "The only recipe read that gives amounts for the binjai cacah (250 g dried binjai, 250 g tempoyak, 8 bird's eye chilies, shrimp paste, lime), though it offers no US substitute for binjai.",
+      "check": "warn"
+    }
+  ],
+  "candidates": [
+    {
+      "url": "https://sekaigohan.com/en/recipes/southeast-asia/brunei/ambuyat",
+      "source": "Sekai Gohan",
+      "score": 56
+    },
+    {
+      "url": "https://amcarmenskitchen.com/2021/01/06/ambuyat-sticky-sago/",
+      "source": "Am Carmen's Kitchen",
+      "score": 51
+    },
+    {
+      "url": "https://thesoutheastasiantables.com/recipes/brunei/ambuyat-with-cacah",
+      "source": "The Southeast Asian Tables (Thea Cin, CinNova Press)",
+      "score": 45
+    },
+    {
+      "url": "https://thesoutheastasiantables.com/foundations/components/cacah",
+      "source": "The Southeast Asian Tables (cacah only)",
+      "score": 39
+    },
+    {
+      "url": "https://www.willflyforfood.net/brunei-what-you-need-to-know-about-the-ambuyat-dish-of-brunei-recipe/",
+      "source": "Will Fly for Food",
+      "score": 39
+    },
+    {
+      "url": "http://thesharkpublication.blogspot.com/2017/12/makanan-tradisi-masyarakat-brunei-karya.html",
+      "source": "The Shark Publication blog",
+      "score": 39
+    },
+    {
+      "url": "https://www.dbenational.org/recipes/ambuyat-amp-tempoyak",
+      "source": "DBE (Guest User)",
+      "score": 34
+    },
+    {
+      "url": "https://world.food/recipes/brunei/ambuyat",
+      "source": "world.food (no named author)",
+      "score": 33
+    },
+    {
+      "url": "https://cookpad.com/eng/recipes/25291944",
+      "source": "Cookpad (Eva Saida), starch only, no dip",
+      "score": 29
+    },
+    {
+      "url": "https://ohsarawakofficial.blogspot.com/2018/10/resepi-linut-ambuyat.html",
+      "source": "Oh! Sarawak blog (linut)",
+      "score": 29
+    },
+    {
+      "url": "https://www.tiffinwalli.co.uk/south-east-asian-heritage-recipes/ambuyat",
+      "source": "TiffinWalli CIC (Guest User)",
+      "score": 0,
+      "disqualified": "Ingredient list matches the Will Fly for Food recipe, including the 'shrimp taste' typo; appears to be a copy"
+    },
+    {
+      "url": "https://forkandsalt.com/recipes/bruneian/ambuyat",
+      "source": "Fork and Salt",
+      "score": 0,
+      "disqualified": "Not the dish's cacah (coconut milk, fish sauce, peanuts, sesame); signs of templated or AI content"
+    }
+  ],
+  "searches": [
+    "sites: Ambuyat with Cacah Dip",
+    "sites: Ambuyat",
+    "Ambuyat recipe Brunei sago starch cacah",
+    "resepi ambuyat cacah binjai Brunei",
+    "cacah dipping sauce recipe for ambuyat tempoyak sambal belacan",
+    "how to make ambuyat at home Bruneian cook step by step photos",
+    "linut Sarawak recipe sago ambuyat cara membuat cacah",
+    "\"Ambuyat with Cacah\" recipe Southeast Asian Tables Brunei",
+    "Brunei food blogger ambuyat recipe cacah binjai homemade \"ambulung\"",
+    "migrationology OR \"Brunei\" ambuyat cacah recipe \"binjai\" substitute green mango homemade tutorial photos kitchen blog"
+  ],
+  "notes": "No test-kitchen recipe exists (Serious Eats, NYT, ATK and BBC Good Food returned no ambuyat). If you cook it anyway, Sekai Gohan is the most usable, but treat it as untested: its images may be generated and its cacah uses tamarind instead of binjai. The Southeast Asian Tables pages label themselves untested drafts with AI-generated imagery. santapanasia.com, mediapermata.com.bn and rumahmigran.com returned HTTP 403 and were not read; huntersfood.com linut could not be fetched.",
+  "verification": {
+    "state": "pass",
+    "checkedAt": "2026-12-01T14:16:26.643Z",
+    "winner": {
+      "state": "pass",
+      "status": 200,
+      "name": "Ambuyat"
+    },
+    "runnerUp": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    }
+  }
+}

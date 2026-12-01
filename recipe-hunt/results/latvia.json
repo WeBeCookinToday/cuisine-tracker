@@ -1,0 +1,196 @@
+{
+  "id": "latvia",
+  "country": "Latvia",
+  "dish": "Grey Peas with Bacon",
+  "aliases": [
+    "Pelēkie zirņi ar speķi",
+    "Pelēkie zirņi ar speķīti",
+    "Pelēki zirņi ar speķi",
+    "Latvian grey peas and speck"
+  ],
+  "status": "none-found",
+  "winner": {
+    "url": "https://femmeaufoyer2011.blogspot.com/2016/12/pelekie-zirni.html?m=1",
+    "title": "Grey Peas and Bacon (Pelēkie Zirņi ar Speki)",
+    "source": "Femme au foyer (Liene)",
+    "score": 53,
+    "scores": {
+      "authenticity": 22,
+      "precision": 11,
+      "testing": 7,
+      "photos": 2,
+      "efficiency": 8,
+      "access": 3
+    },
+    "evidence": {
+      "authenticity": "US-based author writing a Baltic Christmas series; family serves the dish every New Year's Eve; explains the custom (eat the pot so there are no tears in the new year), Latvian pantry staples and the EU protected designation; plain peas, bacon, onion, salt",
+      "precision": "1 lb grey peas and 1 lb bacon, but '1 onion' unsized and salt to taste; simmer 1.5-2 hours until tender, salt about 10 minutes before the end; no doneness cue for frying bacon and onion; 'small pot' only",
+      "testing": "A repeat family recipe with a pea brand she uses (Zelta Saule); almost no explanation of why steps work",
+      "photos": "Photos of the finished dish, the pot and the empty pot (judged from captions and filenames); no process shots",
+      "efficiency": "Bacon and onion are fried while the peas simmer; no wasted steps",
+      "access": "Says grey peas are hard to find; names Balticshop.com (2-3 week shipping) and seasonal Latvian Christmas markets; no substitute pea"
+    },
+    "why": "Narrowly beat visisvetki.lv on a first-hand Latvian family source and US sourcing advice, though it is less precise and still under the 60 bar."
+  },
+  "runnerUp": {
+    "url": "https://www.visisvetki.lv/pelekie-zirni-ar-speki/",
+    "title": "Pelēkie zirņi ar speķi",
+    "source": "visisvetki.lv (no named author)",
+    "score": 52,
+    "scores": {
+      "authenticity": 20,
+      "precision": 16,
+      "testing": 4,
+      "photos": 2,
+      "efficiency": 8,
+      "access": 2
+    },
+    "evidence": {
+      "authenticity": "Latvian-language traditional version with dried pork cheek, breast or bacon, onion, served with kefir or rūgušpiens; little background",
+      "precision": "500 g peas, 300 g pork, 3 onions (unsized); soak 12-18 h until swollen, skim foam, simmer 40-60 min until soft, fry until bacon lightly browned and onion golden; no pan size; text says equal meat and onion, which conflicts loosely with the list",
+      "testing": "No author, testing claim or reasoning",
+      "photos": "Two images, no process shots confirmed",
+      "efficiency": "Straightforward; pork fried after or during pea cooking",
+      "access": "Latvian only; no substitutes for grey peas or dried pork cheek"
+    },
+    "why": "More precise than the winner but anonymous, with no reasoning or sourcing help."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://femmeaufoyer2011.blogspot.com/2016/12/pelekie-zirni.html?m=1",
+      "source": "Femme au foyer",
+      "score": 53
+    },
+    {
+      "url": "https://www.visisvetki.lv/pelekie-zirni-ar-speki/",
+      "source": "visisvetki.lv",
+      "score": 52
+    },
+    {
+      "url": "https://www.vickery.tv/recipes/latvian-style-grey-peas-with-smoked-bacon-and-sour-cream/",
+      "source": "Vickery TV (Phil Vickery)",
+      "score": 51
+    },
+    {
+      "url": "https://redkarawana.com/savour/pelekie-zirni-latvia/",
+      "source": "Red Karawana",
+      "score": 51
+    },
+    {
+      "url": "https://seemagetsbaked.com/recipe/grey-peas-and-bacon-latvia/",
+      "source": "Seema Pankhania",
+      "score": 50
+    },
+    {
+      "url": "https://latvianmom.com/2017/11/16/grey-peas-with-bacon-onions/",
+      "source": "A Day in the Life of a Latvian Mom (Ilze)",
+      "score": 49
+    },
+    {
+      "url": "https://virtuvediviem.wordpress.com/2018/02/22/pelekie-zirni-ar-speki/",
+      "source": "Virtuve diviem",
+      "score": 48
+    },
+    {
+      "url": "https://www.tasteofshetland.com/explore/recipes/latvian-grey-peas-with-onions-bacon",
+      "source": "Taste of Shetland",
+      "score": 45
+    },
+    {
+      "url": "https://suiti.lv/pelekie-zirni-ar-speka-merci/",
+      "source": "Suiti cultural space",
+      "score": 45
+    },
+    {
+      "url": "https://www.mammamuntetiem.lv/receptes/siltie-edieni/54423/pelekie-zirni-ar-speki",
+      "source": "Mammamuntetiem.lv",
+      "score": 44
+    },
+    {
+      "url": "https://martymadeit.com/2017/09/30/093-latvia-pelekie-zirn%CC%A7i-ar-spek%CC%A7iti/",
+      "source": "Marty Made It (adapted from Netmums, adds pearl barley)",
+      "score": 28
+    },
+    {
+      "url": "https://gardedis.lv/pelekie-zirni/",
+      "source": "Gardēdis (editorial team)",
+      "score": 63,
+      "disqualified": "Judgment call as likely AI content farm: no individual author, single illustration the site says is not a photo from making the recipe, no testing claim. Text itself is detailed"
+    },
+    {
+      "url": "https://latvialinks.com/en/cuisine/peleki-zirni-ar-speki/",
+      "source": "LatviaLinks team",
+      "score": 49,
+      "disqualified": "No individual author and only AI-generated images"
+    },
+    {
+      "url": "https://recipheon.com/en/recipes/main-dishes/pelekie-zirni-ar-speki-latvian-gray-peas-with-bacon",
+      "source": "Recipheon",
+      "score": 55,
+      "disqualified": "Page states content prepared with AI assistance; images AI-generated; no individual author"
+    },
+    {
+      "url": "https://evolutionofflavour.com/recipe/pelkie-ziri-ar-spei-hearty-latvian-grey-pea-stew-with-speck/",
+      "source": "Evolution of Flavour (Marco L'Amour)",
+      "score": 40,
+      "disqualified": "Appears to be generic AI-style content with no process photos or sign of testing"
+    },
+    {
+      "url": "https://www.nationaldish.world/country-national-dish/grey-peas-speck-pelekie-zirni-ar-speki/",
+      "source": "National Dish",
+      "score": 42,
+      "disqualified": "Generic text, no individual author"
+    },
+    {
+      "url": "https://kristinesreceptes.wordpress.com/2014/12/17/pelekie-zirni-ar-speki-2/",
+      "source": "Kristīnes garšīgo ēdienu receptes",
+      "score": 0,
+      "disqualified": "No ingredient amounts"
+    },
+    {
+      "url": "https://3seaseurope.com/the-celebrated-gray-peas-of-latvia/",
+      "source": "3 Seas Europe",
+      "score": 0,
+      "disqualified": "Article without ingredient amounts"
+    },
+    {
+      "url": "https://www.littlesugarsnaps.com/grey-peas-and-bacon/",
+      "source": "Little Sugar Snaps",
+      "score": 0,
+      "disqualified": "Different dish: English West Midlands carlin peas with pearl barley"
+    }
+  ],
+  "searches": [
+    "sites: Grey Peas with Bacon",
+    "sites: pelēkie zirņi",
+    "Latvian grey peas with bacon recipe",
+    "pelēkie zirņi ar speķi recepte",
+    "pelēkie zirņi ar speķi recipe",
+    "Latvian grey peas recipe Christmas \"grey peas\" speck onions kefir Latvian cook blog step by step photos",
+    "Latvian grey peas bacon recipe Latvian Eats OR \"Latvian Kitchen\" pelekie zirni homemade",
+    "\"pelēkie zirņi\" recepte soļi ar bildēm speķis sīpoli kā vārīt",
+    "gray peas with bacon Latvia recipe grandmother step-by-step photos soak boil \"grey peas\" blog Latvian American",
+    "tasty.lv OR cetrasezonas pelēkie zirņi ar speķi recepte šefpavārs padomi bildes",
+    "\"grey peas\" Latvia recipe pressure cooker OR stovetop author Latvian food writer \"pelēkie zirņi\" English step photos",
+    "Saveur OR Food52 Latvian gray peas bacon onions recipe Christmas pelēkie zirņi test kitchen",
+    "196 flavors OR international cuisine Latvian pelēkie zirņi grey peas bacon recipe",
+    "Latvian cooking blog grey peas how to cook with process photos \"Latvian grey peas\" soaking smoked pork my family recipe"
+  ],
+  "notes": "No test-kitchen or well-documented recipe found; nothing eligible reached 60. The only page that would clear 60 is gardedis.lv (63, Latvian-language, weights, doneness cues, explains soaking and late salting), disqualified on a judgment call as likely AI-generated; override if you accept it. For cooking: soak overnight, simmer 60-90 min until soft but whole, salt near the end, top with fried smoked bacon and onion, serve with kefir. True Latvian large grey peas need a Baltic import shop; some pages suggest substitutes (carlin peas on Vickery TV; pigeon peas, black-eyed peas or black chickpeas on seemagetsbaked). provisioning.kazvee.com returned 403; gatavo.com and cepu.lv failed to fetch.",
+  "verification": {
+    "state": "warn",
+    "reason": "page loads but has no Recipe structured data",
+    "checkedAt": "2026-11-30T20:57:10.026Z",
+    "winner": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    },
+    "runnerUp": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    }
+  }
+}

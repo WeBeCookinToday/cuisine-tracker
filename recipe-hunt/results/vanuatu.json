@@ -1,0 +1,189 @@
+{
+  "id": "vanuatu",
+  "country": "Vanuatu",
+  "dish": "Laplap",
+  "aliases": [
+    "Lap lap",
+    "Lap Lap",
+    "Laplap (Bislama)"
+  ],
+  "status": "found",
+  "winner": {
+    "url": "https://pimentoiseau.fr/2013/02/28/lap-lap-le-plat-national-du-vanuatu/",
+    "title": "Lap Lap : le plat national du Vanuatu",
+    "source": "Piment Oiseau (letitia), in French",
+    "score": 62,
+    "scores": {
+      "authenticity": 15,
+      "precision": 14,
+      "testing": 9,
+      "photos": 13,
+      "efficiency": 7,
+      "access": 4
+    },
+    "evidence": {
+      "authenticity": "Grated cassava, sweet potato and ripe plantain with coconut milk, chicken and greens, wrapped in banana leaf and baked; names the earth oven under hot stones as the tradition. Adapted from Pia (La Cocinera Loca), who had it from a friend from Vanuatu. Chicken marinade with soy sauce, fish sauce and sugar is not traditional; no first-hand Vanuatu link.",
+      "precision": "Grams for cassava and sweet potato (bought and peeled weights), 40 cl coconut milk, 2 tsp salt, spoon measures for the marinade, 2 chicken leg quarters; vague 'large handful' spinach; oven 240 C and 2 h 30; baking sheet with no size; no doneness cue and no chicken temperature.",
+      "testing": "Cooked at a Pacific cooking workshop; explains softening the leaves (releases oil, non-stick, flavor), foil to stop leaves burning, thighs versus drier breast, do not taste raw tubers. A reader comment reports making it successfully.",
+      "photos": "About 7 process photos covering marinade, grating, seasoning, leaf prep, filling layers and wrapping, plus the finished dish (counted via WebFetch).",
+      "efficiency": "Straight sequence; marinade at least 1 hour; suggests frozen grated roots to save time; long 2 h 30 bake is inherent to the dish.",
+      "access": "Cassava, plantain and banana leaves from Asian, African or Latin grocers; taro or yam allowed in place of cassava or sweet potato; parchment in place of banana leaves; pork belly, fish or shrimp in place of chicken."
+    },
+    "why": "Edges the runner-up it was adapted from on Precision (home-size 4 to 6 portions with peeled weights and measured salt and coconut milk) and shows more process photos."
+  },
+  "runnerUp": {
+    "url": "https://cocineraloca.fr/2013/02/25/lap-lap-du-vanuatu-version-urbaine/",
+    "title": "Lap Lap du Vanuatu, version urbaine",
+    "source": "La Cocinera Loca (Pia), in French",
+    "score": 61,
+    "scores": {
+      "authenticity": 17,
+      "precision": 12,
+      "testing": 10,
+      "photos": 11,
+      "efficiency": 7,
+      "access": 4
+    },
+    "evidence": {
+      "authenticity": "Recipe told to the author by a friend from Vanuatu; cassava and sweet potato, pork, sweet potato leaves, banana leaves; explains the lava-stone earth oven. Author says she has never been to Vanuatu; soy and sugar marinade.",
+      "precision": "2 kg grated cassava, 500 g sweet potato, 1.5 kg pork, 1 L coconut milk (about 800 ml used), 240 C, 2 h 30 to 3 h by thickness; vague 'a bowlful' of leaves and 'a large knob' of ginger; unmeasured salt; only cue is 'thick paste'.",
+      "testing": "Cooked for about 20 people in a home electric oven; explains extra salting, induction-hob leaf softening, reheating, and that potato leaves are toxic.",
+      "photos": "5 process photos in the recipe (vegetable, meat, leaf and plantain layers, closing) plus the cooked dish.",
+      "efficiency": "Overnight marinade, otherwise direct.",
+      "access": "Frozen and canned items from Asian grocers; yam, taro or sweet potato for cassava; chicken for pork; spinach for sweet potato leaves."
+    },
+    "why": "Closer to the Vanuatu source, but sized for 15 to 20 with looser measures."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://pimentoiseau.fr/2013/02/28/lap-lap-le-plat-national-du-vanuatu/",
+      "source": "Piment Oiseau",
+      "score": 62
+    },
+    {
+      "url": "https://cocineraloca.fr/2013/02/25/lap-lap-du-vanuatu-version-urbaine/",
+      "source": "La Cocinera Loca",
+      "score": 61
+    },
+    {
+      "url": "https://www.rpcvmadison.org/All%20Cultural%20Resources/2015/recipes/vanuatu-2015-recipes",
+      "source": "RPCV Madison reprint of Robert Oliver, Me'a Kai (chicken lap lap)",
+      "score": 52
+    },
+    {
+      "url": "https://www.cuisine.co.nz/recipe/pork-laplap/",
+      "source": "Cuisine magazine NZ (Ginny Grant), pork laplap on a kettle barbecue",
+      "score": 51
+    },
+    {
+      "url": "http://worldofraffi.blogspot.com/2017/08/day-191-vanuatu-and-laplap.html",
+      "source": "Raffi's World (adaptation of the Me'a Kai recipe)",
+      "score": 47
+    },
+    {
+      "url": "https://martymadeit.com/2024/06/07/191-vanuatu-lap-lap/",
+      "source": "Marty Made It (adaptation of the Me'a Kai recipe)",
+      "score": 43
+    },
+    {
+      "url": "https://www.tastesfromtheroad.com/post/lap-lap-from-vanuatu",
+      "source": "Tastes from the Road (Ben Pierce Jones)",
+      "score": 38
+    },
+    {
+      "url": "https://www.heartfoundation.org.nz/wellbeing/healthy-recipes/curried-pork-lap-lap",
+      "source": "Heart Foundation New Zealand (curried pork parcels, loosely based on the dish)",
+      "score": 33
+    },
+    {
+      "url": "https://evolutionofflavour.com/recipe/laplap-traditional-vanuatu-laplap-delight/",
+      "source": "Evolution of Flavour (Marco L'Amour)",
+      "score": 33
+    },
+    {
+      "url": "https://sekaigohan.com/en/recipes/oceania/vanuatu/laplap",
+      "source": "Sekai Gohan",
+      "score": 0,
+      "disqualified": "Appears machine-generated: no named author, no hands-on testing described, editorial policy allows generated images. Very detailed on its face, so do not be swayed by the precision."
+    },
+    {
+      "url": "https://pacificislandrecipe.com/laplap/",
+      "source": "Pacific Island Recipe",
+      "score": 0,
+      "disqualified": "Generic content with no individual author or sign of testing"
+    },
+    {
+      "url": "https://foodieatlas.com/vanuatu/lap-lap/",
+      "source": "FoodieAtlas",
+      "score": 0,
+      "disqualified": "Generic content with no individual author or sign of testing"
+    },
+    {
+      "url": "https://www.recettes.nc/recette/laplap-le-plat-national-du-vanuatu/",
+      "source": "Recettes NC (Thierry Esposito)",
+      "score": 0,
+      "disqualified": "Same ingredient list and method as the Piment Oiseau recipe, without step photos; treated as a copy"
+    },
+    {
+      "url": "http://purplefrangipani.blogspot.com/2009/02/how-to-make-laplap.html",
+      "source": "Purple Frangipani (Erin, raised in Vanuatu)",
+      "score": 0,
+      "disqualified": "No ingredient amounts"
+    },
+    {
+      "url": "https://peacecorpsinparadise.wordpress.com/2019/05/19/the-national-dish-of-vanuatu-making-laplap/",
+      "source": "Peace Corps In Paradise (volunteer on Emae)",
+      "score": 0,
+      "disqualified": "No ingredient amounts"
+    },
+    {
+      "url": "https://www.thehowarths.net/galley-slave/food-preparation/235-preparing-laplap",
+      "source": "The Howarths (cook on Tanna)",
+      "score": 0,
+      "disqualified": "No ingredient amounts"
+    },
+    {
+      "url": "https://app.ckbk.com/recipe/isla15259c06s001ss002r001/laplap",
+      "source": "ckbk (Von Diaz, Islas)",
+      "score": 0,
+      "disqualified": "Method is paywalled; no steps readable"
+    },
+    {
+      "url": "https://medium.com/@foodstories/vanuatu-laplap-864d66e7b5c7",
+      "source": "Food Stories on Medium",
+      "score": 0,
+      "disqualified": "Sweet brunch reinterpretation with mango and sugar, not the dish"
+    }
+  ],
+  "searches": [
+    "sites: Laplap",
+    "Laplap recipe Vanuatu",
+    "lap lap Vanuatu national dish recipe grated cassava coconut cream banana leaves oven",
+    "aelan kakae laplap resipi Bislama manioc taro",
+    "how to make laplap Vanuatu step by step photos island chicken coconut milk leaves cook",
+    "\"laplap\" Vanuatu recipe SBS Food OR Saveur OR chef taro coconut cream island cabbage earth oven",
+    "Vanuatu laplap recipe chef Votausi OR \"Lapita Cafe\" OR \"Pacific Island Food Revolution\" laplap manioc recipe",
+    "Robert Oliver Me'a Kai laplap with chicken Vanuatu recipe SBS Food",
+    "recette laplap Vanuatu manioc râpé lait de coco feuilles de bananier four étapes photos",
+    "Von Diaz Islas laplap recipe yams chicken coconut milk banana leaves",
+    "Vanuatu laplap step by step photos village how to make manioc laplap coconut milk blog volunteer recipe oven",
+    "realpasifik \"Make at Home Chicken Lap Lap\""
+  ],
+  "notes": "Marginal pass (62), and the winner is in French with no doneness cues: check that the chicken reaches 165 F and the grated root is fully set, since cassava must be cooked through. Its 240 C (about 465 F) is for a foil-wrapped parcel. Best English option is the Robert Oliver (Me'a Kai) chicken lap lap, but the only readable copy is a photo-less reprint (52); the original realpasifik.com page returned 403. Von Diaz's version in Islas (paywalled on ckbk) may be worth getting as a book. For traditional technique, see the photo-rich Peace Corps post (no amounts). Sources are in 'candidates'. Banana leaves stand in for the Heliconia 'laplap leaf'.",
+  "verification": {
+    "state": "warn",
+    "reason": "page loads but has no Recipe structured data",
+    "checkedAt": "2026-12-01T14:16:44.058Z",
+    "winner": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    },
+    "runnerUp": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    }
+  }
+}

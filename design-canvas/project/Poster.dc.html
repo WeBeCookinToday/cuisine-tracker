@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Market poster</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Archivo+Black&family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&family=Fraunces:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&family=Source+Sans+3:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>body{margin:0}</style>
+</helmet>
+<div style="width: 390px">
+<dc-import name="Main" screen="{{ screen }}" nav="{{ nav }}" hero="{{ hero }}" layout="{{ layout }}" recipe-layout="{{ recipeLayout }}" cta="{{ cta }}" card="{{ card }}" image-shape="{{ imageShape }}" image-tone="{{ imageTone }}" rating="{{ rating }}" primary-btn="{{ primaryBtn }}" secondary-btn="{{ secondaryBtn }}" filter-style="{{ filterStyle }}" theme="{{ theme }}" accent="{{ accent }}" background="{{ background }}" border="{{ border }}" shadow="{{ shadow }}" radius="{{ radius }}" density="{{ density }}" side-pad="{{ sidePad }}" font="{{ font }}" heading-scale="{{ headingScale }}" body-size="{{ bodySize }}" icons="{{ icons }}" flourish="{{ flourish }}" hint-size="390px,2300px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{
+"screen":{"editor":"enum","options":["home","recipe"],"default":"home","section":"Layout"},
+"nav":{"editor":"enum","options":["Large title","Compact bar","Centered","Bottom tabs","Floating pill"],"default":"Bottom tabs","section":"Layout"},
+"hero":{"editor":"enum","options":["Map","Big number","Progress ring","Latest cook","Region bars"],"default":"Big number","section":"Layout"},
+"layout":{"editor":"enum","options":["Grid 2-up","Grid 3-up","Feature + grid","List","Carousel"],"default":"Grid 2-up","section":"Layout"},
+"recipeLayout":{"editor":"enum","options":["Tabs","Stacked"],"default":"Stacked","section":"Layout"},
+"cta":{"editor":"enum","options":["Banner","Card","Pill bar","Quiet link"],"default":"Banner","section":"Layout"},
+"card":{"editor":"enum","options":["Overlay","Caption","Framed print","Ticket"],"default":"Framed print","section":"Cards and images"},
+"imageShape":{"editor":"enum","options":["Landscape","Square","Portrait","Circle","Arch"],"default":"Square","section":"Cards and images"},
+"imageTone":{"editor":"enum","options":["Natural","Muted","Duotone","Flag"],"default":"Natural","section":"Cards and images"},
+"rating":{"editor":"enum","options":["Stars","Dots","Number"],"default":"Dots","section":"Cards and images"},
+"primaryBtn":{"editor":"enum","options":["Solid","Pill","Raised","Ink","Soft"],"default":"Raised","section":"Buttons"},
+"secondaryBtn":{"editor":"enum","options":["Outline","Soft","Elevated","Text link","Dashed"],"default":"Elevated","section":"Buttons"},
+"filterStyle":{"editor":"enum","options":["Segmented","Chips","Underline"],"default":"Chips","section":"Buttons"},
+"theme":{"editor":"enum","options":["Slate","Paper","Midnight","Passport","Citrus","Mono"],"default":"Citrus","section":"Color and surface"},
+"accent":{"editor":"color","options":["#1F4FD8","#C9320E","#17130A","#7A2E9E"],"default":"#1F4FD8","section":"Color and surface"},
+"background":{"editor":"enum","options":["Plain","Dots","Grid","Ruled","Top band","Contour rings"],"default":"Dots","section":"Color and surface"},
+"border":{"editor":"enum","options":["Hairline","None","Bold","Dashed","Double"],"default":"Bold","section":"Color and surface"},
+"shadow":{"editor":"enum","options":["Soft","Flat","Deep","Hard offset"],"default":"Hard offset","section":"Color and surface"},
+"radius":{"editor":"range","min":0,"max":32,"step":1,"unit":"px","default":12,"section":"Shape and space"},
+"density":{"editor":"enum","options":["Compact","Regular","Airy"],"default":"Regular","section":"Shape and space"},
+"sidePad":{"editor":"range","min":10,"max":32,"step":1,"unit":"px","default":16,"section":"Shape and space"},
+"font":{"editor":"enum","options":["Poppins","Fraunces","Space Grotesk","DM Serif","Archivo"],"default":"Archivo","section":"Type"},
+"headingScale":{"editor":"range","min":0.8,"max":1.35,"step":0.05,"default":1,"section":"Type"},
+"bodySize":{"editor":"range","min":13,"max":19,"step":1,"unit":"px","default":15,"section":"Type"},
+"icons":{"editor":"enum","options":["Line","Bold line","Filled","In circles","In squares","None"],"default":"In squares","section":"Details"},
+"flourish":{"editor":"enum","options":["Divider rule","Accent underline","Numbered labels","Flag stripe","Stamp","None"],"default":"Flag stripe","section":"Details"},
+"$preview":{"width":390,"height":2300}
+}'>
+class Component extends DCLogic {
+  renderVals() {
+    const preset = { screen: 'home', nav: 'Bottom tabs', hero: 'Big number', layout: 'Grid 2-up', recipeLayout: 'Stacked', cta: 'Banner', card: 'Framed print', imageShape: 'Square', imageTone: 'Natural', rating: 'Dots', primaryBtn: 'Raised', secondaryBtn: 'Elevated', filterStyle: 'Chips', theme: 'Citrus', accent: '#1F4FD8', background: 'Dots', border: 'Bold', shadow: 'Hard offset', radius: 12, density: 'Regular', sidePad: 16, font: 'Archivo', headingScale: 1, bodySize: 15, icons: 'In squares', flourish: 'Flag stripe' };
+    const out = {};
+    Object.keys(preset).forEach((k) => { out[k] = this.props[k] ?? preset[k]; });
+    return out;
+  }
+}
+</script>
+</body>
+</html>

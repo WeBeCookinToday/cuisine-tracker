@@ -1,0 +1,208 @@
+{
+  "id": "montenegro",
+  "country": "Montenegro",
+  "dish": "Riblja Corba",
+  "aliases": [
+    "Riblja čorba",
+    "Рибља чорба",
+    "Čorba riblja",
+    "Čorba riblja, ulcinjska",
+    "Montenegrin fish soup"
+  ],
+  "status": "none-found",
+  "winner": {
+    "url": "https://grantourismotravels.com/riblja-corba-fish-soup-recipe/",
+    "title": "Riblja Čorba (Fish Soup) Recipe",
+    "source": "Grantourismo Travels (Terence Carter; recipe from chef Rino Janovic, Cesarica restaurant, Kotor)",
+    "score": 55,
+    "scores": {
+      "authenticity": 22,
+      "precision": 9,
+      "testing": 9,
+      "photos": 2,
+      "efficiency": 8,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Credited to a Kotor chef, described as handed down through generations; explains the Bay of Kotor fishermen's origin (small unsold fish); clear broth with rice, no tomato.",
+      "precision": "1 kilo fish, 1 tbsp oil, 1 cup rice; '3 carrots', '1 onions', '1 celery stick' with no sizes; water is 'enough to cover' in a 'large pot'; one time (half an hour) and one loose cue ('when the rice is ready'); salt, parsley and peppercorn timing not given.",
+      "testing": "Restaurant chef's family recipe; explains why mixed fish (fuller flavour), why the onion is seared and why he keeps it clear. No sign of independent testing; 1 rating.",
+      "photos": "No step photos (WebFetch confirmed); only finished-dish images.",
+      "efficiency": "8 short steps, 15 min prep and 45 min cook, no wasted work.",
+      "access": "Mixed fish, risotto-style rice and ordinary vegetables are all in US groceries."
+    },
+    "why": "It is the only English recipe tied to a Montenegrin cook, which outweighs the better step photos of the Croatian Drava version and the better gram weights of Granny Zen."
+  },
+  "runnerUp": {
+    "url": "https://s880ce495405c085f.jimcontent.com/download/version/1609150632/module/5915844618/name/Riblja-corba_Freshwater-Fish-Soup_Recipe.pdf",
+    "title": "Riblja Čorba - Freshwater Fish Soup",
+    "source": "Cooking along the Drava (Vania Zemunić), PDF",
+    "score": 53,
+    "scores": {
+      "authenticity": 15,
+      "precision": 9,
+      "testing": 5,
+      "photos": 13,
+      "efficiency": 8,
+      "access": 3
+    },
+    "evidence": {
+      "authenticity": "Real home version from the Drava region (Croatian, Pannonian style): river fish, paprika, tomato, wine, potatoes, served over fettuccine. Not Montenegrin; no history given.",
+      "precision": "1 kg fish, 250 ml tomato sauce, 1 cup wine, 1 tbsp sweet and 1 tsp hot paprika; no amounts for oil, salt, water or pasta; '2 potatoes'; no pot size; only cue is 'wait for the boil' then 25-30 min.",
+      "testing": "Own-kitchen photos; one reason given (potato layer stops the fish sticking).",
+      "photos": "8 process photos: fish, sauteed onion, cut potatoes, potato layer, tomato added, boiling base, fish added, finished pot.",
+      "efficiency": "Short method; pasta water reused for the soup.",
+      "access": "Carp, tench and sheatfish are hard to find in many US groceries; catfish and perch are listed as options but no explicit substitutions."
+    },
+    "why": "Best process photos found, but it is a different regional style with thin precision."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://grantourismotravels.com/riblja-corba-fish-soup-recipe/",
+      "source": "Grantourismo Travels",
+      "score": 55
+    },
+    {
+      "url": "https://s880ce495405c085f.jimcontent.com/download/version/1609150632/module/5915844618/name/Riblja-corba_Freshwater-Fish-Soup_Recipe.pdf",
+      "source": "Cooking along the Drava (Vania Zemunić)",
+      "score": 53
+    },
+    {
+      "url": "https://www.kuvarancije.com/riblja-corba",
+      "source": "Kuvarancije (Serbian, no named author)",
+      "score": 52
+    },
+    {
+      "url": "https://grannyzen.com/recipe/284-fish-soup-serbian-style-riblja-corba",
+      "source": "Granny Zen Kitchen (user RichardObradovic); reads as possibly machine-written, one dish photo, no history",
+      "score": 52
+    },
+    {
+      "url": "https://www.portalanalitika.me/clanak/309565--corba-riblja-ulcinjska",
+      "source": "Portal Analitika, from the cookbook Ukusi Crne Gore (Montenegrin chefs' association)",
+      "score": 51
+    },
+    {
+      "url": "https://citymagazine.danas.rs/gastro/recepti/riblja-corba-sa-morskom-ribom-recept/",
+      "source": "CityMagazine (light sea-fish version)",
+      "score": 45
+    },
+    {
+      "url": "https://www.recepti.com/kuvar/supe-i-corbe/9972-riblja-corba",
+      "source": "Recepti.com (Dragica Lovcevic)",
+      "score": 45
+    },
+    {
+      "url": "https://www.familycookbookproject.com/recipe/2586768/pavles-riblja-corba.html",
+      "source": "Family Cookbook Project (Circle of Serbian Sisters Cookbook)",
+      "score": 43
+    },
+    {
+      "url": "https://recepti-kuvar.rs/morska-riblja-corba-ana-vuletic/",
+      "source": "Recepti-kuvar (Ana Vuletić)",
+      "score": 43
+    },
+    {
+      "url": "https://www.milinkuvar.com/riblja-corba/",
+      "source": "Milin Kuvar (Milica)",
+      "score": 42
+    },
+    {
+      "url": "https://www.recepti.com/kuvar/riba-i-morski-plodovi/5553-riblja-corba-pastrmka-sarana-oslica",
+      "source": "Recepti.com (Sanja Cvetković)",
+      "score": 39
+    },
+    {
+      "url": "https://www.recepti.com/kuvar/supe-i-corbe/528-riblja-corba",
+      "source": "Recepti.com (no author)",
+      "score": 37
+    },
+    {
+      "url": "https://web.coolinarika.com/recept/najbolja-riblja-corba-177813b2-647c-11eb-bcd2-0242ac1200a7",
+      "source": "Coolinarika (lululockhart)",
+      "score": 36
+    },
+    {
+      "url": "https://theminuette.blogspot.com/2023/05/riblja-corba-od-skarpine-fish-stew-made.html?m=1",
+      "source": "The Minuette blog (title says scorpionfish, ingredients say carp)",
+      "score": 25
+    },
+    {
+      "url": "https://www.coolinarika.com/recept/riblja-corba-2e20c6b6-6384-11eb-ab79-0242ac120016",
+      "source": "Coolinarika (AmraChurak), pangasius with packet mix",
+      "score": 23
+    },
+    {
+      "url": "https://balcancuisine.blogspot.com/2019/12/fish-soup-riblja-corba-recipe.html",
+      "source": "Balcan Cuisine blog",
+      "score": 0,
+      "disqualified": "copy of the Grantourismo recipe"
+    },
+    {
+      "url": "https://balkanrecipes.com/riblja-corba/",
+      "source": "balkanrecipes.com (author 'badmin')",
+      "score": 0,
+      "disqualified": "derivative of the Grantourismo recipe with generic additions; no real author"
+    },
+    {
+      "url": "https://sofra-recepti.com/najbolja-riblja-corba/",
+      "source": "sofra-recepti.com",
+      "score": 0,
+      "disqualified": "copy of the Coolinarika lululockhart recipe"
+    },
+    {
+      "url": "https://www.danas.rs/zivot/riblja-corba-recept/",
+      "source": "Danas",
+      "score": 0,
+      "disqualified": "repost of the Coolinarika lululockhart recipe"
+    },
+    {
+      "url": "https://seesrpska.com/en/preporuke-1/recept-za-savrsenu-riblju-corbu-19-12-2024",
+      "source": "SeeSrpska",
+      "score": 0,
+      "disqualified": "no recipe author; closely reworks the Coolinarika lululockhart recipe"
+    },
+    {
+      "url": "https://www.slurrp.com/recipes/riblja-corba-1634100529",
+      "source": "Slurrp",
+      "score": 0,
+      "disqualified": "aggregator with generic text and duplicated steps"
+    }
+  ],
+  "searches": [
+    "sites: Riblja Corba",
+    "sites: Montenegrin fish soup",
+    "Riblja corba recipe Montenegrin fish soup",
+    "riblja čorba recept crnogorska Skadarsko jezero šaran",
+    "riblja corba recipe",
+    "Montenegrin fish soup recipe Kotor \"fish soup\" Montenegro traditional riblja čorba recept sa pirinčem primorska",
+    "monteonline Montenegrin chef fish soup step by step recipe",
+    "crnogorska riblja čorba recept sastojci 1 kg ribe Boka Kotorska",
+    "Montenegrin fish chorba recipe Lake Skadar carp soup English step by step photos",
+    "riblja čorba recept korak po korak sa slikama morska riba pirinač limun",
+    "crnogorska riblja čorba recept vijesti.me OR kuhinja Crne Gore čorba od morske ribe",
+    "Balkan fish soup riblja čorba recipe English carp paprika grams food blog",
+    "\"fish soup\" Montenegro recipe homemade Montenegrin cook English \"riblja čorba\" Perast OR Budva OR Skadar family recipe",
+    "Cooking along the Drava Vania Zemunić riblja čorba freshwater fish soup",
+    "Serbian fish soup riblja čorba authentic recipe step by step photos English Serbian cook",
+    "domaća riblja čorba od šarana i soma postupak u slikama recept grama šerpa 5 litara"
+  ],
+  "notes": "No candidate reached 60; the test-kitchen sites had nothing. If one is cooked anyway, use the Grantourismo Kotor recipe (clear coastal broth with rice) and judge fish and rice doneness yourself, since it gives almost no cues. The most official Montenegrin text found is the Ulcinj version from the cookbook Ukusi Crne Gore (Portal Analitika, in Montenegrin): gram weights, mashed vegetables, optional fried-flour thickening, but no water amount, times or photos. Serbian and Croatian versions are a different style (river fish, paprika, tomato). monteonline.org has a chef's article whose recipe text did not come through WebFetch; andrestover.com returned 403.",
+  "verification": {
+    "state": "pass",
+    "checkedAt": "2026-12-01T14:16:38.796Z",
+    "winner": {
+      "state": "pass",
+      "status": 200,
+      "name": "Riblja Čorba (Fish Soup) Recipe",
+      "rating": 5,
+      "ratingCount": 1
+    },
+    "runnerUp": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    }
+  }
+}

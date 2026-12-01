@@ -1,0 +1,144 @@
+{
+  "id": "tonga",
+  "country": "Tonga",
+  "dish": "Lu Sipi",
+  "aliases": [
+    "Lū sipi",
+    "Lū",
+    "Lu sipi (lamb or mutton flaps in taro leaves with coconut cream)"
+  ],
+  "status": "none-found",
+  "winner": {
+    "url": "https://sixtocarreon.com/recipes/tongan-lu-sipi/",
+    "title": "Tongan Lu Sipi",
+    "source": "sixtocarreon.com (Sixto Carreon)",
+    "score": 50,
+    "scores": {
+      "authenticity": 13,
+      "precision": 18,
+      "testing": 9,
+      "photos": 1,
+      "efficiency": 7,
+      "access": 2
+    },
+    "evidence": {
+      "authenticity": "Lamb shoulder, onion and coconut milk in taro leaves, wrapped in banana leaf or foil; intro mentions the umu and frames the oven method as an adaptation. Author's bio says he is a Filipino chef based in Singapore, not Tongan; uses thick coconut milk and adds water to the tray; little cultural context.",
+      "precision": "Grams or ml for lamb, onions, salt, pepper and coconut milk; 16 taro leaves (about 800 g); 3 cm lamb pieces; 180C / 160C fan; 125 ml coconut milk per parcel; 'deep roasting tray' with no dimensions; doneness cue (tender lamb, completely soft leaves with no prickly texture) on the check step only.",
+      "testing": "Labeled 'Chef-tested' but no test process described; chef's notes explain fully cooking taro leaves (calcium oxalate), keeping liquid inside the parcel, and shoulder over leg.",
+      "photos": "One dish photo at the top, no credit; no process photos.",
+      "efficiency": "30 min prep and 1 h 45 min cook; straightforward assembly and bake, no wasted steps.",
+      "access": "Fresh taro leaves are the hard item and the structured data gives no substitute for them; foil is offered in place of banana leaves."
+    },
+    "why": "It is the only lu sipi recipe read with weights for nearly everything, an oven temperature, a doneness check and some reasoning, ahead of the Tongan Tribes recipe."
+  },
+  "runnerUp": {
+    "url": "https://tongantribes.com/home/index.php/tongan-foodie/tongan-foodie-explorer-lu-2",
+    "title": "Recipe: Lū",
+    "source": "Tongan Tribes (Richard J Bell)",
+    "score": 43,
+    "scores": {
+      "authenticity": 18,
+      "precision": 12,
+      "testing": 3,
+      "photos": 1,
+      "efficiency": 7,
+      "access": 2
+    },
+    "evidence": {
+      "authenticity": "Tonga-focused site; classic method of crossed taro leaves on foil, a well of meat and onion filled with coconut cream. Generic lu recipe covering beef, lamb, pork or chicken, so lamb is one option.",
+      "precision": "About 500 g meat, 1 litre coconut cream, 10 medium taro leaves, 1 onion with no size; 180C for 2 hours with no doneness cue.",
+      "testing": "No testing notes or reasoning seen.",
+      "photos": "One header photo of the dish; no process photos.",
+      "efficiency": "Short, direct sequence.",
+      "access": "Taro leaves required; no substitute seen."
+    },
+    "why": "More rooted in Tonga than the winner but much thinner on precision and explanation."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://sixtocarreon.com/recipes/tongan-lu-sipi/",
+      "source": "sixtocarreon.com (Sixto Carreon)",
+      "score": 50
+    },
+    {
+      "url": "https://tongantribes.com/home/index.php/tongan-foodie/tongan-foodie-explorer-lu-2",
+      "source": "Tongan Tribes (Richard J Bell)",
+      "score": 43
+    },
+    {
+      "url": "https://peacecorpscooking.wordpress.com/2012/10/15/tonga-lu-sipi/",
+      "source": "Peace Corps Cooking blog",
+      "score": 36
+    },
+    {
+      "url": "https://samoanews.com/node/115835",
+      "source": "RNZ Pacific (Sela Jane Hopgood), republished by Samoa News",
+      "score": 35,
+      "disqualified": "No amounts for lamb, onion or coconut cream (only foil and leaf counts), and no temperature or time seen"
+    },
+    {
+      "url": "https://pacificislandrecipe.com/lu-sipi/",
+      "source": "Pacific Island Recipe",
+      "score": 35,
+      "disqualified": "No author, generic text, hero photo only; looks like a content farm"
+    },
+    {
+      "url": "https://www.heartfoundation.org.nz/wellbeing/healthy-recipes/luu-taro-leaves-parcel",
+      "source": "Heart Foundation New Zealand",
+      "score": 33,
+      "disqualified": "Filled with lean beef or corned beef, not lamb, so it is not lu sipi"
+    },
+    {
+      "url": "https://app.samsungfood.com/recipes/107018caf6e0e0474429b3f0bf769441b16",
+      "source": "Samsung Food user 'em'",
+      "score": 23
+    },
+    {
+      "url": "https://www.countryreports.org/country/Tonga/recipes/1163",
+      "source": "CountryReports",
+      "score": 20,
+      "disqualified": "No ingredient amounts"
+    },
+    {
+      "url": "https://www.thecoconet.tv/coco-cookbook/coco-cooking/fresh-flavas-papiloa-foliakis-lu-sipi/",
+      "source": "The Coconet TV (Papiloa Bloomfield Foliaki)",
+      "score": 20,
+      "disqualified": "Video only; no written ingredients or steps"
+    },
+    {
+      "url": "https://www.polynesia.com/blog/tongan-lupulu-recipe",
+      "source": "Polynesian Cultural Center blog (Mike Foley)",
+      "score": 20,
+      "disqualified": "Corned beef lu pulu, mostly without amounts; defers to a video"
+    }
+  ],
+  "searches": [
+    "sites: Lu Sipi",
+    "Lu Sipi recipe Tongan lamb taro leaves coconut cream",
+    "lu sipi recipe",
+    "Tongan lu sipi traditional umu recipe lu talo sipi spinach substitute",
+    "\"lū sipi\" Tongan recipe lamb flaps lū leaves niu cream oven foil parcels",
+    "Tongan lu recipe step by step photos Tongan cook lamb lu at home taro leaves oven blog",
+    "lu sipi RNZ OR Pacific recipe mutton flaps taro leaves Tongan chef Robert Oliver lu",
+    "\"lu sipi\" Heart Foundation OR \"Pacific Island Food Revolution\" OR Coconet recipe ingredients mutton flaps coconut cream cups",
+    "founga ngaohi lu sipi me'akai faka-Tonga",
+    "RNZ \"Lu are 'parcels of goodness'\" Sela Jane Hopgood lu sipi",
+    "Tongan lamb palusami recipe \"lu sipi\" Pacific cook mutton flaps spinach silverbeet oven grams"
+  ],
+  "notes": "No recipe reached 60. The test-kitchen search returned nothing, and none of the pages read showed confirmed process photos. The best candidate (50) is by a non-Tongan author on a broad multi-cuisine site, is dated August 2026, has one uncredited photo and a 'Chef-tested' label with no described process, so treat it with some caution. It gives no taro-leaf substitute in its ingredient data; the Peace Corps blog suggests large spinach leaves, and collard greens or spinach are named by the Polynesian Cultural Center post. Taro leaves must be cooked until completely soft. If cooking from the Tongan sources, the Coconet TV video by Papiloa Foliaki and the RNZ family account are the most culturally grounded references. fondflame.com and culinaryexplorer.app returned HTTP 403 and takrecipe.com failed to load.",
+  "verification": {
+    "state": "pass",
+    "checkedAt": "2026-12-01T16:47:10.833Z",
+    "winner": {
+      "state": "pass",
+      "status": 200,
+      "name": "Tongan Lu Sipi"
+    },
+    "runnerUp": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    }
+  }
+}

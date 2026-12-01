@@ -1,0 +1,207 @@
+{
+  "id": "antigua-barbuda",
+  "country": "Antigua and Barbuda",
+  "dish": "Ducana and Saltfish",
+  "aliases": [
+    "Ducuna",
+    "Dukuna",
+    "Duncana",
+    "Duckanoo",
+    "Saltfish, Ducana and Chop-Up"
+  ],
+  "status": "none-found",
+  "winner": {
+    "url": "https://chefsnotes.com/ducana-antiguan-sweet-potato-dumplings/",
+    "title": "Ducana (Antiguan Sweet Potato Dumplings)",
+    "source": "Chef's Notes (Chef Ben Kelly)",
+    "score": 57,
+    "scores": {
+      "authenticity": 15,
+      "precision": 17,
+      "testing": 11,
+      "photos": 1,
+      "efficiency": 8,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Raw grated sweet potato and coconut bound with flour, tied in banana leaf and boiled, served with saltfish. Author is described as a Canadian Red Seal chef, not from the cuisine; little regional context.",
+      "precision": "Cups and spoons only, no weights; 'about 2 medium' sweet potatoes; leaf rectangles 8 x 10 in; 2/3 cup per parcel; squeeze-in-fist dough cue and glossy-pliable leaf cue; 35-45 min boil with soft vs firm described but no true doneness test; no pot size.",
+      "testing": "Explains why: fine grating avoids a stringy loose dumpling, overfilled parcels cook unevenly, hard boiling bursts parcels, raw starch gives the chew, flour judged by feel. Testing claim is anecdotal; no ratings.",
+      "photos": "Finished-dish shots only; no process photos.",
+      "efficiency": "30 min prep and 35-45 min boil; no wasted steps.",
+      "access": "Frozen unsweetened coconut allowed; heavy-duty foil given as a banana-leaf substitute."
+    },
+    "why": "It edges the Olive and Tara's versions (56 each) on explanation of technique while keeping the traditional boiled sweet potato and coconut method, though it still falls short of 60."
+  },
+  "runnerUp": {
+    "url": "https://www.olivemagazine.com/recipes/vegetarian/antiguan-ducana/",
+    "title": "Antiguan ducana",
+    "source": "olive magazine (Keshia Sakarah)",
+    "score": 56,
+    "scores": {
+      "authenticity": 17,
+      "precision": 18,
+      "testing": 8,
+      "photos": 1,
+      "efficiency": 8,
+      "access": 4
+    },
+    "evidence": {
+      "authenticity": "Author is a London chef with Caribbean heritage; notes roots in Ghanaian dokono and pairs it with stewed saltfish and antruba. Version leans on cornmeal and evaporated milk, allows pumpkin, and steams instead of boiling.",
+      "precision": "Grams or ml for flour, cornmeal, sugar, pumpkin/sweet potato, coconut, milk, raisins; leaf pieces 30 x 20 cm; cue 'opaque and slightly firm' after 30-40 min; 'a few spoonfuls' per parcel; salt appears only in the method.",
+      "testing": "Magazine recipe; no testing note or reasoning on the page.",
+      "photos": "Hero shot only (confirmed with WebFetch).",
+      "efficiency": "About 1 hour total, with chilling while leaves are readied.",
+      "access": "Banana leaves with no substitute named; everything else is common."
+    },
+    "why": "Most credible author and good metric amounts, but it is a cornmeal-heavy steamed variant with no process photos or reasoning."
+  },
+  "companions": [
+    {
+      "part": "saltfish",
+      "url": "https://caribbeanpot.com/not-grandmas-stewed-saltfish-stewed-salted-cod/",
+      "title": "Not Grandma's Stewed Saltfish (stewed salted cod)",
+      "source": "CaribbeanPot (Chris De La Rosa)",
+      "score": 64,
+      "why": "Established Caribbean cook with process photos and some reasoning; it is a Trinidadian-leaning version, so leave out the olives and capers for something closer to Antiguan saltfish.",
+      "check": "warn"
+    }
+  ],
+  "candidates": [
+    {
+      "url": "https://chefsnotes.com/ducana-antiguan-sweet-potato-dumplings/",
+      "source": "Chef's Notes (Ben Kelly)",
+      "score": 57
+    },
+    {
+      "url": "https://www.olivemagazine.com/recipes/vegetarian/antiguan-ducana/",
+      "source": "olive magazine (Keshia Sakarah)",
+      "score": 56
+    },
+    {
+      "url": "https://tarasmulticulturaltable.com/ducana-antiguan-sweet-potato-dumpling/",
+      "source": "Tara's Multicultural Table",
+      "score": 56
+    },
+    {
+      "url": "https://sixtocarreon.com/recipes/ducana-with-saltfish-recipe/",
+      "source": "Sixto Carreon (ducana and saltfish in one, all in grams)",
+      "score": 55
+    },
+    {
+      "url": "https://tastetherecipes.blogspot.com/2021/03/culinary-tour-of-world-episode-6.html",
+      "source": "Recipes for all Occasions (blog)",
+      "score": 48
+    },
+    {
+      "url": "https://foreignfork.com/duncana-antiguan-sweet-potato-dumplings-ginormous-banana-leaves/",
+      "source": "The Foreign Fork",
+      "score": 47
+    },
+    {
+      "url": "https://melindastrauss.com/2011/04/10/antiguan-ducana-and-salt-fish/",
+      "source": "Melinda Strauss (ducana and home-salted mackerel)",
+      "score": 46
+    },
+    {
+      "url": "https://caribvue.wordpress.com/2011/04/22/good-friday-recipe-ducana-saltfish/",
+      "source": "CaribVue (credited to Cordy's Corner; ducana and saltfish)",
+      "score": 45
+    },
+    {
+      "url": "https://cooktheworldwithsavannah.blogspot.com/2020/04/antigua-salt-fish.html",
+      "source": "Cook The World with Savannah (saltfish only)",
+      "score": 44
+    },
+    {
+      "url": "https://wanderlustandlipstick.com/blogs/foodfreeway/2010/10/20/recipe-of-the-week-ducuna-from-antigua-and-barbuda/",
+      "source": "Food Freeway (no coconut)",
+      "score": 42
+    },
+    {
+      "url": "https://kwanzaaculinarians.com/2011/12/27/ujima-terri-shares-fungee-cod-fish-chop-up/",
+      "source": "Kwanzaa Culinarians (saltfish only)",
+      "score": 38
+    },
+    {
+      "url": "https://www.196flavors.com/fungie-saltfish-buljolde/",
+      "source": "196 flavors (fungie and saltfish only)",
+      "score": 37
+    },
+    {
+      "url": "https://dinnerbydennis.com/ducana/",
+      "source": "Dinner By Dennis (adds banana, nuts, 1 tbsp salt)",
+      "score": 36
+    },
+    {
+      "url": "https://www.newsamericasnow.com/caribbean-recipes-antigua-ducana/",
+      "source": "News Americas Now (no cook time or liquid amount)",
+      "score": 31
+    },
+    {
+      "url": "https://caribbeanpot.com/not-grandmas-stewed-saltfish-stewed-salted-cod/",
+      "source": "CaribbeanPot (saltfish companion)",
+      "score": 64
+    },
+    {
+      "url": "https://foodwithgeorge.theclubb.co/recipe/ducana",
+      "source": "Food with George",
+      "score": 0,
+      "disqualified": "paywalled; ingredients only, no method"
+    },
+    {
+      "url": "https://funtimesmagazine.com/recipes/antigua-and-barbuda-ducana/",
+      "source": "FunTimes Magazine",
+      "score": 0,
+      "disqualified": "generic text with no individual author; treated as content-farm material (adds baking powder)"
+    },
+    {
+      "url": "https://funtimesmagazine.com/recipes/antigua-and-barbuda-saltfish/",
+      "source": "FunTimes Magazine (saltfish)",
+      "score": 0,
+      "disqualified": "generic text with no individual author; treated as content-farm material"
+    },
+    {
+      "url": "https://eatyourworld.com/blog/recipe-from-afar-ducana-antigua-and-barbuda/",
+      "source": "Eat Your World",
+      "score": 0,
+      "disqualified": "reprint of The Foreign Fork recipe"
+    },
+    {
+      "url": "https://aroundworldfood.blogspot.com/2018/12/antigua-and-barbuda.html",
+      "source": "Food From Around the World (blog)",
+      "score": 0,
+      "disqualified": "ducana is a copy of the Tara's Multicultural Table recipe"
+    }
+  ],
+  "searches": [
+    "sites: Ducana and Saltfish",
+    "sites: ducana",
+    "ducana and saltfish recipe Antigua",
+    "Antiguan ducuna sweet potato dumpling banana leaf recipe",
+    "dukuna recipe saltfish chop up Antigua and Barbuda traditional",
+    "Antigua saltfish recipe sauteed salt cod tomato onion sweet pepper Antiguan style to serve with ducana",
+    "\"ducana\" recipe Antiguan cook grandmother saltfish chop up step by step photos",
+    "ducana recipe 196 flavors OR \"global table adventure\" OR \"international cuisine\" Antigua Barbuda ducana",
+    "Antiguan saltfish and ducana recipe Caribbean food blogger born in Antigua",
+    "Antiguan stewed saltfish recipe salt cod tomato sweet pepper onion Antigua breakfast",
+    "196flavors ducana Antigua sweet potato coconut dumpling recipe",
+    "ducuna recipe St Kitts Antigua Good Friday sweet potato coconut dumplings salt fish",
+    "Cook the World with Savannah \"Antigua: Ducana\" blogspot"
+  ],
+  "notes": "No ducana recipe reached 60: none combines process photos, weights, doneness cues and an Antiguan author. If one is cooked anyway: Chef's Notes for technique (its images are all finished shots and provenance is hard to verify), or Sixto Carreon for a single page covering ducana and saltfish in grams (adds ginger, 55-60 min boil, one photo). Melinda Strauss has about 15 process photos but uses 2 cups sugar to 2 cups sweet potato and home-salted mackerel. Several Antiguans-in-comments say ducana differs from the local 'sweet potato dumpling'. Video recipes exist (e.g. Our Antiguan Kitchen) but are disqualified. immigranttravels.com, boondockingrecipes.com, passportcaribbean.com, guide-cuisine.ch and food52 pages did not load and were not scored.",
+  "verification": {
+    "state": "pass",
+    "checkedAt": "2026-12-01T16:46:50.255Z",
+    "winner": {
+      "state": "pass",
+      "status": 200,
+      "name": "Ducana (Antiguan Sweet Potato Dumplings)"
+    },
+    "runnerUp": {
+      "state": "pass",
+      "status": 200,
+      "name": "Antiguan ducana"
+    }
+  }
+}

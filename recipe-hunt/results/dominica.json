@@ -1,0 +1,146 @@
+{
+  "id": "dominica",
+  "country": "Dominica",
+  "dish": "Bouyon",
+  "aliases": [
+    "Bouillon",
+    "Dominican bouillon",
+    "dumbway, pois and gel coshion (Kweyol name used for the red bean, dumpling and salted pork soup)"
+  ],
+  "status": "none-found",
+  "winner": {
+    "url": "https://anotherrumpunch.com/pig-tail-bouillon/",
+    "title": "Pig Tail Bouillon",
+    "source": "Another Rum Punch (Cindia Jn Baptiste in structured data); Saint Lucian version",
+    "score": 55,
+    "scores": {
+      "authenticity": 17,
+      "precision": 10,
+      "testing": 7,
+      "photos": 13,
+      "efficiency": 5,
+      "access": 3
+    },
+    "evidence": {
+      "authenticity": "Saint Lucian regional variant, not Dominican; Dominica is not mentioned. Pink beans, salted pig tail, coconut milk, yam, plantain, pumpkin and flour dumplings. Site bio found by WebFetch is for an expatriate living in Saint Lucia; brief context only.",
+      "precision": "Weights or volumes for beans, coconut milk, yam, pumpkin and flour; '1 large plantain', '1 large onion'. Pig tail listed as 1.5 oz (likely an error for 8 servings); no water quantity for the broth (the 250 ml appears to be for dumplings); beans cooked only 'until tender'; dumplings 10-15 minutes; no pot size.",
+      "testing": "Short tips: soak or boil salted pig tail to control salt, keep dumplings small so they cook evenly, adjust liquid for thickness. No test process described; no ratings or comments.",
+      "photos": "WebFetch reports 12 process photos with step labels (beans, chopping, coconut milk, pig tail, green seasoning, dumplings, adding vegetables, simmering).",
+      "efficiency": "Stated 90 minutes total. Includes making fresh coconut milk from a whole coconut for 1/3 cup; step order is muddled (carrots added after the dumplings).",
+      "access": "Salted pig tail, seasoning peppers and green seasoning need a Caribbean or specialty grocer; no clear substitutes given."
+    },
+    "why": "Best of a weak field: far more process photos than any other candidate and a fuller traditional ingredient list than the runner-up's quick method."
+  },
+  "runnerUp": {
+    "url": "https://www.beryl.nyc/index.php/2023/10/19/pigtail-bouillon/",
+    "title": "Pigtail Bouillon",
+    "source": "Beryl Shereshewsky (submitted by Stephi, who grew up in St. Lucia)",
+    "score": 50,
+    "scores": {
+      "authenticity": 20,
+      "precision": 9,
+      "testing": 2,
+      "photos": 11,
+      "efficiency": 3,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Saint Lucian family dish (grandmother's staple, cooked in clay pots); uses uncured pigtails and a commercial seasoning blend. Dominica not mentioned.",
+      "precision": "2 lb pigtails, 1 lb red beans, 14-16 cups water, '2 medium' tannia and plantains; yam appears in step 2 but not in ingredients; typo '2 2 medium'; only cue is 'until tender'; no pot size.",
+      "testing": "No reasoning given; stated boil times (10 + 15 + 5 minutes) look far too short for raw pigtails and soaked dried beans.",
+      "photos": "5 step images in structured data, one per step.",
+      "efficiency": "Very short method with badly understated cooking time.",
+      "access": "Pigtails need a butcher; yucca, parsnip or sweet potato given as substitutes for tannia."
+    },
+    "why": "Strong first-hand provenance and step photos, but the timing and ingredient errors make it unreliable."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://anotherrumpunch.com/pig-tail-bouillon/",
+      "source": "Another Rum Punch (Saint Lucian)",
+      "score": 55
+    },
+    {
+      "url": "https://www.beryl.nyc/index.php/2023/10/19/pigtail-bouillon/",
+      "source": "Beryl Shereshewsky (Saint Lucian)",
+      "score": 50
+    },
+    {
+      "url": "http://archive.boston.com/lifestyle/food/articles/2010/07/07/st_lucian_bouyon_recipe/",
+      "source": "The Boston Globe, Patricia Borns adapted from Dale Harris (Saint Lucian; lentils, ham hock or pork shoulder; no dumpling recipe; one photo)",
+      "score": 49
+    },
+    {
+      "url": "https://dominicagourmet.com/dominican-red-beans-soup/",
+      "source": "Dominica Gourmet (Mayma), the only Dominica-sourced recipe close to the dish; not called bouyon on the page; steps never say when to return the meat; no process photos",
+      "score": 39
+    },
+    {
+      "url": "https://otmslu.wixsite.com/onthemenu/bouyon",
+      "source": "On The Menu - St. Lucia (no author, no dumpling quantity, no dish photos)",
+      "score": 34
+    },
+    {
+      "url": "https://dominicagourmet.com/traditional-dominican-callaloo-soup/",
+      "source": "Dominica Gourmet",
+      "score": 0,
+      "disqualified": "Different dish (callaloo soup)"
+    },
+    {
+      "url": "https://dominicagourmet.com/dominica-fish-coubouillon/",
+      "source": "Dominica Gourmet",
+      "score": 0,
+      "disqualified": "Different dish (fish coubouillon)"
+    },
+    {
+      "url": "https://dominicagourmet.com/dumplings-peas-and-pig-tail-soup/",
+      "source": "Dominica Gourmet",
+      "score": 0,
+      "disqualified": "No ingredient amounts; refers back to the red beans soup post"
+    },
+    {
+      "url": "https://hellskitchen.206.189.43.227.sslip.io/dish/4108",
+      "source": "Unnamed site on a bare-IP hostname",
+      "score": 0,
+      "disqualified": "Appears AI-generated: no author, templated text, steps use ingredients missing from the list, no flour amount"
+    }
+  ],
+  "searches": [
+    "sites: Bouyon",
+    "Dominica bouyon soup recipe",
+    "Dominican bouyon (Waitukubuli) recipe provisions dumplings smoked meat",
+    "bouyon recipe Dominica chicken ground provisions figs dasheen",
+    "\"Dominican bouyon\" soup recipe Nature Island pig tail dasheen dumplings",
+    "Dominica \"bouyon\" recipe Creole one pot Saturday soup Waitukubuli cook ingredients cups",
+    "Dominica national food bouillon recipe saltfish smoked meat provisions \"from Dominica\"",
+    "sites: Dominica bouillon soup",
+    "Dominica \"bouillon\" soup recipe Caribbean island Dominica \"chicken bouillon\" provisions dumplings blog Dominican cook",
+    "Global Table Adventure OR 196 flavors Dominica soup recipe bouyon broth dumplings",
+    "dom767 bouillon recipe Dominica pig snout chicken back bouyon how to cook",
+    "avirtualdominica recipes soup bouillon Dominica",
+    "bouillon recette Dominique bouyon creole \"la Dominique\" soupe pays dombres viande salee",
+    "\"bouyon\" OR \"bouillon\" recipe \"Dominica\" youtube blog \"Dominica style\" pigtail beans dumplings figs coconut",
+    "Dominica Gourmet bouillon soup recipe (dominicagourmet.com only)",
+    "Dominica broth \"braff\" recipe fish provisions dumplings Dominica Gourmet",
+    "Dominica chicken broth soup recipe Dominican Creole \"Nature Isle\" dumplings dasheen tannia one pot",
+    "\"Dominica\" \"bouillon\" \"pig tail\" \"red beans\" dumplings Dominican recipe Creole Day cooking",
+    "St Lucian bouillon recipe pigtail lentils dumplings step by step photos Lucian cook",
+    "Dominican chef bouyon soup Dominica recipe smoked chicken lentils pumpkin dumplings \"from Dominica\" family recipe"
+  ],
+  "notes": "No tested recipe labelled as Dominican bouyon/bouillon turned up. The closest Dominica-sourced option is Dominica Gourmet's red beans, smoked pork, plantain and dumpling soup (score 39). The better-scoring candidates are Saint Lucian bouillon, a close regional variant. If cooking the 55-point pick, treat '1.5 oz pig tail' as a likely typo and add broth water by judgment. Pages at makamboo.com (404), one758.com (fetch failed) and allrestaurants.eu (403) did not load and were not scored. Haitian bouyon results were not used.",
+  "verification": {
+    "state": "pass",
+    "checkedAt": "2026-12-01T16:46:51.141Z",
+    "winner": {
+      "state": "pass",
+      "status": 200,
+      "name": "Pig Tail Bouillon"
+    },
+    "runnerUp": {
+      "state": "pass",
+      "status": 200,
+      "name": "Pigtail Bouillon"
+    }
+  }
+}

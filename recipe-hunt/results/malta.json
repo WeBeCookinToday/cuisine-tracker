@@ -1,0 +1,180 @@
+{
+  "id": "malta",
+  "country": "Malta",
+  "dish": "Stuffat tal-Fenek",
+  "aliases": [
+    "Stuffat tal-fenek",
+    "Maltese rabbit stew",
+    "Maltese braised rabbit",
+    "Fenek",
+    "Fenkata (the rabbit feast it is served at)"
+  ],
+  "status": "found",
+  "winner": {
+    "url": "https://foreignfork.com/rabbit-stew/",
+    "title": "Rabbit Stew (Stuffat tal-Fenek)",
+    "source": "The Foreign Fork (Alexandria Drzazgowski)",
+    "score": 62,
+    "scores": {
+      "authenticity": 15,
+      "precision": 15,
+      "testing": 7,
+      "photos": 13,
+      "efficiency": 9,
+      "access": 3
+    },
+    "evidence": {
+      "authenticity": "Red wine, tomato, garlic and bay braise with context on the national dish, the Knights of St John hunting limits, serving the sauce on spaghetti first, and cooking the offal. Author is not Maltese (cooks one meal per country). No marinade, which most Maltese versions use; adds carrots and thyme.",
+      "precision": "14 ingredients; 2 lb bone-in rabbit and a 400 g can by weight, the rest in cups and spoons; '1 onion', '2 large carrots', '2 russet potatoes' are not weighed. Cues: browned on all sides, onions soften, fall-off-the-bone tender, thickened. No temperatures, no pot size.",
+      "testing": "A few reasons and tips: brown for flavor, use real dry red wine not cooking wine, add water for a saucier stew or prop the lid to thicken, about 1 to 1.5 hours for tender meat. No stated test process.",
+      "photos": "WebFetch reported six process photos, one per step (browning, softening vegetables, rabbit back with herbs, liquids and potatoes in, simmering, peas), judged from alt text.",
+      "efficiency": "One pot, 20 min prep and 80 min cook, no wasted steps.",
+      "access": "All supermarket items apart from rabbit; advises buying from a butcher and having it cut, but gives no rabbit substitute."
+    },
+    "why": "It edged the runner-up (62 vs 61) on its photo for every step and simple one-pot method, although the runner-up is more precise and closer to a Maltese family source."
+  },
+  "runnerUp": {
+    "url": "https://www.sbs.com.au/food/recipe/nannu-delias-braised-rabbit/3d8q1w3go",
+    "title": "Nannu Delia's braised rabbit",
+    "source": "SBS Food (Shane Delia)",
+    "score": 61,
+    "scores": {
+      "authenticity": 18,
+      "precision": 20,
+      "testing": 9,
+      "photos": 2,
+      "efficiency": 8,
+      "access": 4
+    },
+    "evidence": {
+      "authenticity": "Maltese-Australian chef's family recipe from the series Shane Delia's Malta: overnight red wine marinade, flour and sear, spaghetti and parmesan serving. Spicing (star anise, cinnamon, saffron, ginger, cumin, smoked paprika, curry powder) is richer than most home versions.",
+      "precision": "Grams or ml for most items (200 g onion, 800 g tomatoes, 500 g potatoes, 10 g salt), oven 180C, cues such as a bit of colour, fragrant, paste starts to caramelise, potatoes cooked. Rabbit is '1 whole large rabbit' with no weight; pan is 'large enough', no size.",
+      "testing": "Published by SBS Food; little reasoning beyond resting so peas stay crisp and not colouring the onions. No stated test process.",
+      "photos": "One finished-dish photo only.",
+      "efficiency": "Potatoes cook on top of the rabbit in one pot; 20 min prep and 2 h cook, plus marinade.",
+      "access": "Wild basil has a substitute; saffron and rabbit are the only less common items, rabbit with no substitute."
+    },
+    "why": "Best precision among the family-rooted versions, but only a hero photo."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://foreignfork.com/rabbit-stew/",
+      "source": "The Foreign Fork",
+      "score": 62
+    },
+    {
+      "url": "https://www.sbs.com.au/food/recipe/nannu-delias-braised-rabbit/3d8q1w3go",
+      "source": "SBS Food (Shane Delia)",
+      "score": 61
+    },
+    {
+      "url": "https://theredbistro.com/2014/03/23/rabbit-stew-maltese-style-stuffat-tal-fenek/",
+      "source": "The Red Bistro (Liz Ayling)",
+      "score": 61
+    },
+    {
+      "url": "https://toneandtaste.com/recipe/fenek/",
+      "source": "Tone & Taste (Reiss Greenhalgh)",
+      "score": 56
+    },
+    {
+      "url": "https://www.foodandwine.com/recipes/stuffat-tal-fenek-maltese-braised-rabbit",
+      "source": "Food & Wine (Matthew Hamilton)",
+      "score": 55
+    },
+    {
+      "url": "https://cheat.mt/recipes/rabbit-stew",
+      "source": "Ch.eat (cheat.mt)",
+      "score": 54
+    },
+    {
+      "url": "https://www.sbs.com.au/food/recipe/maltese-rabbit-stew-stuffat-tal-fenek/pt9ul9r5q",
+      "source": "SBS Food (Shane Delia)",
+      "score": 53
+    },
+    {
+      "url": "http://gastronomicalcapers.blogspot.com/2017/08/stuffat-tal-fenek-maltese-rabbit-stew.html",
+      "source": "Gastronomical Capers (Ana), Instant Pot",
+      "score": 49
+    },
+    {
+      "url": "https://www.broadsheet.com.au/national/food-and-drink/article/recipe-shane-delias-authentic-maltese-rabbit-stew",
+      "source": "Broadsheet (Shane Delia)",
+      "score": 48
+    },
+    {
+      "url": "https://www.willflyforfood.net/malta-what-you-need-to-know-about-fenkata-the-traditional-maltese-dish-recipe/",
+      "source": "Will Fly for Food",
+      "score": 45
+    },
+    {
+      "url": "https://www.sbs.com.au/food/recipe/rabbit-stew-with-smashed-potato-salad-stuffat-tal-fenek/d63ze18x0",
+      "source": "SBS Food (Shane Delia), restaurant-style",
+      "score": 44
+    },
+    {
+      "url": "https://www.tastesfromtheroad.com/post/stuffat-tal-fenek-from-malta",
+      "source": "Tastes from the Road",
+      "score": 43
+    },
+    {
+      "url": "https://www.dbenational.org/recipes/stuffat-tal-fenek-rabbit-stew",
+      "source": "DBE National",
+      "score": 42
+    },
+    {
+      "url": "https://ramandalicious.blogspot.com/2015/05/stuffat-tal-fenek-maltese-style-rabbit.html",
+      "source": "Ramandalicious",
+      "score": 40
+    },
+    {
+      "url": "https://ingmar.app/blog/recipe-national-dish-of-malta-stuffat-tal-fenek-rabbit-stew/",
+      "source": "Ingmar",
+      "score": 0,
+      "disqualified": "Appears to be a copy of The Red Bistro recipe (matching quantities and wording)"
+    },
+    {
+      "url": "https://lapiramaltesekitchen.com/2019/10/15/5071/",
+      "source": "Lapira Maltese Kitchen",
+      "score": 0,
+      "disqualified": "Appears to repeat The Red Bistro's 2014 quantities and method; no named author"
+    },
+    {
+      "url": "https://maltesecuisine.com/2026/03/12/stuffat-tal-fenek/",
+      "source": "maltesecuisine.com",
+      "score": 0,
+      "disqualified": "No ingredients or steps in the recipe data; generic florid text"
+    }
+  ],
+  "searches": [
+    "sites: Stuffat tal-Fenek",
+    "Stuffat tal-Fenek recipe Maltese rabbit stew",
+    "Maltese rabbit stew recipe traditional step by step photos",
+    "riċetta stuffat tal-fenek Malti inbid aħmar tewm",
+    "Maltese fenek stew recipe Maltese cook nanna rabbit marinated wine garlic bay leaves \"tal-fenek\"",
+    "Maltese rabbit stew recipe Maltese food blog \"my mother\" stuffat tal-fenek grams marinade photos",
+    "stuffat tal-fenek recipe 196 flavors OR \"great british chefs\" OR saveur Maltese rabbit stew",
+    "Maltese rabbit stew recipe by Maltese chef with step photos \"fenek\" blog Gozo kitchen",
+    "sites: Maltese rabbit stew",
+    "authentic Maltese stuffat tal-fenek homemade step-by-step photos Maltese home cook rabbit spaghetti sauce recipe",
+    "\"Maltese rabbit stew\" recipe Julia OR \"Food & Wine\" OR \"Hank Shaw\" fenkata braised rabbit Malta tested",
+    "Food & Wine \"Stuffat Tal-Fenek (Maltese Braised Rabbit)\" Matthew Hamilton",
+    "Matthew Hamilton Maltese chef Food & Wine rabbit garlic confit Malta recipe tested"
+  ],
+  "notes": "Marginal result: the top three score 61-62 and none is strong on every criterion. No Serious Eats, NYT, ATK or BBC Good Food version turned up. For the most traditional method use The Red Bistro (overnight wine marinade, based on a 1967 Maltese cookbook); for exact weights use Nannu Delia; for step photos use the winner, ideally marinating the rabbit overnight in the wine with garlic and bay first. The Food & Wine version is the most detailed on doneness cues but adds garlic confit, honey and an offal puree; its URL came from the Wikipedia reference list, and WebFetch could not open it, so its authorship and photos were judged from structured data only. Rabbit may need a butcher or specialty or frozen order in the US. Did not load: amaltesemouthful.com (500), schnitzelinawok.com (403), lollyskitchen.com.mt (307), malta.com (fetch failed).",
+  "verification": {
+    "state": "pass",
+    "checkedAt": "2026-12-01T14:16:37.835Z",
+    "winner": {
+      "state": "pass",
+      "status": 200,
+      "name": "Rabbit Stew (Stuffat tal-Fenek)"
+    },
+    "runnerUp": {
+      "state": "pass",
+      "status": 200,
+      "name": "Nannu Delia’s braised rabbit"
+    }
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "id": "belize",
+  "country": "Belize",
+  "dish": "Hudut",
+  "aliases": [
+    "Hudutu",
+    "Hudutu Bapuru Falumoun",
+    "Machuca (the plantain mash, also the Spanish name for the dish)",
+    "Sere (the coconut fish broth)",
+    "Falmou"
+  ],
+  "status": "found",
+  "winner": {
+    "url": "https://cooking.nytimes.com/recipes/1018302-hudutu",
+    "title": "Hudutu",
+    "source": "NYT Cooking (Francis Lam, with Blanca Arzu)",
+    "score": 68,
+    "scores": {
+      "authenticity": 20,
+      "precision": 19,
+      "testing": 14,
+      "photos": 2,
+      "efficiency": 8,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Description calls it a Garifuna specialty, naming Honduras as well as Belize, Guatemala and Nicaragua; search listing co-credits Blanca Arzu. Seared snapper in coconut broth served with machuca. Adds shrimp, conch, sofrito, cumin, adobo and chicken bouillon, so it reads as a richer regional/household version rather than the plain Belizean one.",
+      "precision": "Weights for snapper (1 1/2 lb), shrimp (1 lb) and conch (3/4 lb); spoon and cup measures for the rest; 1/4 inch oil in a large frying pan, until lightly smoking; sear until richly browned, about 3 minutes a side; vegetables softened, about 5 minutes; simmer cues for adding each seafood. Pot size not given; salt and adobo to taste.",
+      "testing": "NYT Cooking published recipe, 53 ratings averaging 4/5. Little reasoning in the readable text: stir so the fat does not separate; residual heat cooks the conch; serve at once so it does not overcook.",
+      "photos": "No step images in the structured data (stepImagesInSchema 0). Page could not be opened with WebFetch, so only a hero shot is assumed.",
+      "efficiency": "4 steps, stated 1 hour. Sofrito and machuca are separate linked recipes, so the real total is likely longer.",
+      "access": "Conch can be replaced with more shrimp; adobo is optional; snapper, canned coconut milk, plantains and bouillon powder are sold at US groceries."
+    },
+    "why": "It has far better quantities, heat levels and doneness cues than the Tumbling Weeds version, which outweighs that post's much better process photos."
+  },
+  "runnerUp": {
+    "url": "https://tumblingweeds.wordpress.com/2013/04/05/hudut-a-traditional-garifuna-recipe-from-belize/",
+    "title": "Hudut: Garifuna Fish Stew with Mashed Plantains (Belize)",
+    "source": "Tumbling Weeds blog (Sonja), documenting a cook named Ivan in Belize",
+    "score": 63,
+    "scores": {
+      "authenticity": 20,
+      "precision": 13,
+      "testing": 5,
+      "photos": 13,
+      "efficiency": 7,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Learned from Ivan, met in Belize while he was staying at a drumming centre; cooked over open fire, coconut milk squeezed from 2 shredded coconuts, plantains pounded in a hand-carved mortar at 1 ripe to 2 green, eaten by hand. Uses chicken bouillon packets.",
+      "precision": "2-inch fish chunks scored 1/4 inch deep; about 4 cups coconut milk; cues for fried fish (golden, crispy), plantains (tender as a boiled potato), coconut (shreds nearly tasteless) and mash (firm enough to slice). Fish given per person; pot just 'large'; no frying or simmering times.",
+      "testing": "One-off account of a home cooking session; no testing and little reasoning.",
+      "photos": "10 in-post photos; 6 captioned show coconut shredding, making the milk, adding bouillon, adding herbs and the mortar; 4 more are uncaptioned.",
+      "efficiency": "Plantains boil while the fish is prepared; fresh coconut milk adds work, with a canned alternative given.",
+      "access": "Canned coconut milk offered in place of fresh coconuts; mackerel or snapper; bouillon is easy to find."
+    },
+    "why": "Best process photos and the most traditional method seen, but loose amounts and few timings."
+  },
+  "companions": [
+    {
+      "part": "machuca (hudut plantain mash)",
+      "url": "https://cooking.nytimes.com/recipes/1018304-machuca",
+      "title": "Machuca",
+      "source": "NYT Cooking (Francis Lam, with Blanca Arzu)",
+      "score": 66,
+      "why": "The winner's own mash recipe: 3 green and 1 ripe plantain, fork-tender cue at 15 to 20 minutes, mortar or food processor, and a texture target of chewy mashed potatoes.",
+      "check": "pass"
+    }
+  ],
+  "candidates": [
+    {
+      "url": "https://cooking.nytimes.com/recipes/1018302-hudutu",
+      "source": "NYT Cooking (Francis Lam)",
+      "score": 68
+    },
+    {
+      "url": "https://cooking.nytimes.com/recipes/1018304-machuca",
+      "source": "NYT Cooking (Francis Lam), mash component only",
+      "score": 66
+    },
+    {
+      "url": "https://tumblingweeds.wordpress.com/2013/04/05/hudut-a-traditional-garifuna-recipe-from-belize/",
+      "source": "Tumbling Weeds",
+      "score": 63
+    },
+    {
+      "url": "https://www.saveur.com/article/Recipes/Garifuna-Fish-Coconut-Stew/",
+      "source": "Saveur (Penny De Los Santos)",
+      "score": 58
+    },
+    {
+      "url": "https://festival.si.edu/blog/garifuna-hudut-fish-stew-recipe",
+      "source": "Smithsonian Folklife Festival (recipe by Veronica Tun)",
+      "score": 56
+    },
+    {
+      "url": "https://xamanekbelize.com/mastering-hudut-and-sere-belizean-traditions/",
+      "source": "Xamanek Belize (Liam Cartwright, adapted)",
+      "score": 51
+    },
+    {
+      "url": "https://belizenewspost.com/belizean-hudut-recipe/",
+      "source": "Belize News Post",
+      "score": 46
+    },
+    {
+      "url": "https://www.belizeandreams.com/belize-travel/hudut-a-traditional-garifuna-recipe",
+      "source": "Belizean Dreams Resort",
+      "score": 44
+    },
+    {
+      "url": "https://www.belizeadventure.ca/hudut/",
+      "source": "Belize Adventure",
+      "score": 38
+    },
+    {
+      "url": "https://www.belizehub.com/?p=14365",
+      "source": "Belize Hub",
+      "score": 37
+    },
+    {
+      "url": "https://mybeautifulbelize.com/hudut-the-flavor-of-the-garifuna-culture/",
+      "source": "My Beautiful Belize (Janelle Cowo)",
+      "score": 37
+    },
+    {
+      "url": "https://belizeanrecipe.com/belize-hudut-recipe/",
+      "source": "belizeanrecipe.com",
+      "score": 34
+    },
+    {
+      "url": "https://lovefoundationbelize.org/2020/05/05/garifuna-in-belize/",
+      "source": "Love Foundation Belize",
+      "score": 0,
+      "disqualified": "Same ingredients and method as the Belizean Dreams Resort recipe; a re-post"
+    }
+  ],
+  "searches": [
+    "sites: Hudut",
+    "sites: Hudutu",
+    "sites: Machuca",
+    "Hudut recipe Belize Garifuna fish coconut broth mashed plantain",
+    "hudut recipe",
+    "Garifuna hudutu falmou machuca receta pescado leche de coco plátano",
+    "Garifuna hudut sere recipe Belizean cook step by step photos fish coconut milk fufu",
+    "hudut Garifuna fish stew plantain recipe Global Table OR \"Immaculate Bites\" OR \"196 flavors\" hudut",
+    "Garifuna cook hudut recipe step by step with pictures grated coconut green plantain mortar \"hudut\" blog",
+    "Francis Lam Blanca Arzu hudutu Garifuna New York Times Magazine",
+    "Francis Lam \"Garifuna\" seafood coconut soup machuca New York Times Magazine Blanca Arzu Honduras recipe (nytimes.com only; search rejected the domain)"
+  ],
+  "notes": "The NYT winner is paywalled but readable by the user; it needs a separate sofrito recipe (linked on the page, not read here) and the machuca companion. It includes shrimp, conch, cumin and bouillon. For a plainer Belizean-style hudut with fresh coconut milk and photos, use the Tumbling Weeds runner-up (63). The Smithsonian page describes Veronica Tun as a Belizean Creole fisherwoman.",
+  "verification": {
+    "state": "pass",
+    "checkedAt": "2026-12-01T14:16:24.933Z",
+    "winner": {
+      "state": "pass",
+      "status": 200,
+      "name": "Hudutu",
+      "rating": 4,
+      "ratingCount": 53
+    },
+    "runnerUp": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    }
+  }
+}
