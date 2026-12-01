@@ -1,0 +1,217 @@
+{
+  "id": "monaco",
+  "country": "Monaco",
+  "dish": "Barbagiuan",
+  "aliases": [
+    "Barbajuan",
+    "Barbagiuàn",
+    "Barbajuans",
+    "Barbagiuai (Ligurian)",
+    "Barbajiuan"
+  ],
+  "status": "found",
+  "winner": {
+    "url": "https://storiesyoufeel.substack.com/p/uncle-jean-ran-out-of-sauce",
+    "title": "Uncle Jean Ran Out of Sauce (Barbajuan recipe)",
+    "source": "Stories You Feel (chef François de Mélogue)",
+    "score": 64,
+    "scores": {
+      "authenticity": 20,
+      "precision": 19,
+      "testing": 11,
+      "photos": 2,
+      "efficiency": 8,
+      "access": 4
+    },
+    "evidence": {
+      "authenticity": "Olive-oil and egg dough; chard, onion, leek, ricotta, Parmesan, egg filling, deep-fried. Covers the competing claims (Monaco, Menton, Castellar), the Uncle Jean legend (labelled as legend) and the Ligurian barbagiuai. A separate search shows the author is a chef born to French immigrants who wrote the Provencal cookbook Cuisine of the Sun; the page itself states no credentials. Adds pecorino, garlic and Espelette and uses no rice.",
+      "precision": "Grams for flour, chard, ricotta, Parmesan and pecorino; about 95 ml water; '1 small onion' and '1 leek' unsized. Dough rolled 1-2 mm, cut 6.5-7 cm, about 1 tsp filling, makes about 30. Fry at 175 C for 2-3 minutes until evenly golden; filling cooked until no liquid remains and cooled fully. Only a 'deep pot', no size.",
+      "testing": "Explains why: rest relaxes gluten, season lightly because cheeses are salty, cool the filling so dough does not turn gummy, keep filling off the edges, do not crowd the pot. Author describes it as one more attempt at matching a remembered version. Not a test kitchen.",
+      "photos": "No process photos; a barbajuan shot at Chez Davia in Nice plus unrelated images.",
+      "efficiency": "Filling is cooked while the dough rests (30 minutes minimum); no wasted steps. The page also carries an unrelated-to-this-task chard cannelloni that reuses the filling.",
+      "access": "Everything is at a well-stocked US grocery; Espelette may need a specialty shop and no substitute is stated (black pepper is also used). Pate brisee offered as a dough substitute."
+    },
+    "why": "It beat the Capuzzo recipe on reasoning and precision (thickness, cut size, fry time, cooling cue, causes of failure), where Capuzzo gives good weights but almost no explanation or cues."
+  },
+  "runnerUp": {
+    "url": "https://ecole-hoteliere-du-net.over-blog.com/2016/11/barbajuans-a-la-monegasque.html",
+    "title": "Barbajuans à la monégasque",
+    "source": "Ecole Hôtelière du Net (Éric Capuzzo, cooking teacher at the Nice hotel school)",
+    "score": 57,
+    "scores": {
+      "authenticity": 20,
+      "precision": 17,
+      "testing": 6,
+      "photos": 1,
+      "efficiency": 8,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Culinary instructor in Nice; Monegasque-style dough (flour, olive oil, egg, water) with chard (or spinach or zucchini), ricotta, rice, Parmesan; suggests Bellet wine.",
+      "precision": "Grams or cl for dough and filling; 1 hour dough rest; fry at 180 C until lightly golden. No roll thickness, shape size or fry time.",
+      "testing": "Professional teacher's recipe, but no reasons given.",
+      "photos": "One image, no process photos.",
+      "efficiency": "Compact and direct.",
+      "access": "All ordinary US grocery items."
+    },
+    "why": "Solid weights and a frying temperature, but too few cues and no explanation, and it scores under 60. In French."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://storiesyoufeel.substack.com/p/uncle-jean-ran-out-of-sauce",
+      "source": "Stories You Feel (François de Mélogue)",
+      "score": 64
+    },
+    {
+      "url": "https://sekaigohan.com/en/recipes/europe/monaco/barbajuan",
+      "source": "Sekai Gohan editorial team",
+      "score": 62,
+      "disqualified": "Likely AI-generated content: no named author, no stated recipe testing, editorial policy says it uses generated images; water amount conflicts between ingredient list (85 ml) and step 1 (75 ml). Has the most detailed weights and cues of any page read, with 8 step images that may be generated."
+    },
+    {
+      "url": "https://ecole-hoteliere-du-net.over-blog.com/2016/11/barbajuans-a-la-monegasque.html",
+      "source": "Éric Capuzzo (Ecole Hôtelière du Net)",
+      "score": 57
+    },
+    {
+      "url": "https://www.finedininglovers.fr/explorer/recettes/barbajuan",
+      "source": "Fine Dining Lovers (French)",
+      "score": 52
+    },
+    {
+      "url": "https://www.monaco-tribune.com/en/2023/11/your-family-recipes-traditional-barbagiuans/",
+      "source": "Monaco Tribune (reader family recipe)",
+      "score": 51
+    },
+    {
+      "url": "https://monacoresidentsmagazine.com/2023/12/13/monegasque-barbagiuan/",
+      "source": "Monaco Residents Magazine",
+      "score": 50
+    },
+    {
+      "url": "https://www.cuisinenicoise.fr/barbajuans-dhiver-barbajuans-dete/",
+      "source": "Cuisine Niçoise (unnamed amateur author)",
+      "score": 50
+    },
+    {
+      "url": "https://www.renardsgourmets.com/barbajuans-de-loncle-jean/",
+      "source": "Renards Gourmets",
+      "score": 49
+    },
+    {
+      "url": "https://europeankitchen.org/2020/08/14/barbagiuan/",
+      "source": "European Kitchen (Jen)",
+      "score": 47
+    },
+    {
+      "url": "https://gourmandisesansfrontieres.fr/2018/06/le-barbajuan-de-monaco/",
+      "source": "Gourmandise sans frontières",
+      "score": 46
+    },
+    {
+      "url": "https://www.f1cookbook.com/blog/monaco-gp-barbajuan",
+      "source": "F1Cookbook (Maria Dawson)",
+      "score": 45
+    },
+    {
+      "url": "https://lamainaupanier93.wordpress.com/2021/04/10/les-barbajuans/",
+      "source": "L'A Main Au Panier",
+      "score": 44
+    },
+    {
+      "url": "https://worldfoodtour.co.uk/recipe/barbagiuan",
+      "source": "World Food Tour (My Grand Prix Tea)",
+      "score": 42
+    },
+    {
+      "url": "https://lacuisinedecoeur.wordpress.com/2012/04/22/nos-barbajuans-facon-monegasque/",
+      "source": "La cuisine de coeur",
+      "score": 40
+    },
+    {
+      "url": "https://www.vagabondagesdeviane.fr/2015/11/barbajuan.html",
+      "source": "Les Vagabondages de Vi@ne",
+      "score": 40
+    },
+    {
+      "url": "https://cuisineterroirs.com/2022/04/04/barbajuans-de-menton/",
+      "source": "Cuisine Terroirs (Menton style)",
+      "score": 38
+    },
+    {
+      "url": "https://voyages.ideoz.fr/barbaguians-de-monaco-recette-mediterraneenne/",
+      "source": "Ideoz (Lili Végétatout)",
+      "score": 35,
+      "disqualified": "Bakes instead of frying, which changes the dish"
+    },
+    {
+      "url": "https://recette4saisons.fr/recette-des-barbajuan/",
+      "source": "Recette 4 Saisons",
+      "score": 33,
+      "disqualified": "No author; amounts and method match the Vagabondages de Vi@ne recipe, so it appears to be a copy"
+    },
+    {
+      "url": "https://www.remitly.com/blog/lifestyle-culture/nationaldishes-barbagiuan-fascinating-facts-monaco/",
+      "source": "Remitly blog (Irene Keliher)",
+      "score": 30,
+      "disqualified": "No amounts for pastry, no weight for greens"
+    },
+    {
+      "url": "https://www.guide-cuisine.ch/en/dishes/barbajuan/",
+      "source": "Guide Cuisine Redaktion",
+      "score": 28,
+      "disqualified": "Generic text, no named author, no images; looks like a content farm"
+    },
+    {
+      "url": "https://www.tontongege.com/2015/05/tapas-barbajuans-a-la-blette.html",
+      "source": "La Saveur du Monde (tonton gégé)",
+      "score": 22,
+      "disqualified": "No dough ingredients or amounts"
+    },
+    {
+      "url": "https://grandprixgastronomy.substack.com/p/monaco-grand-prixs-recipe-barbajuan",
+      "source": "Grand Prix Gastronomy",
+      "score": 20,
+      "disqualified": "No ingredient amounts; summarizes another site's recipe"
+    },
+    {
+      "url": "https://lacuisinedemamere.fr/recette-barbajuans/",
+      "source": "La Cuisine de ma Mère",
+      "score": 0,
+      "disqualified": "Empty ingredient list and no steps"
+    }
+  ],
+  "searches": [
+    "sites: Barbagiuan",
+    "sites: Barbajuan",
+    "Barbagiuan recipe Monaco",
+    "recette barbagiuan monégasque blettes ricotta pâte huile d'olive",
+    "barbagiuan Swiss chard fritters recipe traditional Monegasque",
+    "barbajuan recette traditionnelle chef monégasque photos étape par étape friture 170°C",
+    "barbagiuan ricetta monegasca bietole fritti passo passo",
+    "barbajuan recipe Saveur OR \"Food & Wine\" OR chef Monaco fried chard ravioli grams",
+    "barbagiuan homemade recipe step-by-step photos blog",
+    "barbajuans recette pas à pas photos blettes riz maison Menton Monaco marmiton 750g cuisine blog",
+    "196 flavors barbagiuan OR barbajuan Monaco recipe authentic",
+    "chef Simon barbajuans recette photos des étapes blettes",
+    "barbajuan recette chef monégasque Marcel Athimond OR \"Castelroc\" OR \"U Cavagnëtu\" barbagiuan recette officielle",
+    "Francois de Melogue chef author cookbook French cuisine biography"
+  ],
+  "notes": "No test-kitchen recipe exists (Serious Eats, NYT, ATK, BBC Good Food returned nothing) and no trustworthy page read had process photos, so the winner clears 60 only modestly. Fillings vary by family (rice, ricotta, pumpkin in winter); the winner has no rice and adds pecorino, garlic and Espelette. Sekai Gohan was excluded as likely AI-generated; review that call if you want its detailed gram weights. Two chef recipes surfaced in search but would not load, so they were not scored: one by chef Aurélien Véquaud on the Côte d'Azur tourism site and one from a Monaco chef in Monaco-Matin.",
+  "verification": {
+    "state": "warn",
+    "reason": "page loads but has no Recipe structured data",
+    "checkedAt": "2026-12-01T16:46:58.641Z",
+    "winner": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    },
+    "runnerUp": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    }
+  }
+}

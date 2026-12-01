@@ -1,0 +1,229 @@
+{
+  "id": "mauritius",
+  "country": "Mauritius",
+  "dish": "Rougaille",
+  "aliases": [
+    "Rougail",
+    "Rougaille mauricienne",
+    "Mauritian Creole tomato sauce",
+    "Rougaille touni (plain sauce)",
+    "Rougaille saucisse (sausage)",
+    "Fish / prawn / egg rougaille"
+  ],
+  "status": "found",
+  "winner": {
+    "url": "https://selinaperi82.substack.com/p/behind-the-recipe-i-still-cant-make",
+    "title": "Behind the Recipe: I Still Can't Make My Mum's Fish Rougaille",
+    "source": "What Shall We Eat? (Selina Periampillai, author of The Island Kitchen)",
+    "score": 65,
+    "scores": {
+      "authenticity": 23,
+      "precision": 17,
+      "testing": 8,
+      "photos": 3,
+      "efficiency": 9,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Her mother's Mauritian fish rougaille, written by the author of a Mauritian and Indian Ocean cookbook; onion, garlic, ginger, chilli, thyme, coriander, tomatoes. Includes turmeric and a lemon finish.",
+      "precision": "600 g fish, 400 g chopped tomatoes, 100 ml water, spoon measures; but '1 onion' unsized, 'a handful' of thyme and coriander, large frying pan with no diameter. Cues: fish lightly golden, onion soft and translucent, garlic and spices fragrant, sauce thick and rich after 15-20 min, fish just cooked through (5-8 min).",
+      "testing": "Author describes herself as a professional cook who develops and tests recipes; little explanation of why each step is done. Gives tuna and sausage swaps.",
+      "photos": "Four body images per WebFetch, none labelled as process shots; process photos not confirmed.",
+      "efficiency": "One large pan, short ordered steps, realistic times.",
+      "access": "All items at a US grocery; no curry leaves needed."
+    },
+    "why": "It pairs a recognized Mauritian-cuisine author's family version with the best mix of weights and doneness cues, ahead of her own Great British Chefs egg rougaille, which has fewer cues and only a hero shot."
+  },
+  "runnerUp": {
+    "url": "https://www.greatbritishchefs.com/recipes/egg-rougaille-recipe",
+    "title": "Egg rougaille",
+    "source": "Great British Chefs (Selina Periampillai)",
+    "score": 62,
+    "scores": {
+      "authenticity": 23,
+      "precision": 17,
+      "testing": 7,
+      "photos": 1,
+      "efficiency": 9,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Selina Periampillai; intro explains the Creole sauce and its mix of thyme with ginger, chilli, coriander and garlic.",
+      "precision": "400 g tinned tomatoes, 1 medium onion, 2 cm ginger, 4 thyme sprigs; '1 tomato' and 'a splash of water'; ovenproof pan with no size; no grill or oven temperature. Cues: do not let aromatics burn, whites start to set, yolks runny.",
+      "testing": "Chef-authored on a professional recipe site; one caution, no reasoning. One 5-star rating.",
+      "photos": "Single main photo only.",
+      "efficiency": "About 20 minutes, no wasted steps.",
+      "access": "All common US grocery items."
+    },
+    "why": "Same authority and precision as the winner but thinner doneness cues and explanation; wins the 62 tie over Postcards From Hawaii on Precision."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://selinaperi82.substack.com/p/behind-the-recipe-i-still-cant-make",
+      "source": "Selina Periampillai (Substack), fish",
+      "score": 65
+    },
+    {
+      "url": "https://www.greatbritishchefs.com/recipes/egg-rougaille-recipe",
+      "source": "Great British Chefs (Selina Periampillai), egg",
+      "score": 62
+    },
+    {
+      "url": "https://postcardsfromhawaii.co/home/2020-5-10-mauritian-sausage-rougaille-rougail-recipe",
+      "source": "Postcards From Hawaii (Gabriella Wisdom, her Mum's recipe), sausage",
+      "score": 62
+    },
+    {
+      "url": "https://veganlovlie.com/traditional-mauritian-roti-and-fillings-2/",
+      "source": "Veganlovlie (Teenuja Dahari), plain sauce",
+      "score": 61
+    },
+    {
+      "url": "https://selinaperi82.substack.com/p/the-ultimate-mauritian-food-guide",
+      "source": "Selina Periampillai (Substack), plain sauce",
+      "score": 60
+    },
+    {
+      "url": "https://shovelandcrunch.com/rougaille-rougail-tomate-hearty-chunky-mauritian-sauce/",
+      "source": "Shovel and Crunch (no thyme; adds cumin, paprika, lime)",
+      "score": 60
+    },
+    {
+      "url": "https://weeatatlast.com/sausage-rougaille-saucisse",
+      "source": "We Eat At Last, sausage",
+      "score": 59
+    },
+    {
+      "url": "https://www.sbs.com.au/food/the-cook-up-with-adam-liaw/recipe/mine-bouille-and-rougaille-egg-noodles-tomato-and-ginger-sauce/4l1cpz9s8",
+      "source": "SBS Food (Nagesh Seethiah), eggplant with noodles",
+      "score": 57
+    },
+    {
+      "url": "https://veganlovlie.com/rougail-or-rougaille-morisyen-mauritian/",
+      "source": "Veganlovlie, tofu and mushroom",
+      "score": 55
+    },
+    {
+      "url": "https://www.dailymaverick.co.za/article/2026-05-07-forty-years-at-the-mauritian-table-a-love-story-seasoned-with-spice.md",
+      "source": "Daily Maverick (Lydia Rolando), sausage",
+      "score": 54
+    },
+    {
+      "url": "https://www.mrsjoneskitchen.com/sausage-rougaille/",
+      "source": "Mrs Jones's Kitchen, sausage",
+      "score": 53
+    },
+    {
+      "url": "https://peachytalesplates.wordpress.com/2017/09/08/mauritian-sausage-rougaille-rougaille-saucisse/",
+      "source": "Peachy Tales, sausage",
+      "score": 53
+    },
+    {
+      "url": "https://www.huffpost.com/entry/the-great-story-behind-a-perfect-mauritian-rougaille_b_577b8ed3e4b0ad1e7bff3f95",
+      "source": "HuffPost contributor (Anoushka Aodhorah)",
+      "score": 53
+    },
+    {
+      "url": "https://mauritianfoodrecipes.com/all-recipes/sausage-rougaille-rougaille-saucisse/",
+      "source": "Mauritian Food Recipes, sausage",
+      "score": 52
+    },
+    {
+      "url": "https://real-estate-mauritius.mu/en/mauritian-sausage-rougaille-recipe/",
+      "source": "Westimmo, sausage",
+      "score": 50
+    },
+    {
+      "url": "https://www.sbs.com.au/food/recipe/king-prawn-rougaille/obph444j4",
+      "source": "SBS Food, king prawn",
+      "score": 48
+    },
+    {
+      "url": "https://www.sbs.com.au/food/recipe/prawn-rougaille/j08fdgpr0",
+      "source": "SBS Food (Vijay Baboo), prawn",
+      "score": 47
+    },
+    {
+      "url": "https://www.internationalcuisine.com/mauritius-prawn-rougaille/",
+      "source": "International Cuisine, prawn",
+      "score": 47
+    },
+    {
+      "url": "https://www.bonjourmauritius.com/mauritian-food-rougaille-recipe/",
+      "source": "Bonjour Mauritius, sausage",
+      "score": 44
+    },
+    {
+      "url": "https://lowcarbafrica.com/wprm_print/5552",
+      "source": "Low Carb Africa (Tayo Oredola), sausage",
+      "score": 42
+    },
+    {
+      "url": "https://www.sbs.com.au/food/recipe/brown-lentils-in-rougaille/yau4396oh",
+      "source": "SBS Food, brown lentils",
+      "score": 42
+    },
+    {
+      "url": "https://evolutionofflavour.com/recipe/rougaille-mouthwatering-mauritian-rougaille/",
+      "source": "Evolution of Flavour",
+      "score": 41
+    },
+    {
+      "url": "https://ici.radio-canada.ca/recettes/9657/rougail-saucisses-ile-maurice",
+      "source": "Radio-Canada Recettes, sausage",
+      "score": 40
+    },
+    {
+      "url": "https://themanwhoatethetown.com/food/touring-from-the-home-kitchen-recipes-mauritius-seafood-rougaille/",
+      "source": "The Man Who Ate the Town, seafood with pineapple",
+      "score": 39
+    },
+    {
+      "url": "https://mauritian-cuisine.com/poulet/rougaille-saucisse/?lang=fr",
+      "source": "mauritian-cuisine.com, sausage",
+      "score": 37
+    },
+    {
+      "url": "https://prod.177milkstreet.com/recipes/shrimp-rougaille",
+      "source": "Milk Street (Rose Hattabaugh), shrimp",
+      "score": 0,
+      "disqualified": "Paywalled: only part of the ingredient list and one step readable, so it could not be scored"
+    }
+  ],
+  "searches": [
+    "sites: Rougaille",
+    "Mauritian rougaille recipe",
+    "rougaille mauricienne recette traditionnelle saucisses tomates thym gingembre",
+    "Mauritian sausage rougaille recipe step by step photos authentic",
+    "rougaille recipe Mauritius veganlovlie OR Selina Periampillai \"rougaille\" Mauritian cook",
+    "Rougaille recipe",
+    "Milk Street Mauritian shrimp rougaille tomato ginger thyme recipe",
+    "\"rougaille\" Mauritius recipe Shelina Permalloo OR Selina Periampillai sausage OR prawn rougaille chef",
+    "Shelina Permalloo king prawn rougaille recipe",
+    "196 flavors rougaille Mauritius recipe",
+    "recette rougaille saucisse mauricienne cuisine île Maurice pommes d'amour caripoulé",
+    "Mauritian rougaille \"pommes d'amour\" family recipe step-by-step Mauritian food blogger why blanch sausages",
+    "veganlovlie Mauritian rougaille sauce step-by-step Teenuja thyme curry leaves tomatoes tips",
+    "Selina Periampillai Island Kitchen rougaille recipe",
+    "Great British Chefs OR olive magazine OR delicious Mauritian rougaille sausage recipe chef"
+  ],
+  "notes": "Rougaille is a sauce base made with many proteins. The winner is the fish version and notes how to swap in sausages (brown, then simmer in the sauce) or tinned tuna. For sausage rougaille specifically with step photos, use Postcards From Hawaii (62; six process photos but vague amounts such as '2 packs of sausages'). No candidate scored above the mid-60s: none combines Mauritian authorship, weights, explanation and process photos. Serious Eats, NYT Cooking, ATK and BBC Good Food returned no matches.",
+  "verification": {
+    "state": "warn",
+    "reason": "page loads but has no Recipe structured data",
+    "checkedAt": "2026-11-30T20:57:10.400Z",
+    "winner": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    },
+    "runnerUp": {
+      "state": "pass",
+      "status": 200,
+      "name": "Egg rougaille",
+      "rating": 5,
+      "ratingCount": 1
+    }
+  }
+}

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Gallery</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Archivo+Black&family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&family=Fraunces:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&family=Source+Sans+3:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>body{margin:0}</style>
+</helmet>
+<div style="width: 390px">
+<dc-import name="Main" screen="{{ screen }}" nav="{{ nav }}" hero="{{ hero }}" layout="{{ layout }}" recipe-layout="{{ recipeLayout }}" cta="{{ cta }}" card="{{ card }}" image-shape="{{ imageShape }}" image-tone="{{ imageTone }}" rating="{{ rating }}" primary-btn="{{ primaryBtn }}" secondary-btn="{{ secondaryBtn }}" filter-style="{{ filterStyle }}" theme="{{ theme }}" accent="{{ accent }}" background="{{ background }}" border="{{ border }}" shadow="{{ shadow }}" radius="{{ radius }}" density="{{ density }}" side-pad="{{ sidePad }}" font="{{ font }}" heading-scale="{{ headingScale }}" body-size="{{ bodySize }}" icons="{{ icons }}" flourish="{{ flourish }}" hint-size="390px,2300px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{
+"screen":{"editor":"enum","options":["home","recipe"],"default":"home","section":"Layout"},
+"nav":{"editor":"enum","options":["Large title","Compact bar","Centered","Bottom tabs","Floating pill"],"default":"Large title","section":"Layout"},
+"hero":{"editor":"enum","options":["Map","Big number","Progress ring","Latest cook","Region bars"],"default":"Region bars","section":"Layout"},
+"layout":{"editor":"enum","options":["Grid 2-up","Grid 3-up","Feature + grid","List","Carousel"],"default":"Grid 3-up","section":"Layout"},
+"recipeLayout":{"editor":"enum","options":["Tabs","Stacked"],"default":"Tabs","section":"Layout"},
+"cta":{"editor":"enum","options":["Banner","Card","Pill bar","Quiet link"],"default":"Quiet link","section":"Layout"},
+"card":{"editor":"enum","options":["Overlay","Caption","Framed print","Ticket"],"default":"Caption","section":"Cards and images"},
+"imageShape":{"editor":"enum","options":["Landscape","Square","Portrait","Circle","Arch"],"default":"Circle","section":"Cards and images"},
+"imageTone":{"editor":"enum","options":["Natural","Muted","Duotone","Flag"],"default":"Natural","section":"Cards and images"},
+"rating":{"editor":"enum","options":["Stars","Dots","Number"],"default":"Number","section":"Cards and images"},
+"primaryBtn":{"editor":"enum","options":["Solid","Pill","Raised","Ink","Soft"],"default":"Pill","section":"Buttons"},
+"secondaryBtn":{"editor":"enum","options":["Outline","Soft","Elevated","Text link","Dashed"],"default":"Soft","section":"Buttons"},
+"filterStyle":{"editor":"enum","options":["Segmented","Chips","Underline"],"default":"Underline","section":"Buttons"},
+"theme":{"editor":"enum","options":["Slate","Paper","Midnight","Passport","Citrus","Mono"],"default":"Mono","section":"Color and surface"},
+"accent":{"editor":"color","options":["#1F7A55","#111111","#3D5BD9","#C9320E"],"default":"#1F7A55","section":"Color and surface"},
+"background":{"editor":"enum","options":["Plain","Dots","Grid","Ruled","Top band","Contour rings"],"default":"Plain","section":"Color and surface"},
+"border":{"editor":"enum","options":["Hairline","None","Bold","Dashed","Double"],"default":"None","section":"Color and surface"},
+"shadow":{"editor":"enum","options":["Soft","Flat","Deep","Hard offset"],"default":"Flat","section":"Color and surface"},
+"radius":{"editor":"range","min":0,"max":32,"step":1,"unit":"px","default":16,"section":"Shape and space"},
+"density":{"editor":"enum","options":["Compact","Regular","Airy"],"default":"Airy","section":"Shape and space"},
+"sidePad":{"editor":"range","min":10,"max":32,"step":1,"unit":"px","default":20,"section":"Shape and space"},
+"font":{"editor":"enum","options":["Poppins","Fraunces","Space Grotesk","DM Serif","Archivo"],"default":"Space Grotesk","section":"Type"},
+"headingScale":{"editor":"range","min":0.8,"max":1.35,"step":0.05,"default":0.95,"section":"Type"},
+"bodySize":{"editor":"range","min":13,"max":19,"step":1,"unit":"px","default":14,"section":"Type"},
+"icons":{"editor":"enum","options":["Line","Bold line","Filled","In circles","In squares","None"],"default":"Line","section":"Details"},
+"flourish":{"editor":"enum","options":["Divider rule","Accent underline","Numbered labels","Flag stripe","Stamp","None"],"default":"None","section":"Details"},
+"$preview":{"width":390,"height":2300}
+}'>
+class Component extends DCLogic {
+  renderVals() {
+    const preset = { screen: 'home', nav: 'Large title', hero: 'Region bars', layout: 'Grid 3-up', recipeLayout: 'Tabs', cta: 'Quiet link', card: 'Caption', imageShape: 'Circle', imageTone: 'Natural', rating: 'Number', primaryBtn: 'Pill', secondaryBtn: 'Soft', filterStyle: 'Underline', theme: 'Mono', accent: '#1F7A55', background: 'Plain', border: 'None', shadow: 'Flat', radius: 16, density: 'Airy', sidePad: 20, font: 'Space Grotesk', headingScale: 0.95, bodySize: 14, icons: 'Line', flourish: 'None' };
+    const out = {};
+    Object.keys(preset).forEach((k) => { out[k] = this.props[k] ?? preset[k]; });
+    return out;
+  }
+}
+</script>
+</body>
+</html>

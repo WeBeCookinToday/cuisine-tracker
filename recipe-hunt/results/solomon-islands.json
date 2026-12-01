@@ -1,0 +1,163 @@
+{
+  "id": "solomon-islands",
+  "country": "Solomon Islands",
+  "dish": "Coconut Fish",
+  "aliases": [
+    "Fish in coconut milk",
+    "Fish in lolo",
+    "Ika lolo (Fiji)",
+    "Ika vakalolo (Fiji)"
+  ],
+  "status": "found",
+  "winner": {
+    "url": "https://tasty.co/recipe/fijian-fish-lolo",
+    "title": "Fijian Fish Lolo Recipe by Tasty",
+    "source": "Tasty (Ronica Rupan-Tompkins)",
+    "score": 63,
+    "scores": {
+      "authenticity": 16,
+      "precision": 19,
+      "testing": 12,
+      "photos": 2,
+      "efficiency": 9,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Fijian (Melanesian neighbor), not Solomon Islands. Page says lolo (coconut cream) is a cornerstone of Fijian cooking; fish is marinated, floured, pan-seared and simmered in coconut milk, served with rice, cassava or taro. Bell pepper, bok choy, spinach and cilantro look like adaptations. The author's link to Fiji is not stated.",
+      "precision": "1.5 lb white fish; cup and spoon amounts for 19 ingredient lines; 13.5 oz can coconut milk plus 1/2 cup cream; heat level given; cues on most steps (light golden crust, onion translucent, tomatoes soften, gentle simmer, fish flakes easily). No fish thickness; pan is only 'large skillet'.",
+      "testing": "Publisher recipe (Tasty), rated 5.0 from only 9 ratings; explains why not to boil hard (coconut milk splits) and why fish goes on top of the greens (stays intact). Little other reasoning.",
+      "photos": "One recipe image only; no step photos.",
+      "efficiency": "15 min prep, 15 min cook, one skillet; 10-minute marinade is used well.",
+      "access": "Everything is at a US grocery; Thai chiles, coconut cream, bok choy are common. Cassava and taro are optional sides, with rice offered."
+    },
+    "why": "It is much more precise than any other coconut-fish recipe read, with doneness cues and some technique reasoning, while the more island-sourced recipes are too vague."
+  },
+  "runnerUp": {
+    "url": "https://thefrugalchef.com/2012/01/recipes-for-coconut-milk-fijian-fish-in-lolo-coconut-milk/",
+    "title": "How to Make Fijian Fish in Coconut Milk (Lolo)",
+    "source": "The Frugal Chef (Mary Ann Allen)",
+    "score": 52,
+    "scores": {
+      "authenticity": 17,
+      "precision": 13,
+      "testing": 6,
+      "photos": 2,
+      "efficiency": 9,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Author learned it from a Fijian friend, Amelia; plain poach of fish in coconut milk with onion, ginger, tomato, scallion; served with sweet potato and lime. Little context.",
+      "precision": "8 oz coconut milk (or less), 1.5-inch ginger, spoon measures; 2 fillets with no weight; only cue is 'cooked through'; salt is never added in the steps; no pan size.",
+      "testing": "No explanation beyond fish choice and price.",
+      "photos": "One hero photo.",
+      "efficiency": "Very lean, about 10 minutes of cooking.",
+      "access": "Mahi-mahi, catfish or cod; all easy."
+    },
+    "why": "Simple and close to home cooking, but unweighted fish, one doneness cue and a missing salt step put it well behind the winner."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://tasty.co/recipe/fijian-fish-lolo",
+      "source": "Tasty",
+      "score": 63
+    },
+    {
+      "url": "https://thefrugalchef.com/2012/01/recipes-for-coconut-milk-fijian-fish-in-lolo-coconut-milk/",
+      "source": "The Frugal Chef",
+      "score": 52
+    },
+    {
+      "url": "https://peacecorpscooking.wordpress.com/2012/10/15/fiji-ika-vakalolo/",
+      "source": "Peace Corps cooking blog (Fiji Ika Vakalolo)",
+      "score": 51
+    },
+    {
+      "url": "https://saltmagazine.org.nz/ika-vakalolo/",
+      "source": "SALT Magazine (Major Phillippa Serevi)",
+      "score": 49
+    },
+    {
+      "url": "https://www.sbs.com.au/food/recipe/sabi-fish/aax87u4by",
+      "source": "SBS Food (Andrew Billy), Torres Strait sabi fish",
+      "score": 46
+    },
+    {
+      "url": "https://rnz.co.nz/collections/recipes/fish-with-chilli-and-coconut-cream",
+      "source": "RNZ Recipes",
+      "score": 43
+    },
+    {
+      "url": "https://www.internationalcuisine.com/tuna-coconut-curry/",
+      "source": "International Cuisine",
+      "score": 42
+    },
+    {
+      "url": "https://kastomgaden.org/wp-content/uploads/2010/06/Local-Vegetable-Food_Kaikai_Recipes-in-Solomon-Islands.pdf",
+      "source": "Solomon Islands Ministry of Health / Agriculture booklet (Fish and Vegetable Curry Soup, p. 41)",
+      "score": 40
+    },
+    {
+      "url": "https://www.rpcvmadison.org/All%20Cultural%20Resources/2015/recipes/vanuatu-2015-recipes",
+      "source": "RPCVs of Wisconsin-Madison (Vanuatu fish baked in citrus coconut cream)",
+      "score": 36
+    },
+    {
+      "url": "https://www.thecoconet.tv/coco-cookbook/coco-cooking/ika-lolo-fijian-fish-in-coconut-cream/",
+      "source": "The Coconet",
+      "score": 32
+    },
+    {
+      "url": "https://cookpad.com/eng/recipes/10394094",
+      "source": "Cookpad (Leah Ngamau)",
+      "score": 28,
+      "disqualified": "no amount for coconut cream or most seasonings"
+    },
+    {
+      "url": "https://world.food/recipes/solomon-islands/islands-coconut-fish-mumu",
+      "source": "world.food",
+      "score": 25,
+      "disqualified": "apparent AI-generated content farm: generic text, no human author"
+    },
+    {
+      "url": "https://www.retrofoodformoderntimes.com/2024/08/25/fish-in-lolo-sauce/",
+      "source": "Retro Food For Modern Times",
+      "score": 20,
+      "disqualified": "ingredients and method are only in an image that could not be read"
+    }
+  ],
+  "searches": [
+    "sites: Coconut Fish",
+    "sites: fish in coconut milk Pacific Islands",
+    "Solomon Islands coconut fish recipe",
+    "Solomon Islands fish in coconut milk traditional dish Pijin name",
+    "Melanesian coconut fish recipe",
+    "\"Solomon Islands\" fish \"coconut milk\" recipe slippery cabbage tuna",
+    "\"fish in lolo\" recipe Pacific coconut milk fish",
+    "Pacific Islands fish in coconut cream recipe Solomon tested SBS OR \"Pacific Community\" recipe tuna coconut milk",
+    "SBS Food Pacific fish in coconut milk recipe ika vakalolo",
+    "Solomon Islander chef recipe fish coconut cream banana leaf Solomons kitchen",
+    "ika vakalolo recipe Fijian fish cooked in coconut milk",
+    "Papua New Guinea OR Vanuatu fish in coconut cream recipe step by step photos island style",
+    "\"Solomon Islands\" recipe fish coconut milk \"from Solomon Islands\" cook family recipe tuna kumara greens",
+    "Fijian fish in lolo recipe step by step photos snapper coconut milk blog Fiji cook",
+    "Robert Oliver Me'a Kai Solomon Islands fish coconut cream recipe"
+  ],
+  "notes": "The winner is Fijian, not Solomon Islands; no precise, tested Solomon recipe for coconut fish turned up. The best local source is the government recipe booklet (kastomgaden.org PDF): 'Fish and Vegetable Curry Soup' on page 41 uses 2 fish, 2 cups coconut cream, taro, green banana, slippery cabbage, curry powder and chilli, and is worth reading as an authenticity cross-check, though it has almost no precision. It also has fish or canned tuna ('taiyo') with greens in coconut milk. The SALT Magazine and Peace Corps ika vakalolo recipes share the same text, including a water amount the steps never use. The score is only just above the 60 cutoff, mainly because of missing process photos.",
+  "verification": {
+    "state": "pass",
+    "checkedAt": "2026-12-01T14:16:39.963Z",
+    "winner": {
+      "state": "pass",
+      "status": 200,
+      "name": "Fijian Fish Lolo Recipe by Tasty",
+      "rating": 5,
+      "ratingCount": 9
+    },
+    "runnerUp": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    }
+  }
+}

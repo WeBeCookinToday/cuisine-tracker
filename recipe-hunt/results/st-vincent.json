@@ -1,0 +1,179 @@
+{
+  "id": "st-vincent",
+  "country": "Saint Vincent and the Grenadines",
+  "dish": "Roast Breadfruit and Jackfish",
+  "aliases": [
+    "Roasted Breadfruit and Fried Jackfish",
+    "Roast Breadfruit and Fried Jackfish",
+    "Fried jacks with roast breadfruit"
+  ],
+  "status": "found",
+  "winner": {
+    "url": "https://www.seriouseats.com/jamaican-breadfruit-recipe-8407277",
+    "title": "Jamaican Roasted Breadfruit",
+    "source": "Serious Eats (Michelle and Suzanne Rousseau)",
+    "score": 82,
+    "scores": {
+      "authenticity": 21,
+      "precision": 23,
+      "testing": 13,
+      "photos": 13,
+      "efficiency": 9,
+      "access": 3
+    },
+    "evidence": {
+      "authenticity": "Whole breadfruit ember-roasted in charcoal until the skin chars, with gas grill and oven alternatives, served with butter and salt. Caribbean authors, but Jamaican, not Vincentian; no Vincentian context seen.",
+      "precision": "3- to 4-lb breadfruit (1.4-1.8 kg); one 6-quart chimney of charcoal; 400F oven; times plus cues (charred all over, skewer pierces to the center); 20-minute rest. Butter and salt unmeasured.",
+      "testing": "Published through the Serious Eats editorial process. The headnote could not be loaded (WebFetch refuses the domain), and the recipe steps give little reasoning.",
+      "photos": "Structured data attaches images to 5 of 7 steps (stem cut, ember roast, oven, peeling, slicing); not viewed directly.",
+      "efficiency": "Three clear method options, no wasted steps; 5 min prep and about 1 to 1.5 h roasting is realistic.",
+      "access": "Breadfruit needs a Caribbean or Latin market; no substitute seen in the recipe data."
+    },
+    "why": "It beats the Caribbean Pot version on precision and traditional charcoal roasting, without the extra frying step."
+  },
+  "runnerUp": {
+    "url": "https://caribbeanpot.com/jamaican-inspired-roasted-and-fried-breadfruit/",
+    "title": "Jamaican-Inspired Roasted and Fried Breadfruit",
+    "source": "CaribbeanPot.com (Chris De La Rosa)",
+    "score": 72,
+    "scores": {
+      "authenticity": 18,
+      "precision": 20,
+      "testing": 10,
+      "photos": 13,
+      "efficiency": 8,
+      "access": 3
+    },
+    "evidence": {
+      "authenticity": "Trinidadian Caribbean-cuisine author; Jamaican-inspired, oven only, then pan-fries the roasted slices.",
+      "precision": "About 3 lb mature breadfruit, 1/2 cup oil, 1/2 tsp salt; 425F for 90 min until charred and tender; fry 3-4 min per side until golden. No pan size.",
+      "testing": "Explains the X cut (steam escape) and says to pick a full, mature fruit; little other reasoning.",
+      "photos": "8 process photos confirmed on the page, from the X cut through frying and draining.",
+      "efficiency": "Straightforward; stated 100 minutes is realistic.",
+      "access": "Offers coconut oil or butter for olive oil; no breadfruit substitute or sourcing note."
+    },
+    "why": "Good photos, but oven-only and less thorough on traditional roasting than the winner."
+  },
+  "companions": [
+    {
+      "part": "fried jackfish",
+      "url": "https://cookingwithria.com/2025/02/caribbean-fried-fish/",
+      "title": "Caribbean Fried Fish",
+      "source": "Cooking With Ria (Trinidad-born author)",
+      "score": 69,
+      "why": "Best fish method read: measured (2 lb fish, 3-4 tbsp green seasoning, 1 cup flour, 2 inches oil), 3 process photos and stated reasons, though it does not name jacks and uses Trinidadian green seasoning.",
+      "check": "pass"
+    },
+    {
+      "part": "Vincentian-style fried jackfish with tomato sauce",
+      "url": "https://goodfoodonbadplates.wordpress.com/2017/08/22/fish-and-chips-with-a-twist-saint-vincentian-roasted-breadfruit-and-fried-jackfish/",
+      "title": "Fish and chips with a twist: Saint Vincentian roasted breadfruit and fried jackfish",
+      "source": "Good Food on Bad Plates (mash29)",
+      "score": 57,
+      "why": "Uses actual jackfish with lemon marinade, thyme and chive seasoning and the tomato sauce; score is for the whole-dish page, and fish and seasoning amounts are loose.",
+      "check": "warn"
+    }
+  ],
+  "candidates": [
+    {
+      "url": "https://www.seriouseats.com/jamaican-breadfruit-recipe-8407277",
+      "source": "Serious Eats",
+      "score": 82
+    },
+    {
+      "url": "https://caribbeanpot.com/jamaican-inspired-roasted-and-fried-breadfruit/",
+      "source": "CaribbeanPot.com",
+      "score": 72
+    },
+    {
+      "url": "https://seasonedskilletblog.com/roast-breadfruit/",
+      "source": "The Seasoned Skillet (Taneisha Morris)",
+      "score": 70
+    },
+    {
+      "url": "https://cookingwithria.com/2025/02/caribbean-fried-fish/",
+      "source": "Cooking With Ria (fish only)",
+      "score": 69
+    },
+    {
+      "url": "https://www.splendidtable.org/story/2023/01/10/george-mccalmans-fried-jacks",
+      "source": "The Splendid Table (George McCalman; fish only, curry flour, no process photos)",
+      "score": 58
+    },
+    {
+      "url": "https://goodfoodonbadplates.wordpress.com/2017/08/22/fish-and-chips-with-a-twist-saint-vincentian-roasted-breadfruit-and-fried-jackfish/",
+      "source": "Good Food on Bad Plates",
+      "score": 57
+    },
+    {
+      "url": "https://www.alicaspepperpot.com/fried-fish/",
+      "source": "Alica's Pepperpot (fish only, whiting, few cues)",
+      "score": 52
+    },
+    {
+      "url": "https://www.dbenational.org/recipes/roasted-breadfruit-and-fried-jackfish",
+      "source": "DBE",
+      "score": 44
+    },
+    {
+      "url": "https://funtimesmagazine.com/?p=31072",
+      "source": "FunTimes Magazine",
+      "score": 37
+    },
+    {
+      "url": "https://jirietravel.com/saint-vincent-and-the-grenadines-roasted-breadfruit-and-fried-jackfish/",
+      "source": "Jirie Travel",
+      "score": 34
+    },
+    {
+      "url": "https://www.wilifestylemagazine.com/post/st-vincent-and-the-grenadines-national-dish-roast-breadfruit-and-fried-jackfish",
+      "source": "WI Lifestyle Magazine",
+      "score": 28
+    },
+    {
+      "url": "https://alpharecipes.blogspot.com/2012/01/roasted-breadfruit-and-fried-jack-fish.html",
+      "source": "Alphabetical Recipes",
+      "score": 0,
+      "disqualified": "Text closely matches the DBE recipe (re-posted copy, not an original)"
+    },
+    {
+      "url": "https://nationaldishrecipes.com/national-dish-st-vincent-and-the-grenadines-roasted-breadfruit-recipe/",
+      "source": "National Dish Recipes",
+      "score": 0,
+      "disqualified": "Generic content-farm style; roasts peeled oiled wedges, not whole roast breadfruit"
+    },
+    {
+      "url": "https://nationaldishrecipes.com/national-dish-st-vincent-and-the-grenadines-fried-jackfish-recipe/",
+      "source": "National Dish Recipes (fish only)",
+      "score": 0,
+      "disqualified": "Generic content-farm style"
+    }
+  ],
+  "searches": [
+    "sites: Roast Breadfruit and Jackfish",
+    "sites: breadfruit",
+    "roast breadfruit and fried jackfish recipe St. Vincent and the Grenadines national dish",
+    "Vincentian roasted breadfruit and jackfish recipe",
+    "how to roast breadfruit and fry jacks Caribbean step by step photos",
+    "\"roast breadfruit and fried jackfish\" recipe",
+    "Vincy fried jackfish seasoning recipe how to clean and fry jacks Caribbean",
+    "caribbeanpot fried jacks fish recipe Chris De La Rosa crispy fried jacks",
+    "St Vincent breadfruit and fried jackfish how Vincentians make it coal pot roast breadfruit blog photos",
+    "fried jacks whole small fish recipe Caribbean \"jacks\" crispy step by step"
+  ],
+  "notes": "No strong tested recipe covers the whole Vincentian plate, so cook the winner for the breadfruit and a companion for the fish. The winner is Jamaican. For a Vincentian flavor, season the fish with minced chive, garlic, thyme and onion after a lime or lemon marinade and serve the optional tomato sauce (DBE and Good Food on Bad Plates). In the US, look for breadfruit at Caribbean or Asian grocers; if jacks are unavailable, snapper or another firm white fish works. Keshia Sakarah's book 'Caribe' lists a fried jackfish with roasted breadfruit recipe (EatYourBooks search result, not read). Not usable: Caribbean E-Magazine, Jirie Events and ivebeencooking pages failed to fetch; the Vincy Toronto breadfruit PDF returned 406.",
+  "verification": {
+    "state": "pass",
+    "checkedAt": "2026-12-01T16:47:09.763Z",
+    "winner": {
+      "state": "pass",
+      "status": 200,
+      "name": "Jamaican Roasted Breadfruit"
+    },
+    "runnerUp": {
+      "state": "pass",
+      "status": 200,
+      "name": "Jamaican-Inspired Roasted and Fried Breadfruit"
+    }
+  }
+}

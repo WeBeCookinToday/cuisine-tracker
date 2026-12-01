@@ -1,0 +1,166 @@
+{
+  "id": "french-guiana",
+  "country": "French Guiana",
+  "dish": "Bouillon d'Awara",
+  "aliases": [
+    "Bouyon wara",
+    "Bouillon d'awaras",
+    "Awara broth"
+  ],
+  "status": "found",
+  "winner": {
+    "url": "https://timolokoy.com/blog/index.php/recipe/bouillon-dawaras/",
+    "title": "Bouillon d’awara",
+    "source": "Ti Molokoy (Sabrina François-Vincent)",
+    "score": 67,
+    "scores": {
+      "authenticity": 23,
+      "precision": 15,
+      "testing": 8,
+      "photos": 14,
+      "efficiency": 7,
+      "access": 0
+    },
+    "evidence": {
+      "authenticity": "Guianese author writing from family practice: awara paste, desalted pig tail, smoked pork belly, concombre piquant and concombre longe, smoked chicken and fish, served with white rice; notes on her family's awara preparation and overnight wood-fire cooking. Shrimp and crab are not in the ingredient list; she notes her mother cooked them in a separate small pot with the broth's sauce.",
+      "precision": "Weights for 12 of 13 ingredients (water by volume), serves 8; times and heat levels for each stage, overnight desalting; the main doneness cue is only that the vegetables must be well cooked; pot is just 'a large marmite', no temperatures or final texture cue.",
+      "testing": "Family-made recipe with a few practical notes (freezing awaras makes peeling easier, stir to stop sticking, buying paste, ceramic hob works as well as wood fire). No systematic testing or ratio reasoning.",
+      "photos": "Ingredients photo plus a photo for each of steps 2 through 8, and photos of the awara fruit.",
+      "efficiency": "Vegetables are prepped during the first 1.5 h simmer and added in stages; stated 3 h cook time is slightly under the sum of the step times (about 3.5 h), plus overnight desalting.",
+      "access": "Awara paste, concombre piquant, concombre longe and poisson boucané are hard or impossible to find at a US grocery; no substitutes given."
+    },
+    "why": "It is the only candidate from a Guianese author that combines near-complete weights with photos of each cooking stage, while the runner-up has no process photos and omits some amounts."
+  },
+  "runnerUp": {
+    "url": "http://cafecreole.blogspot.com/2008/03/traditionnel-bouillon-dawara.html",
+    "title": "Traditionnel bouillon d'awara",
+    "source": "café créole (Brigitte)",
+    "score": 52,
+    "scores": {
+      "authenticity": 21,
+      "precision": 12,
+      "testing": 7,
+      "photos": 5,
+      "efficiency": 7,
+      "access": 0
+    },
+    "evidence": {
+      "authenticity": "Full traditional set including pig tail and snout, smoked lard, chicken, fish, crab and shrimp, Easter context; recipe credited to a St-Laurent-du-Maroni website.",
+      "precision": "Weights for meats and vegetables; none for crab, shrimp or herbs, no water amount, spinach used in the steps but missing from the list; times given, almost no doneness cues.",
+      "testing": "Explains that a badly made or undercooked paste causes stomach ache and how the paste is traditionally made.",
+      "photos": "Awara fruit, palm, paste and a finished bouillon made by another cook; no cooking-stage photos.",
+      "efficiency": "Clear staged order, about 5 h of simmering after overnight desalting.",
+      "access": "No substitutes for awara paste or local vegetables."
+    },
+    "why": "Good traditional ingredient list and context, but gaps in amounts and no process photos."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://timolokoy.com/blog/index.php/recipe/bouillon-dawaras/",
+      "source": "Ti Molokoy (Sabrina François-Vincent)",
+      "score": 67
+    },
+    {
+      "url": "http://cafecreole.blogspot.com/2008/03/traditionnel-bouillon-dawara.html",
+      "source": "café créole (Brigitte)",
+      "score": 52
+    },
+    {
+      "url": "https://brigittecuisine.wordpress.com/2008/03/25/traditionnel-bouillon-dawara/",
+      "source": "café créole mirror by the same author (WordPress)",
+      "score": 52
+    },
+    {
+      "url": "http://blakes.fr/recette-si-tu-manges-du-bouillon-dawara-en-guyane-tu-reviendras/",
+      "source": "Blake's (Christ-Laur Phillips)",
+      "score": 49
+    },
+    {
+      "url": "https://en.europcar-guyane.com/visit-french-guiana/history-heritage/bouillon-awara",
+      "source": "Europcar Guyane (no author)",
+      "score": 49
+    },
+    {
+      "url": "https://www.un-temoin-en-guyane.com/pques-on-dguste-le-bouillon-d-awara",
+      "source": "Un Témoin en Guyane",
+      "score": 44
+    },
+    {
+      "url": "https://www.jumbocar.com/fr-FR/guyane/blog/culture-traditions/bouillon-awara",
+      "source": "Jumbocar Guyane (no author)",
+      "score": 43
+    },
+    {
+      "url": "https://guide.tripandco.com/quest-ce-quon-mange-le-bouillon-dawara-de-guyane-recette/",
+      "source": "Trip and Co guide (recipe credited to another blog)",
+      "score": 40
+    },
+    {
+      "url": "https://www.lesfoodies.com/gwendy131/recette/le-bouillon-dawara-guyane-plat-traditionnel-paque",
+      "source": "LesFoodies user (Pan Hung Kuet)",
+      "score": 35
+    },
+    {
+      "url": "https://bonnesrecettesdumonde.com/bouillon-dawara-guyanais/",
+      "source": "Bonnes Recettes du Monde (Yves)",
+      "score": 34
+    },
+    {
+      "url": "https://globalfooding.wordpress.com/2013/03/11/awara-broth/",
+      "source": "globalfooding blog",
+      "score": 29
+    },
+    {
+      "url": "https://tibesti-shop.com/recette-bouillon-d-awara/",
+      "source": "Tibesti Shop",
+      "score": 25
+    },
+    {
+      "url": "https://sekaigohan.com/en/recipes/south-america/french-guiana/bouillon-dawara",
+      "source": "Sekai Gohan editorial team",
+      "score": 0,
+      "disqualified": "English rewrite of the Ti Molokoy recipe (cited by the page, same quantities) with generic AI-style text and no named author; use the original"
+    },
+    {
+      "url": "https://lesbonnesrecettes.fr/recette/bouillon-dawara-traditionnel-guyanais-recette-authentique-et-savoureuse-2700",
+      "source": "Les Bonnes Recettes (Bastien)",
+      "score": 0,
+      "disqualified": "Not the traditional dish (no salted meats or vegetables, adds curry leaves); appears generic/generated"
+    },
+    {
+      "url": "https://lacuisinedemamere.fr/recette-bouillon-d-awara/",
+      "source": "La Cuisine de ma Mère",
+      "score": 0,
+      "disqualified": "Content-farm page: beef, carrots, potatoes and '1 awara', no steps in recipe data"
+    }
+  ],
+  "searches": [
+    "sites: Bouillon d'Awara (no matches on Serious Eats, NYT Cooking, ATK, BBC Good Food)",
+    "Bouillon d'Awara recipe French Guiana",
+    "recette bouillon d'awara guyanais traditionnel pâte d'awara",
+    "bouillon d'awara recette ingrédients quantités viande boucanée crevettes crabes pas à pas",
+    "bouyon wara recette grand-mère guyanaise Pâques étapes photos blog cuisine créole pâte de wara",
+    "Guyanese French awara broth recipe step by step photos Creole cook \"awara\" Easter stew homemade",
+    "bouillon d'awara recette 196 flavors OR \"cuisine guyanaise\" blog recette détaillée photos préparation pâte d'awara maison",
+    "awara paste buy USA \"awara\" palm pulp substitute bouillon",
+    "renaudseguier blogspot bouillon d'awara recette Guyane",
+    "\"bouillon d'awara\" recette de famille photos marmite \"pâte d'awara\" cuisinière guyanaise France-Guyane OR 750g OR marmiton",
+    "chef guyanais recette bouillon d'awara Guyane la 1ère comment préparer étapes cuisson proportions"
+  ],
+  "notes": "Winner is in French. Awara paste (pulp of Astrocaryum vulgare) is the defining ingredient and no recipe read offers a substitute; I found no US seller in one search (African palm nut cream is a different palm), so plan on importing it. Concombre piquant, concombre longe, salted pig tail and smoked (boucané) chicken and fish also need sourcing. The winner leaves shrimp and crab out of the ingredient list; the runner-up includes them without amounts. afrik.com, cuisine-decouverte.com, gustosavo.net and matguiden.no returned HTTP 403 and vivreenguyane.com HTTP 500, so they were not scored.",
+  "verification": {
+    "state": "pass",
+    "checkedAt": "2026-12-01T14:16:28.516Z",
+    "winner": {
+      "state": "pass",
+      "status": 200,
+      "name": "Bouillon d’awara"
+    },
+    "runnerUp": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "guyana",
+  "country": "Guyana",
+  "dish": "Pepperpot",
+  "aliases": [
+    "Guyanese Pepperpot",
+    "Pepper Pot"
+  ],
+  "status": "found",
+  "winner": {
+    "url": "https://www.seriouseats.com/guyanese-pepperpot-recipe-5222656",
+    "title": "Guyanese Pepperpot",
+    "source": "Serious Eats (Tiffany Boakye-Korsah)",
+    "score": 75,
+    "scores": {
+      "authenticity": 20,
+      "precision": 18,
+      "testing": 15,
+      "photos": 12,
+      "efficiency": 6,
+      "access": 4
+    },
+    "evidence": {
+      "authenticity": "Cow foot, oxtail and bone-in beef chuck braised with cassareep, cinnamon, clove, thyme, orange peel and wiri wiri peppers; described as a national dish of Guyana. Modern touches: pressure cooker, chicken bouillon, ginger, nutmeg. Author's tie to Guyana not confirmed.",
+      "precision": "Weights on the meats, salt, garlic, sugar, ginger and nutmeg (9 of 15 ingredients counted as weighed); cinnamon and orange peel sized; exact water and cassareep per batch; pressure times of 60/30/30 minutes. Weak doneness cues (only 'brothy but with body'); no Dutch oven size.",
+      "testing": "Serious Eats editorial recipe process; each cut gets its own pressure time. Explanatory article text was not readable (read returns structured data only; WebFetch is blocked for the site).",
+      "photos": "All 5 steps have step images in the structured data; 46 images on the page. Images not visually inspected.",
+      "efficiency": "Stated total 2 hr 35 min, but three sequential pressure-cooker batches add come-up time each round, so the real time is likely longer.",
+      "access": "Cassareep and wiri wiri peppers need a Caribbean grocer or online order; the ingredient lines point to notes for wiri wiri and the meats, whose text was not readable."
+    },
+    "why": "It beat Caribbean Pot on weighed ingredients, per-cut cooking times and test-kitchen backing, while Caribbean Pot has more process photos and a more traditional slow stovetop braise."
+  },
+  "runnerUp": {
+    "url": "https://caribbeanpot.com/simple-guyanese-pepperpot-recipe/",
+    "title": "Simple Guyanese Pepperpot Recipe",
+    "source": "Caribbean Pot (Chris De La Rosa)",
+    "score": 71,
+    "scores": {
+      "authenticity": 20,
+      "precision": 16,
+      "testing": 10,
+      "photos": 14,
+      "efficiency": 8,
+      "access": 3
+    },
+    "evidence": {
+      "authenticity": "Stovetop slow braise of beef and goat with cassareep, wiri wiri, cinnamon, orange peel, thyme; served with plait bread; well-known Caribbean cook.",
+      "precision": "4 lb meat, 1 cup cassareep, 8-12 cups water, 2-inch orange peel; cues such as lightly browned, very gentle simmer, liquid reduced by about three-quarters after about 3 hours. '2 small onions', no pot size.",
+      "testing": "Explains slow cooking over pressure cooking, skimming, keeping peppers whole.",
+      "photos": "11 step-by-step photos (per WebFetch).",
+      "efficiency": "Short, direct method: brown, add everything, simmer.",
+      "access": "Cassareep and wiri wiri with no substitute seen in the fetched text."
+    },
+    "why": "Very good traditional home method with strong photos, but less precise and less tested than the winner."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://www.seriouseats.com/guyanese-pepperpot-recipe-5222656",
+      "source": "Serious Eats",
+      "score": 75
+    },
+    {
+      "url": "https://caribbeanpot.com/simple-guyanese-pepperpot-recipe/",
+      "source": "Caribbean Pot",
+      "score": 71
+    },
+    {
+      "url": "https://www.alicaspepperpot.com/pepperpot-on-christmas-morning/",
+      "source": "Alica's Pepperpot",
+      "score": 63
+    },
+    {
+      "url": "https://cooking.nytimes.com/recipes/1025035-pepperpot",
+      "source": "NYT Cooking (Millie Peartree)",
+      "score": 61
+    },
+    {
+      "url": "https://www.africanbites.com/pepperpot/",
+      "source": "Immaculate Bites",
+      "score": 56
+    },
+    {
+      "url": "https://jehancancook.com/2010/12/just-in-time-for-christmas/",
+      "source": "Jehan Can Cook",
+      "score": 52
+    },
+    {
+      "url": "https://foreignfork.com/guyanese-pepperpot/",
+      "source": "The Foreign Fork",
+      "score": 48
+    }
+  ],
+  "searches": [
+    "sites: Pepperpot",
+    "Guyanese Pepperpot recipe cassareep",
+    "pepperpot recipe",
+    "Guyana Christmas pepperpot authentic traditional recipe Guyanese cook step by step",
+    "caribbeanpot Guyanese pepperpot recipe Chris De La Rosa",
+    "Cynthia Nelson Tastes Like Home Guyanese pepperpot recipe cassareep how to make",
+    "Guyanese pepperpot recipe step by step photos cow heel pigtail \"pepperpot\" Guyanese food blog",
+    "Serious Eats Guyanese Pepperpot Tiffany Boakye-Korsah cow foot cassareep why this recipe works (restricted to seriouseats.com; search refused the domain)",
+    "sites: Guyanese pepperpot cassareep"
+  ],
+  "notes": "The winner needs a pressure cooker or Instant Pot (three separate batches) and yields 4 servings from about 4 lb of bone-in meat. For a traditional stovetop pot, use the runner-up. Cassareep has no real substitute; order it ahead. Metemgee (a Guyanese source) and Chili Pepper Madness returned HTTP 403, so they were not scored.",
+  "verification": {
+    "state": "pass",
+    "checkedAt": "2026-12-01T14:16:29.232Z",
+    "winner": {
+      "state": "pass",
+      "status": 200,
+      "name": "Guyanese Pepperpot"
+    },
+    "runnerUp": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    }
+  }
+}

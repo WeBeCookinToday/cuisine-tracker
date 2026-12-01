@@ -1,0 +1,183 @@
+{
+  "id": "suriname",
+  "country": "Suriname",
+  "dish": "Pom",
+  "aliases": [
+    "Surinaamse pom",
+    "Pom tayer",
+    "Pom tajer",
+    "Surinamese pom"
+  ],
+  "status": "found",
+  "winner": {
+    "url": "https://smaakmenutie.nl/surinaamse-pom/",
+    "title": "Surinaamse pom",
+    "source": "SmaakMenutie (Tim and Erik), in Dutch",
+    "score": 63,
+    "scores": {
+      "authenticity": 18,
+      "precision": 16,
+      "testing": 11,
+      "photos": 9,
+      "efficiency": 8,
+      "access": 1
+    },
+    "evidence": {
+      "authenticity": "Traditional frozen pomtayer layered around stewed chicken thigh, with piccalilly, orange, lemon, celery and Madame Jeanette pepper. The authors say they got the recipe from a cook known for her pom. Context is brief (festive and family dish, tuber from South America); the authors are not presented as Surinamese; laos and ketjap manis are in the filling.",
+      "precision": "Weights for pomtayer (2 kg) and chicken (1.5 kg), jar size for piccalilly (360 g), can size for tomato paste (70 g), 300 ml water, 100 ml orange juice; salt, pepper, celery and lemon juice are loose ('flinke snuf', 'handje', 'scheut'). Oven 150-160 C for 1.5-2 h. Cues: chicken soft after 30 min, top golden brown and slightly firm, skewer comes out with nothing sticking. Pan is only 'a large oven dish (or 2 smaller)'.",
+      "testing": "Article says it was extensively tested and tasted before publishing. Gives reasons for thigh over breast (stays moist), tayer (absorbs moisture and flavor), piccalilly (signature taste) and generous jus (keeps it moist). Rating 3.5 from 185 ratings.",
+      "photos": "In-article images sit at ingredients, chicken filling, seasoned tayer mix, into the oven and browned top, plus a serving shot. Files are lazy-loaded, so their content is inferred from alt text and placement and was not visually confirmed.",
+      "efficiency": "Stated 1 h prep plus 1.5 h cook (2.5 h total) is realistic, though the bake can run to 2 h; chicken stews while the tayer is mixed; overnight thaw is flagged up front.",
+      "access": "Frozen pomtayer (Dutch brands Lufo or Rens), Dutch/Surinamese piccalilly and Madame Jeanette pepper are hard to find in the US. No substitute for pomtayer; only adjuma for the pepper."
+    },
+    "why": "It beat The Dutch Table by using the real root with weighed main ingredients, a doneness test, stage photos and stated testing, where the runner-up is a less detailed potato version."
+  },
+  "runnerUp": {
+    "url": "https://www.thedutchtable.com/2013/04/pom.html",
+    "title": "Pom (Surinamese Chicken Dish)",
+    "source": "The Dutch Table (Nicole Holten), in English",
+    "score": 52,
+    "scores": {
+      "authenticity": 15,
+      "precision": 12,
+      "testing": 6,
+      "photos": 6,
+      "efficiency": 8,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Explains the festive role and Jewish roots, but uses shredded potato with turmeric instead of pomtayer and corned beef instead of Surinamese salt beef.",
+      "precision": "Cups and spoons, 2 lb chicken, 4 oz corned beef, '6 medium potatoes'; 350 F for about 1 hour until deep golden; no pan size; water missing from the ingredient list.",
+      "testing": "First published in Dutch, the mag; little reasoning beyond recommending a mealy potato.",
+      "photos": "A header photo and about three further images; stages not confirmed.",
+      "efficiency": "Short, direct method with a 15-minute simmer and 1-hour bake.",
+      "access": "Everything is available at a US grocery."
+    },
+    "why": "It is the easiest English version to cook in the US, but it swaps out the defining root and gives fewer cues."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://smaakmenutie.nl/surinaamse-pom/",
+      "source": "SmaakMenutie",
+      "score": 63
+    },
+    {
+      "url": "https://www.thedutchtable.com/2013/04/pom.html",
+      "source": "The Dutch Table",
+      "score": 52
+    },
+    {
+      "url": "https://www.murielskitchen.org/pom-a-suriname-classic/",
+      "source": "Muriel's Kitchen",
+      "score": 49
+    },
+    {
+      "url": "https://theindigokitchen.com/vegan-surinamese-pom/",
+      "source": "the indigo kitchen (vegan tofu version, step photos, gives taro as substitute)",
+      "score": 49
+    },
+    {
+      "url": "https://soulfood.nl/en/Surinamese-pom/",
+      "source": "Soulfood (Jurino Ignacio, Super Dushi Chef)",
+      "score": 48
+    },
+    {
+      "url": "https://yourfoodbestie.com/yfb-recipe/pom/",
+      "source": "Your Food Bestie",
+      "score": 47
+    },
+    {
+      "url": "https://www.maxvandaag.nl/sessies/themas/eten-drinken/surinaamse-pom-van-surimam/",
+      "source": "MAX Vandaag (SuriMAM)",
+      "score": 46
+    },
+    {
+      "url": "https://surecepten.nl/surinaamse-pom/",
+      "source": "SU Recepten (no named author)",
+      "score": 45
+    },
+    {
+      "url": "https://www.fajalobi.nl/pom-populairst-sandhia-s-ovengerecht",
+      "source": "Faja Lobi (Sandhia; relies on a branded stir-fry mix, stated total time 30 min is far too low)",
+      "score": 44
+    },
+    {
+      "url": "https://www.jumbo.com/recepten/surinaamse-pom-1454547-7",
+      "source": "Jumbo (credited to Smulweb)",
+      "score": 41
+    },
+    {
+      "url": "https://www.suricepten.nl/surinaamse-pom-ovengerecht/",
+      "source": "Suricepten",
+      "score": 39
+    },
+    {
+      "url": "https://www.internationalcuisine.com/pom/",
+      "source": "International Cuisine (potato-egg crust, coconut milk, chicken breast)",
+      "score": 37
+    },
+    {
+      "url": "https://wahnamhong.nl/recepten/surinaamse_pom/",
+      "source": "Wah Nam Hong",
+      "score": 36
+    },
+    {
+      "url": "https://www.thefooddictator.com/hirshon-surinamese-chicken-potato-casserole-pom/",
+      "source": "The Food Dictator",
+      "score": 36,
+      "disqualified": "Steps largely repeat the International Cuisine text nearly word for word"
+    },
+    {
+      "url": "https://blessedbeyondwords.com/surinamese-pom/",
+      "source": "Blessed Beyond Words",
+      "score": 25,
+      "disqualified": "Appears to be content-farm text: generic, no process photos, page padded with unrelated gambling links"
+    },
+    {
+      "url": "https://www.sandpcentral.org/single-post/2018/12/28/Pom-Surinam-Potato-Dish",
+      "source": "S&P Central (Mrs. J. Emanuel's version via Karin Vaneker)",
+      "score": 30,
+      "disqualified": "No ingredient amounts for most items"
+    },
+    {
+      "url": "https://frenchletters.wordpress.com/2008/09/02/pom-pom-pomtayer/",
+      "source": "French Letters (Abra Bennett)",
+      "score": 15,
+      "disqualified": "No ingredient amounts or method"
+    }
+  ],
+  "searches": [
+    "sites: Pom",
+    "sites: Surinamese pom",
+    "Surinamese pom recipe pomtajer chicken",
+    "Surinaamse pom recept pomtajer kip origineel",
+    "Pom recipe Suriname malanga yautia substitute oven dish",
+    "authentic Surinamese pom recipe grandmother step by step photos",
+    "recept Surinaamse pom stap voor stap met foto's pomtajer zoutvlees piccalilly",
+    "Surinaamse pom recept met foto's per stap zelfgemaakt blog sinaasappelsap kip zoutvlees \"pom\" bereiding goudbruin",
+    "uitpaulineskeuken OR leukerecepten OR francescakookt Surinaamse pom recept",
+    "how to make Surinamese pom with frozen grated malanga, orange juice, piccalilli, salt beef",
+    "Saveur OR \"Food52\" OR \"Atlas Obscura\" Surinamese pom recipe Karin Vaneker",
+    "\"pom\" Surinaams recept \"pomtajer\" blog \"zo maak je\" stappen foto's oma's recept Surinaamse kookblog",
+    "196flavors pom Suriname pomtajer recipe Vera Abitbol",
+    "vegetarianduck pom pomtayer recipe Mark Amsterdam Surinamese chicken casserole"
+  ],
+  "notes": "Borderline win (63): the winner is in Dutch, metric, and its process photos could not be visually confirmed. US substitute for pomtayer: frozen grated yautia/malanga (other search sources name it; the winner page does not), and thaw it before mixing. The test kitchens had no recipe. Not read: 196flavors (https://www.196flavors.com/suriname-pom/ timed out on every attempt; worth opening by hand as an English option), Arousing Appetites (fetch failed), and Allerhande's potato pom (HTTP 403).",
+  "verification": {
+    "state": "pass",
+    "checkedAt": "2026-12-01T14:16:41.479Z",
+    "winner": {
+      "state": "pass",
+      "status": 200,
+      "name": "Surinaamse pom",
+      "rating": 3.5,
+      "ratingCount": 185
+    },
+    "runnerUp": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    }
+  }
+}

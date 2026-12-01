@@ -1,0 +1,182 @@
+{
+  "id": "seychelles",
+  "country": "Seychelles",
+  "dish": "Octopus Curry",
+  "aliases": [
+    "Kari Zourit",
+    "Cari Zourit",
+    "Kari Koko Zourit",
+    "Zourite curry coco",
+    "Seychellois Octopus Curry",
+    "Kari koko ourit"
+  ],
+  "status": "none-found",
+  "winner": {
+    "url": "https://www.un-peu-gay-dans-les-coings.eu/2025/08/curry-de-poulpe-et-daubergines-des-iles.html",
+    "title": "Curry de poulpe et d'aubergines des îles (Kadon Gamson)",
+    "source": "Un peu gay dans les coings (Syll), adapted from Von Diaz, Islas",
+    "score": 52,
+    "scores": {
+      "authenticity": 17,
+      "precision": 14,
+      "testing": 8,
+      "photos": 2,
+      "efficiency": 7,
+      "access": 4
+    },
+    "evidence": {
+      "authenticity": "Credited adaptation of the Seychellois octopus curry in Von Diaz's cookbook Islas, with homemade massale, coconut milk, eggplant and coconut oil. Author is in Brussels, not Seychellois, and added eggplant, cut coconut milk and adjusted the spice blend. Cinnamon leaves and curry leaves are absent.",
+      "precision": "Octopus just under 1 kg, 500 ml coconut milk, 9-spice massale in teaspoons; no gram weights otherwise; cues for onion (starting to colour) and eggplant (very soft); steaming over 1 hour or 15 minutes under pressure; no octopus tenderness test, no curry simmer time, no pot size.",
+      "testing": "Author cooked it once, reports success and explains proportion changes; starts from a published cookbook recipe; little food-science reasoning.",
+      "photos": "About 4 images that appear to show the finished curry; no captioned process shots.",
+      "efficiency": "Simple sequence; massale can be mixed while the octopus steams.",
+      "access": "All items obtainable in the US; ready-made massale or mild curry powder offered as a shortcut; regular eggplant allowed in place of Japanese."
+    },
+    "why": "It edged the Taste&Travel version on a fully measured spice blend, traditional massale base and no obvious copy errors."
+  },
+  "runnerUp": {
+    "url": "https://tasteandtravelmagazine.com/2017/09/seychellois-octopus-curry/",
+    "title": "Seychellois Octopus Curry",
+    "source": "Taste&Travel Magazine (Nathan Fong)",
+    "score": 51,
+    "scores": {
+      "authenticity": 18,
+      "precision": 13,
+      "testing": 6,
+      "photos": 1,
+      "efficiency": 8,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Intro covers reef octopus fishing and Indian and African influence on this Creole one-pot staple; cinnamon, saffron, masala, coconut milk, eggplant; no cinnamon or curry leaves.",
+      "precision": "2 lb octopus, 4 cups coconut milk, spoon measures; '1 onion', '1 large eggplant'; about 30 min until tender, 15 min, 5-8 min until eggplant tender and sauce thickened; no pan size. Ginger is in the method but not the ingredient list, and a stray 'halibut' instruction appears.",
+      "testing": "Magazine recipe with a named food writer; no explanation of why.",
+      "photos": "No process photos visible.",
+      "efficiency": "Short, direct method.",
+      "access": "Everything available at a US grocery or fishmonger; saffron optional."
+    },
+    "why": "Best English option, but its ingredient list and method contain errors."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://www.un-peu-gay-dans-les-coings.eu/2025/08/curry-de-poulpe-et-daubergines-des-iles.html",
+      "source": "Un peu gay dans les coings (French, adapted from Von Diaz)",
+      "score": 52
+    },
+    {
+      "url": "https://tasteandtravelmagazine.com/2017/09/seychellois-octopus-curry/",
+      "source": "Taste&Travel Magazine (Nathan Fong)",
+      "score": 51
+    },
+    {
+      "url": "https://naptimeprepcook.wordpress.com/2020/05/18/seychelles-%F0%9F%87%B8%F0%9F%87%A8-octopus-coconut-curry/",
+      "source": "Naptime Prep Cook (adapted from Serious Eats and Hopscotch the Globe; pressure cooker and seared octopus)",
+      "score": 49
+    },
+    {
+      "url": "https://www.tastesfromtheroad.com/post/octopus-curry-from-the-seychelles",
+      "source": "Taste from the Road (Ben Pierce Jones)",
+      "score": 48
+    },
+    {
+      "url": "https://www.truly-seychelles.com/cuisine",
+      "source": "Truly Seychelles",
+      "score": 47
+    },
+    {
+      "url": "https://www.dimasharif.com/recipes/octopus-curry-in-coconut-milk/",
+      "source": "Dima Sharif (learned from a villa cook on Mahe)",
+      "score": 46
+    },
+    {
+      "url": "https://chefbolek.blogspot.com/2025/02/around-world-in-80-dishes-seychelles.html?m=1",
+      "source": "Chef Bolek (recipe credited to Tourism Seychelles)",
+      "score": 44
+    },
+    {
+      "url": "https://plaisiretequilibre.com/2016/04/01/zourite-curry-coco-poulpe-au-lait-de-coco/",
+      "source": "Plaisir et Equilibre (French, adapted from Karibo Sakafo)",
+      "score": 44
+    },
+    {
+      "url": "https://travel-and-treasures.com/seychelles-octopus-curry/",
+      "source": "Travel & Treasures",
+      "score": 41
+    },
+    {
+      "url": "https://www.indian-ocean.com/seychelles-octopus-curry-with-coconut-milk/",
+      "source": "indian-ocean.com",
+      "score": 41
+    },
+    {
+      "url": "https://www.varietycruises.com/news/seychelles-octopus-curry",
+      "source": "Variety Cruises",
+      "score": 36
+    },
+    {
+      "url": "https://spotcovery.com/how-to-prepare-octopus-curry/",
+      "source": "Spotcovery",
+      "score": 31
+    },
+    {
+      "url": "https://www.sbs.com.au/food/recipe/octopus-curry/m5xwilfnp",
+      "source": "SBS Food",
+      "score": 0,
+      "disqualified": "Mauritian tomato-based octopus curry, not the Seychellois dish"
+    },
+    {
+      "url": "https://app.ckbk.com/recipe/isla15259c03s001ss002r011/seychellois-octopus-curry",
+      "source": "ckbk (Von Diaz, Islas)",
+      "score": 0,
+      "disqualified": "Paywalled: ingredients visible but no method steps"
+    },
+    {
+      "url": "https://culinarycreationss.com/recipe/kari-zourit-octopus-coconut-curry",
+      "source": "CulinaryCreationss",
+      "score": 0,
+      "disqualified": "Signs of AI-generated SEO content: duplicated recipe, keyword stuffing, empty step"
+    },
+    {
+      "url": "https://www.theflavorvortex.com/international-cooking-food-from-seychelles/",
+      "source": "The Flavor Vortex",
+      "score": 0,
+      "disqualified": "No ingredient amounts; cook-through of the Taste from the Road recipe"
+    }
+  ],
+  "searches": [
+    "sites: Octopus Curry",
+    "sites: Seychellois octopus",
+    "Seychelles octopus curry recipe coconut milk",
+    "kari koko zourit recipe Seychellois",
+    "cari zourit seychellois recette lait de coco",
+    "zourit coco Seychelles recette kari ourite créole",
+    "octopus curry recipe Seychellois kari zourit authentic Creole cook",
+    "Seychellois octopus curry eggplant cinnamon leaves recipe from Seychelles chef grandmother",
+    "Von Diaz Islas \"Seychellois Octopus Curry\" Kadon Gamson recipe",
+    "\"octopus curry\" Seychelles recipe step by step photos massalé coconut milk food blog zourit",
+    "Seychelles octopus curry recipe Saveur OR \"Food52\" OR \"196 flavors\" zourit",
+    "Seychellois chef octopus curry recipe \"kari zourit\" Seychelles Nation OR cookbook cinnamon leaf massalé tender octopus method",
+    "Hopscotch the Globe Seychelles octopus coconut curry recipe",
+    "Von Diaz Islas octopus curry massalé recipe excerpt coconut milk cardamom Japanese eggplant \"Von Diaz\"",
+    "\"cari zourite\" OR \"kari zourit\" Seychelles recipe octopus curry blog Creole family",
+    "recette curry de poulpe des Seychelles aubergine feuille de cannelle massalé",
+    "Seychellois chef Marcus Jean-Baptiste OR Christelle Verheyden octopus curry recipe Seychelles"
+  ],
+  "notes": "No readable recipe reached 60; all lack process photos and most lack testing evidence. The strongest source is probably Von Diaz's Seychellois Octopus Curry in the cookbook Islas (listed on ckbk, method paywalled), worth getting from a library or ckbk. The top-scoring free page is a French adaptation of it. For English, use the Taste&Travel version (add the ginger its ingredient list omits) and consider cinnamon leaf and curry leaves as in Truly Seychelles. Several tourism-style versions list implausible saffron amounts (15 g or 3 tablespoons). The International Cuisine page returned HTTP 403 and was not evaluated.",
+  "verification": {
+    "state": "warn",
+    "reason": "page loads but has no Recipe structured data",
+    "checkedAt": "2026-12-01T16:47:04.777Z",
+    "winner": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    },
+    "runnerUp": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    }
+  }
+}

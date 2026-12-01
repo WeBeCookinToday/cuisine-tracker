@@ -1,0 +1,187 @@
+{
+  "id": "sao-tome",
+  "country": "Sao Tome and Principe",
+  "dish": "Grilled Fish with Breadfruit",
+  "aliases": [
+    "Peixe grelhado com fruta-pão",
+    "Peixe grelhado à moda da terra",
+    "Peixe assado com fruta-pão",
+    "Barriga de peixe (grilled fish belly, served with breadfruit, rice or manioc)"
+  ],
+  "status": "found",
+  "winner": {
+    "url": "https://www.seriouseats.com/whole-grilled-fish-recipe-11744350",
+    "title": "Whole Grilled Fish",
+    "source": "Serious Eats (Daniel Gritzer)",
+    "score": 70,
+    "scores": {
+      "authenticity": 8,
+      "precision": 20,
+      "testing": 16,
+      "photos": 12,
+      "efficiency": 9,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Generic whole-fish grilling method with a Mediterranean olive compote. No mention of Sao Tome. Core technique (scaled, gutted whole white fish over charcoal) matches the dish; the sauce and cavity stuffing do not.",
+      "precision": "Four 1-lb (450 g) fish named by species; sauce amounts by weight or volume; one chimney of charcoal on one side, 5 min preheat; cues: bottom browned about 5 min, lifts easily, 135F (57C) at thickest part, move to cool side if skin chars, 5 min rest. Salt and stuffing amounts unspecified; charcoal only.",
+      "testing": "Serious Eats recipe by Daniel Gritzer; steps include the lift test for sticking, a thermometer target and a fallback for charring. Longer explanation not visible in read output and WebFetch could not load the site.",
+      "photos": "All 5 steps carry an image in the structured data; 66 images on page. Not visually confirmed.",
+      "efficiency": "45 min total; sauce can be made while the charcoal lights.",
+      "access": "All items at a US grocery or fish counter (sea bass, branzino or porgy)."
+    },
+    "why": "Beat the ATK charcoal snapper on step photos and a thermometer target; no Santomean source gave enough amounts or cues to compete."
+  },
+  "runnerUp": {
+    "url": "https://www.americastestkitchen.com/recipes/3468-charcoal-grilled-whole-red-snapper",
+    "title": "Charcoal-Grilled Whole Red Snapper",
+    "source": "America's Test Kitchen",
+    "score": 66,
+    "scores": {
+      "authenticity": 10,
+      "precision": 19,
+      "testing": 17,
+      "photos": 6,
+      "efficiency": 9,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Plain fish, oil, salt, pepper, lemon over charcoal; closer to the island's simple grilled fish than an olive sauce, but no Santomean context.",
+      "precision": "Two 1 1/2-lb snappers, 3 tbsp oil, 6 quarts charcoal; strong cues (grey ash, browned and crisp 6-7 min, flesh no longer translucent). No internal temperature; salt 'generously'.",
+      "testing": "ATK test kitchen; description frames why simple grilled fish often fails. Paywalled by schema.",
+      "photos": "Steps refer to illustrations; no step images in structured data.",
+      "efficiency": "Four lean steps.",
+      "access": "Red snapper and pantry items."
+    },
+    "why": "Very reliable and simple, but fewer visible process images and no thermometer cue."
+  },
+  "companions": [
+    {
+      "part": "roasted breadfruit",
+      "url": "https://www.seriouseats.com/jamaican-breadfruit-recipe-8407277",
+      "title": "Jamaican Roasted Breadfruit",
+      "source": "Serious Eats (Michelle and Suzanne Rousseau)",
+      "score": 77,
+      "why": "Ember-roasting whole until charred matches the Santomean bonfire method, with a 3-4 lb size, gas/charcoal/oven options, skewer doneness test and 5 step images.",
+      "check": "pass"
+    },
+    {
+      "part": "Santomean seasoning and baste for the fish",
+      "url": "https://saboresdesaotome.blogspot.com/2017/08/peixe-grelhado-moda-da-terra-stp.html",
+      "title": "Peixe grelhado à moda da terra STP",
+      "source": "Sabores de São Tomé e Príncipe (Anastacia M.C.)",
+      "score": 41,
+      "why": "The only Santomean first-hand recipe found: salt, pepper, cumin, lime, 3 garlic cloves, 1 tbsp malagueta, 1 tbsp tomato paste and a little olive oil, basted over a very hot grill.",
+      "check": "warn"
+    }
+  ],
+  "candidates": [
+    {
+      "url": "https://www.seriouseats.com/whole-grilled-fish-recipe-11744350",
+      "source": "Serious Eats (Daniel Gritzer)",
+      "score": 70
+    },
+    {
+      "url": "https://www.americastestkitchen.com/recipes/3468-charcoal-grilled-whole-red-snapper",
+      "source": "America's Test Kitchen",
+      "score": 66
+    },
+    {
+      "url": "https://www.seriouseats.com/grilled-whole-fish-brazilian-molho",
+      "source": "Serious Eats (Michael Harlan Turkell)",
+      "score": 59
+    },
+    {
+      "url": "https://cooking.nytimes.com/recipes/1017574-roasted-or-grilled-whole-fish-with-tomato-vinaigrette",
+      "source": "NYT Cooking (David Tanis)",
+      "score": 52
+    },
+    {
+      "url": "https://www.finedininglovers.com/explore/recipes/whole-grilled-tilapia-zoe-adjonyoh",
+      "source": "Fine Dining Lovers (Zoe Adjonyoh)",
+      "score": 49
+    },
+    {
+      "url": "https://africanbites.com/grill-tilapiaafrican-style",
+      "source": "Immaculate Bites",
+      "score": 45
+    },
+    {
+      "url": "https://saboresdesaotome.blogspot.com/2017/08/peixe-grelhado-moda-da-terra-stp.html",
+      "source": "Sabores de São Tomé e Príncipe",
+      "score": 41
+    },
+    {
+      "url": "https://saboresdesaotome.blogspot.com/2017/08/peixe-grelhado-stp.html",
+      "source": "Sabores de São Tomé e Príncipe (near-identical second post, seen via the blog's 2017 index)",
+      "score": 40
+    },
+    {
+      "url": "https://www.jamieoliver.com/recipes/fish/whole-red-snapper",
+      "source": "Jamie Oliver",
+      "score": 48,
+      "disqualified": "Not the dish: Caribbean-inspired pan-seared and oven-roasted snapper with fried breadfruit beignets"
+    },
+    {
+      "url": "https://foodieatlas.com/sao-tome-and-principe/peixe-grelhado/",
+      "source": "FoodieAtlas",
+      "score": 36,
+      "disqualified": "Appears to be a generated content farm: brand byline only, generic text, paprika/oregano seasoning with no Santomean sourcing; no breadfruit"
+    },
+    {
+      "url": "https://www.seriouseats.com/jamaican-breadfruit-recipe-8407277",
+      "source": "Serious Eats (breadfruit companion)",
+      "score": 77,
+      "disqualified": "Breadfruit only; recorded as companion"
+    },
+    {
+      "url": "https://caribbeanpot.com/roast-breadfruit-with-saltfish/",
+      "source": "CaribbeanPot (Chris De La Rosa)",
+      "score": 62,
+      "disqualified": "Breadfruit with saltfish, not grilled fish"
+    },
+    {
+      "url": "https://healthiersteps.com/roast-breadfruit",
+      "source": "Healthier Steps",
+      "score": 41,
+      "disqualified": "Breadfruit only, oven method"
+    },
+    {
+      "url": "https://blacfoundation.org/sumthin-good-sao-tome-frutapao-breadfruit/",
+      "source": "BLAC Foundation",
+      "score": 30,
+      "disqualified": "No ingredient amounts; a description of Santomean breadfruit roasting, useful as context only"
+    }
+  ],
+  "searches": [
+    "sites: Grilled Fish with Breadfruit",
+    "sites: breadfruit",
+    "sites: grilled whole fish",
+    "Sao Tome grilled fish with breadfruit recipe",
+    "peixe grelhado com fruta-pão receita São Tomé e Príncipe",
+    "grilled fish and breadfruit recipe",
+    "\"fruta-pão\" \"peixe grelhado\" São Tomé receita molho no fogo",
+    "Santomean grilled fish breadfruit recipe barriga de peixe",
+    "how to roast breadfruit on the grill step by step",
+    "Portuguese grilled whole fish recipe peixe grelhado garlic lemon olive oil step by step photos",
+    "West African grilled whole fish recipe Immaculate Bites OR Chef Lola grilled fish",
+    "\"São Tomé\" OR \"santomense\" peixe grelhado fruta-pão assada receita ingredientes andala malagueta"
+  ],
+  "notes": "No tested recipe for the Santomean version was found. To cook it: use the Serious Eats grilling method, swap its olive compote and stuffing for the Santomean seasoning/baste from the Sabores de São Tomé post (lime, garlic, cumin, malagueta, tomato paste, olive oil), and serve with the Serious Eats ember-roasted breadfruit. The winner's authenticity score is low for that reason. Breadfruit in the US is mostly found at Caribbean, Latin or Pacific Islander markets, and the companion lists no substitute. Malagueta can be replaced with another hot chile (scout's suggestion, not from the source). 54flavours.com redirected to a Zscaler gateway page and was not followed. Serious Eats pages could not be opened with WebFetch, and WebFetch got HTTP 403 on Immaculate Bites, so photos there rest on the read signals.",
+  "verification": {
+    "state": "pass",
+    "checkedAt": "2026-12-01T16:47:04.092Z",
+    "winner": {
+      "state": "pass",
+      "status": 200,
+      "name": "Whole Grilled Fish"
+    },
+    "runnerUp": {
+      "state": "pass",
+      "status": 200,
+      "name": "Charcoal-Grilled Whole Red Snapper",
+      "rating": 4,
+      "ratingCount": 7
+    }
+  }
+}

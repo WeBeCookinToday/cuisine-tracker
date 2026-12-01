@@ -1,0 +1,148 @@
+{
+  "id": "timor-leste",
+  "country": "Timor-Leste",
+  "dish": "Batar Daan",
+  "aliases": [
+    "Batar da'an",
+    "Batar Da'An",
+    "Batar da'an ho lakeru",
+    "Pumpkin, corn and mung bean stew"
+  ],
+  "status": "none-found",
+  "winner": {
+    "url": "https://www.sbs.com.au/food/recipe/pumpkin-corn-mung-bean-stew/93xuq8t5g",
+    "title": "Pumpkin, corn and mung bean stew (Batar da'an ho lakeru)",
+    "source": "SBS Food (Adam Liaw)",
+    "score": 58,
+    "scores": {
+      "authenticity": 20,
+      "precision": 14,
+      "testing": 11,
+      "photos": 0,
+      "efficiency": 8,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Mung beans, peanuts, pumpkin and corn simmered in water with onion, garlic and tomato. Headnote mentions piles of multicoloured corn in Timor-Leste, says families each make it differently and that other beans or dried corn are used. Author is a recognized Asian home-cooking writer, not Timorese; context is brief.",
+      "precision": "Grams and cups for mung beans (200 g), peanuts (80 g) and corn (400 g); 3 tbsp oil, about 1 litre water, 2 cm pumpkin cubes. Whole butternut, onion and tomato are unsized. 'Large saucepan', medium heat. Aromatics are timed only (4 min, 1 min); one cue at the end ('softened and the stew has thickened').",
+      "testing": "Extract from a published cookbook (Asian Home Cooking, Hardie Grant) run by SBS Food. No explanation of ratios or technique and no testing notes.",
+      "photos": "One hero shot of the finished stew; no process photos.",
+      "efficiency": "Three steps, one pot, stated 15 min prep and 30 min cook match the steps. Overnight soak is in step 1 but not in the stated times.",
+      "access": "Everything is at a US grocery (dried mung beans may need the Asian or Indian aisle; raw skinless peanuts). Butternut squash is the named pumpkin."
+    },
+    "why": "It ties or narrowly beats Emma Jackson's blog (57) on much better authority, authenticity and precision, though it has no process photos and falls just short of 60."
+  },
+  "runnerUp": {
+    "url": "http://foodsoftheworld-emmajackson.blogspot.com/2015/01/east-timor-batar-daan.html",
+    "title": "East Timor - Batar Da'an",
+    "source": "Foods of the World (Emma Jackson)",
+    "score": 57,
+    "scores": {
+      "authenticity": 15,
+      "precision": 11,
+      "testing": 5,
+      "photos": 13,
+      "efficiency": 8,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Plain mung beans, corn, squash, onion, garlic and water, no added spices. No Timorese author and almost no dish context (only a note on the country's name).",
+      "precision": "Cups for corn, mung beans, squash and water; '1 onion', oil amount not given, no pan size or heat level. Cues: beans 'almost soft', onion soft, simmer about 15 min until water has mostly cooked off and slightly thickened.",
+      "testing": "Cooked once at home and reported tasty; no reasoning.",
+      "photos": "Eight numbered step photos in the post body, placed between soaking, chopping, sauteing, adding, simmering and the end (filenames and placement seen; images not viewed).",
+      "efficiency": "Short, no wasted steps.",
+      "access": "All common US grocery items."
+    },
+    "why": "Best process-photo coverage among the simple mung-bean versions, but thin on precision and reasoning."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://www.sbs.com.au/food/recipe/pumpkin-corn-mung-bean-stew/93xuq8t5g",
+      "source": "SBS Food (Adam Liaw)",
+      "score": 58
+    },
+    {
+      "url": "http://foodsoftheworld-emmajackson.blogspot.com/2015/01/east-timor-batar-daan.html",
+      "source": "Foods of the World (Emma Jackson)",
+      "score": 57
+    },
+    {
+      "url": "https://cookingwithalisa.com/batar-daan-bean-corn-squash-stew-east-timor/",
+      "source": "Cooking With Alisa (full process photos; canned kidney and black beans instead of mung; the written steps never say when to add the squash)",
+      "score": 56
+    },
+    {
+      "url": "https://www.196flavors.com/east-timor-batar-daan/",
+      "source": "196 flavors (Mike Benayoun); lb weights and doneness cues, finished-dish photos only",
+      "score": 55
+    },
+    {
+      "url": "https://dalonthetable.blog/2025/10/15/pulses-in-timorese-cuisine/",
+      "source": "Dalonthetable (gram weights and step photos; coconut milk listed but never used in the method)",
+      "score": 55
+    },
+    {
+      "url": "https://amcarmenskitchen.com/2021/03/03/batar-daan-pumpkin-corn-and-mung-bean-stew/",
+      "source": "amcarmen's kitchen (adapted from 196 flavors; adds an hour-long homemade stock and moringa)",
+      "score": 51
+    },
+    {
+      "url": "https://foreignfork.com/vegetable-medley/",
+      "source": "The Foreign Fork (roasts the squash separately, adds spice powders, shortcut version)",
+      "score": 50
+    },
+    {
+      "url": "https://www.crsricebowl.org/recipes/batar-daan-timor-leste",
+      "source": "CRS Rice Bowl (canned kidney beans, no mung beans)",
+      "score": 44
+    },
+    {
+      "url": "https://www.yesandyes.org/2015/04/kitchen-globetrotter-east-timor-batar.html",
+      "source": "Yes and Yes (Heidi Larson; adapted from CRS, white beans and cilantro)",
+      "score": 43
+    },
+    {
+      "url": "https://martymadeit.com/2024/03/23/176-timor-batar-daan-pumpkin-and-corn-dish/",
+      "source": "Marty Made It",
+      "score": 43,
+      "disqualified": "Re-post of the internationalcuisine.com recipe"
+    },
+    {
+      "url": "https://thehungarybuddha.com/2013/08/29/batar-daan-expected-squash-bean-and-corn-stew/",
+      "source": "The Hungary Buddha (adapted from CRS; white beans, cilantro, Tabasco)",
+      "score": 36
+    },
+    {
+      "url": "https://www.theflavorvortex.com/international-cooking-food-from-timor-leste/",
+      "source": "The Flavor Vortex (adapted from SBS)",
+      "score": 0,
+      "disqualified": "No ingredient amounts"
+    }
+  ],
+  "searches": [
+    "sites: Batar Daan (no matches on Serious Eats, NYT Cooking, ATK, BBC Good Food)",
+    "Batar Daan recipe Timor-Leste",
+    "batar da'an receita Timor milho feijão abóbora",
+    "East Timorese corn mung bean pumpkin stew recipe",
+    "batar da'an recipe Timorese cook mung beans pumpkin traditional \"Timor\" chef family recipe",
+    "\"batar daan\" receita timorense feijão mungo abóbora milho amendoim modo de preparo",
+    "Timor-Leste nutrition recipe book \"batar da'an\" HIAM Health OR \"Timor Food Lab\" OR Agora recipe corn beans pumpkin",
+    "resepi \"batar daan\" masakan Timor Leste jagung kacang hijau labu"
+  ],
+  "notes": "Nothing reached 60; the SBS Adam Liaw recipe (58) is the practical pick if the dish is to be cooked anyway. Weigh the squash yourself: SBS says only '1 butternut pumpkin' (196 flavors uses 2 lb squash with 2/3 lb dried mung beans and 1 lb corn). internationalcuisine.com has a version but returned HTTP 403, so it was not read or used. Two Tetum-language institutional books may contain a Timorese version but could not be checked: the UNICEF recipe book (https://www.unicef.org/timorleste/media/5226/file/Recipe%20Book%20(Tetum)_compressed%20%20.pdf, too large to fetch) and the WFP school feeding recipe book (https://www.wfp.org/publications/timor-leste-school-feeding-recipe-book-2023-reseita-merenda-eskolar, landing page does not mention batar da'an; PDF not read).",
+  "verification": {
+    "state": "pass",
+    "checkedAt": "2026-11-30T20:57:14.398Z",
+    "winner": {
+      "state": "pass",
+      "status": 200,
+      "name": "Pumpkin, corn and mung bean stew (Batar da’an ho lakeru)"
+    },
+    "runnerUp": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    }
+  }
+}

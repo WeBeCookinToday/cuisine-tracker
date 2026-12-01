@@ -1,0 +1,166 @@
+{
+  "id": "saint-lucia",
+  "country": "Saint Lucia",
+  "dish": "Green Fig and Saltfish",
+  "aliases": [
+    "Green Figs and Saltfish",
+    "Salt Fish and Green Fig",
+    "Green Banana and Saltfish"
+  ],
+  "status": "found",
+  "winner": {
+    "url": "https://caribbeanpot.com/green-fig-cooking-banana-with-saltfish/",
+    "title": "Green Fig (cooking banana) With Saltfish",
+    "source": "CaribbeanPot (Chris De La Rosa)",
+    "score": 70,
+    "scores": {
+      "authenticity": 20,
+      "precision": 14,
+      "testing": 11,
+      "photos": 13,
+      "efficiency": 8,
+      "access": 4
+    },
+    "evidence": {
+      "authenticity": "Trinidad-born Caribbean cookbook author; post is framed as a tribute to the people of St Lucia and explains the 'fig' naming. Saltfish, green fig, coconut oil, onion, garlic, scallion, tomato and bird's eye peppers. Not a St Lucian author.",
+      "precision": "2 lb green bananas, 1/2 lb boned salt cod, 2 tbsp coconut oil, volumes or counts for the rest. Wide saucepan, heat levels, banana boil 10-12 min, final heating 4-6 min. Few doneness cues (soften aromatics, heat through). Desalting is only 'boil or soak' with no times, deferring to a video.",
+      "testing": "Experienced author (site since 2009); explains unsalted banana water (traditionally 3/4 tsp salt), frying cod first to flavor the oil, boiling before peeling, whole vs cut peppers for heat.",
+      "photos": "WebFetch counted 14 distinct images, about 11 placed alongside the steps (boiling, peeling, cod, aromatics, bananas, coating). No captions, so step mapping is inferred from placement.",
+      "efficiency": "Short, direct method; cod and base can be done while bananas boil and cool. Stated step times are modest.",
+      "access": "Green cooking bananas, salt cod and bird's eye peppers (optional) are findable in US groceries; notes the bananas may be labeled 'Green Cooking Bananas'; any oil may be substituted."
+    },
+    "why": "Beat the Nina Compton recipe on process photos (about 11 stage shots against none), although Compton's is more authentic and more precise."
+  },
+  "runnerUp": {
+    "url": "https://oxfordamerican.org/magazine/issue-128-spring-2025/nina-compton-from-st-lucia-to-louisiana",
+    "title": "Green Fig and Saltfish",
+    "source": "Oxford American (Nina Compton with Osayi Endolyn, excerpt from 'Kwéyòl / Creole', Clarkson Potter 2025)",
+    "score": 65,
+    "scores": {
+      "authenticity": 24,
+      "precision": 18,
+      "testing": 12,
+      "photos": 0,
+      "efficiency": 7,
+      "access": 4
+    },
+    "evidence": {
+      "authenticity": "St Lucian-born chef (from Moulin à Vent); headnote calls it the official national dish, explains colonial-era roots and breakfast use; seasoning peppers, thyme, scallion, avocado and grated cucumber, served family style.",
+      "precision": "1 lb saltfish, cup and teaspoon measures for most items, 8 green figs (no size), overnight soak, water 2 inches over the fish, two 20-minute simmers, about 2 quarts water for figs; cues 'softened and fragrant' and 'fork tender'.",
+      "testing": "Published cookbook from a major publisher by a professional chef; little reasoning beyond cooking out excess salt, bananas not plantains, and adjusting salt to taste.",
+      "photos": "One photo of the finished dish for this recipe; no process photos.",
+      "efficiency": "Overnight soak plus two boils is thorough but long; figs are cooked after the base though they could run in parallel.",
+      "access": "Saltfish and green bananas available; coconut oil has a canola alternative; no substitute given for seasoning peppers."
+    },
+    "why": "The best choice if authorship and a full desalting method matter more than step photos; it is not a standalone recipe page, so scroll to the recipe inside the article."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://caribbeanpot.com/green-fig-cooking-banana-with-saltfish/",
+      "source": "CaribbeanPot",
+      "score": 70
+    },
+    {
+      "url": "https://oxfordamerican.org/magazine/issue-128-spring-2025/nina-compton-from-st-lucia-to-louisiana",
+      "source": "Oxford American (Nina Compton)",
+      "score": 65
+    },
+    {
+      "url": "https://galleypirate.com/2018/01/16/green-figs-salt-fish/",
+      "source": "Galley Pirates",
+      "score": 60
+    },
+    {
+      "url": "https://thatgirlcookshealthy.com/green-fig-and-saltfish/",
+      "source": "That Girl Cooks Healthy",
+      "score": 58
+    },
+    {
+      "url": "https://epicureandculture.com/salt-fish-green-fig/",
+      "source": "Epicure & Culture (Spices Cooking Studio)",
+      "score": 57
+    },
+    {
+      "url": "https://www.simplytrinicooking.com/green-fig-and-saltfish/",
+      "source": "Simply Trini Cooking (Felix)",
+      "score": 55
+    },
+    {
+      "url": "https://www.islanderkeys.com/green-fig-and-saltfish-national-dish-of-st-lucia/",
+      "source": "Islander Keys (Kate Matty)",
+      "score": 51
+    },
+    {
+      "url": "https://stluciatimes.com/178405/2026/02/authentic-green-fig-and-saltfish/",
+      "source": "St. Lucia Times",
+      "score": 50
+    },
+    {
+      "url": "https://www.196flavors.com/green-fig-and-saltfish/",
+      "source": "196 Flavors (Mike Benayoun)",
+      "score": 50
+    },
+    {
+      "url": "https://nationalfoods.org/recipes/national-dish-of-st-lucia-green-fig-and-saltfish/",
+      "source": "National Foods (no named author; ingredients closely match the Spices Cooking Studio recipe)",
+      "score": 49
+    },
+    {
+      "url": "https://thevoiceslu.com/2024/07/traditional-st-lucian-dish-green-fig-and-saltfish/",
+      "source": "The Voice St. Lucia",
+      "score": 47
+    },
+    {
+      "url": "https://funtimesmagazine.com/recipes/saint-lucia-green-fig-and-saltfish/",
+      "source": "FunTimes Magazine",
+      "score": 43
+    },
+    {
+      "url": "https://foodnetwork.co.uk/recipes/salt-fish-and-green-bananas",
+      "source": "Food Network UK",
+      "score": 41,
+      "disqualified": "Not the St Lucian dish as named: caramelised bananas with Demerara sugar, turmeric, carrot"
+    },
+    {
+      "url": "https://tastestlucia.wordpress.com/recipes/green-fig-and-saltfish/",
+      "source": "Taste-St. Lucia (WordPress)",
+      "score": 41
+    },
+    {
+      "url": "https://spotcovery.com/recipe-green-fig-and-saltfish-saint-lucias-national-pride/",
+      "source": "Spotcovery",
+      "score": 0,
+      "disqualified": "Copy of the That Girl Cooks Healthy recipe (same ingredients and the same 'I used orange and yellow' note)"
+    }
+  ],
+  "searches": [
+    "sites: Green Fig and Saltfish",
+    "green fig and saltfish recipe Saint Lucia",
+    "Saint Lucian national dish green figs and salt fish traditional recipe grams",
+    "\"fig vert\" saltfish St Lucia Kweyol \"green fig\" recipe St Lucian cook",
+    "caribbeanpot green fig with saltfish recipe Chris De La Rosa",
+    "green bananas and salt fish St Lucian chef recipe step by step photos",
+    "Immaculate Bites OR \"Chef Lola\" OR \"Caribbean Green Living\" green banana and saltfish St Lucia recipe",
+    "St Lucian food blogger green fig and saltfish how I make it grew up in St Lucia recipe",
+    "\"lanmowi\" OR \"lanmori\" fig vèt Sent Lisi recipe green fig saltfish Jounen Kweyol",
+    "green fig and saltfish recipe Saveur OR \"Food52\" OR \"Global Kitchen Travels\" OR \"Analida\" St Lucia national dish with process photos",
+    "Nina Compton green fig and saltfish recipe"
+  ],
+  "notes": "No Serious Eats, NYT Cooking, ATK or BBC Good Food recipe turned up for this dish. CaribbeanPot gives no desalting times, so use Nina Compton's method (overnight fridge soak, then two 20-minute simmers, tasting as you go) alongside it. CaribbeanPot's 10-12 minute banana boil is shorter than the 15-20 minutes most others give, so check with a fork. ibereancaribbeankitchen.com and internationalcuisine.com returned HTTP 403 and were not used. WebFetch summaries, not raw page text, are the evidence for pages without recipe structured data.",
+  "verification": {
+    "state": "warn",
+    "reason": "page loads but has no Recipe structured data",
+    "checkedAt": "2026-12-01T16:47:00.682Z",
+    "winner": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    },
+    "runnerUp": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    }
+  }
+}

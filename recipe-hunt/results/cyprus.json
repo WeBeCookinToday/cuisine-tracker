@@ -1,0 +1,201 @@
+{
+  "id": "cyprus",
+  "country": "Cyprus",
+  "dish": "Grilled Halloumi",
+  "aliases": [
+    "Χαλλούμι ψητό",
+    "Χαλλούμι σχάρας",
+    "Halloumi psito",
+    "Haloumi",
+    "Hellim (Turkish Cypriot)"
+  ],
+  "status": "found",
+  "winner": {
+    "url": "https://immigrantstable.com/how-to-grill-halloumi-cheese/",
+    "title": "How to Grill Halloumi (Grilled Halloumi)",
+    "source": "At the Immigrant's Table (Ksenia Prints)",
+    "score": 76,
+    "scores": {
+      "authenticity": 16,
+      "precision": 20,
+      "testing": 14,
+      "photos": 12,
+      "efficiency": 9,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Plain preparation (olive oil, optional black pepper, lemon wedges). Says halloumi has deep roots in Cyprus and describes sheep's and goat's milk, sometimes with cow's. The author is not Cypriot.",
+      "precision": "8 oz halloumi, 1-2 tsp oil, 1/2-inch slices; medium-high heat with a water-droplet sizzle test; 2-3 minutes per side until distinct grill marks and a golden, slightly crisp surface; sensory cues on all 7 steps. No grill temperature in degrees and no pan size.",
+      "testing": "Explains why for brine-packed over dry-packed, even slicing, patting dry (sear instead of steam), light oiling (flare-ups), full preheat, not moving the slices early, and pulling while slightly soft. No formal test kitchen.",
+      "photos": "Alt text shows slicing, patting dry, brushing with oil, slices on the grate and charred slices over coals, plus several finished shots. No step images in the recipe schema; one alt text wrongly says 'tofu'.",
+      "efficiency": "5 min prep, 6 min cook; no wasted steps.",
+      "access": "Halloumi, olive oil, pepper and lemon are all at US groceries; pomegranate molasses offered as an alternative to lemon."
+    },
+    "why": "It matches Well Plated on photos and access, stays closer to the plain lemon-and-pepper serving, and explains the reason behind each step far more fully."
+  },
+  "runnerUp": {
+    "url": "https://www.wellplated.com/grilled-halloumi-cheese-with-fresh-cherry-salsa/",
+    "title": "Grilled Halloumi Cheese",
+    "source": "Well Plated (Erin Clarke)",
+    "score": 73,
+    "scores": {
+      "authenticity": 15,
+      "precision": 21,
+      "testing": 11,
+      "photos": 12,
+      "efficiency": 9,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Oregano oil, grilled lemon and thyme; one note that halloumi originated in Cyprus. Author is not Cypriot.",
+      "precision": "8 oz cheese, 1/3 to 1/2-inch slices, 2 1/2 tbsp oil divided, grill at about 400 F; 2-6 minutes until grill marks, should give when pressed but not be runny.",
+      "testing": "Explains high melting point, clean grates and generous oiling; general site testing statement only.",
+      "photos": "Five step images in the schema: marinade, sliced cheese, brushed slices, on the grill, plated.",
+      "efficiency": "5 min prep, 5 min cook.",
+      "access": "All standard US grocery items."
+    },
+    "why": "Slightly more precise (grill temperature, press test), but gives much less reasoning than the winner."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://immigrantstable.com/how-to-grill-halloumi-cheese/",
+      "source": "At the Immigrant's Table",
+      "score": 76
+    },
+    {
+      "url": "https://www.wellplated.com/grilled-halloumi-cheese-with-fresh-cherry-salsa/",
+      "source": "Well Plated",
+      "score": 73
+    },
+    {
+      "url": "https://www.seriouseats.com/grilled-halloumi-pita-sandwiches-recipe",
+      "source": "Serious Eats (Joshua Bousel)",
+      "score": 68
+    },
+    {
+      "url": "https://www.americastestkitchen.com/recipes/16440-grilled-watermelon-halloumi-and-olive-salad",
+      "source": "America's Test Kitchen (Mark Huxsoll)",
+      "score": 68
+    },
+    {
+      "url": "https://www.americastestkitchen.com/recipes/15038-grilled-halloumi-wraps",
+      "source": "America's Test Kitchen (Andrea Geary)",
+      "score": 67
+    },
+    {
+      "url": "https://cooking.nytimes.com/recipes/1022338-spiced-grilled-halloumi",
+      "source": "NYT Cooking (Ali Slagle)",
+      "score": 65
+    },
+    {
+      "url": "https://my-grill.eu/blog/en/cypriot-grilled-halloumi/",
+      "source": "myGRILL blog (Thomas Xenopoulos Peccini, Cerines)",
+      "score": 65
+    },
+    {
+      "url": "https://www.seriouseats.com/halloumi-vegetable-skewers-recipe",
+      "source": "Serious Eats (Joshua Bousel)",
+      "score": 63
+    },
+    {
+      "url": "https://cooking.nytimes.com/recipes/1017591-grilled-halloumi-and-vegetables",
+      "source": "NYT Cooking (Martha Rose Shulman)",
+      "score": 61
+    },
+    {
+      "url": "https://foodandjourneys.net/grilled-halloumi/",
+      "source": "Food and Journeys",
+      "score": 61
+    },
+    {
+      "url": "https://www.liveeatlearn.com/grilled-halloumi/",
+      "source": "Live Eat Learn",
+      "score": 61
+    },
+    {
+      "url": "https://cooking.nytimes.com/recipes/1024518-grilled-halloumi-and-zucchini-with-salsa-verde",
+      "source": "NYT Cooking (Lidey Heuck)",
+      "score": 60
+    },
+    {
+      "url": "https://www.seriouseats.com/grilling-halloumi-cheese-watermelon-salad-recipe",
+      "source": "Serious Eats (Joshua Bousel)",
+      "score": 60
+    },
+    {
+      "url": "https://www.loveandlemons.com/grilled-halloumi-cheese/",
+      "source": "Love and Lemons",
+      "score": 59
+    },
+    {
+      "url": "https://www.kitchentreaty.com/how-to-grill-halloumi-cheese/",
+      "source": "Kitchen Treaty",
+      "score": 57
+    },
+    {
+      "url": "https://foreignfork.com/grilled-halloumi/",
+      "source": "The Foreign Fork",
+      "score": 55
+    },
+    {
+      "url": "https://www.halloumicheese.eu/media-files/news/how-to-cook-authentic-cypriot-halloumi-halloumi-cheese",
+      "source": "halloumicheese.eu (unsigned article)",
+      "score": 50
+    },
+    {
+      "url": "https://mygreekitchen.gr/grilled-cypriot-halloumi/",
+      "source": "Mygreekitchen",
+      "score": 0,
+      "disqualified": "Appears AI-generated: single hero image with a Recraft-style filename, generic text, no named person"
+    },
+    {
+      "url": "https://cooking.sigmalive.com/syntages/aygo-tyri/5101/haloymi-stin-shara",
+      "source": "Sigmalive Cooking (credited to VisitCyprus)",
+      "score": 0,
+      "disqualified": "No ingredient amounts"
+    },
+    {
+      "url": "https://app.ckbk.com/recipe/real36957c02s001r001/grilled-halloumi",
+      "source": "ckbk (Tonia Buxton)",
+      "score": 0,
+      "disqualified": "Paywalled; no steps and incomplete ingredients visible"
+    }
+  ],
+  "searches": [
+    "sites: Grilled Halloumi",
+    "sites: halloumi",
+    "grilled halloumi recipe",
+    "Cypriot grilled halloumi recipe from Cyprus traditional charcoal watermelon",
+    "χαλλούμι ψητό στα κάρβουνα συνταγή Κυπριακό",
+    "halloumi how to grill Cypriot cook recipe grandmother Cyprus authentic",
+    "Serious Eats how to grill halloumi guide best technique Cyprus cheese",
+    "Georgina Hayden OR \"Afelia's Kitchen\" OR \"Ivy Liacopoulou\" Cypriot grilled halloumi recipe",
+    "\"halloumi\" grill recipe Cypriot food blogger \"in Cyprus we\" grilled halloumi step by step photos",
+    "Cypriot chef halloumi on the barbecue (souvla) how to slice and grill recipe thefoodiecorner OR \"Kopiaste\" halloumi psito",
+    "Kopiaste Greek hospitality halloumi grilled Cyprus recipe Ivy",
+    "My Greek Dish OR \"Real Greek Recipes\" grilled halloumi Cyprus recipe",
+    "χαλλούμι σχάρας συνταγή Κύπρος πώς να ψήσετε χαλλούμι foukou",
+    "Cooks Illustrated what is halloumi cheese grill pan-fry why it doesn't melt",
+    "\"my Cypriot family\" grilled halloumi how we cook it on the BBQ recipe watermelon mint"
+  ],
+  "notes": "No strong recipe from a Cypriot author with good precision and photos turned up. The most Cypriot-rooted option is the myGRILL post (65): charcoal, halloumi grilled whole and then sliced, with mint and lemon, which contradicts the usual slice-first method; it also assumes that brand's grill and gives no cheese weight. For a Cypriot-style plate, serve the winner with watermelon and mint. The winner has only 1 rating on the page, and its image alt text has an error ('tofu'), so the photos are worth a look. Well Plated's cooking step closely resembles the wording of the NYT Shulman recipe.",
+  "verification": {
+    "state": "pass",
+    "checkedAt": "2026-11-30T20:57:01.876Z",
+    "winner": {
+      "state": "pass",
+      "status": 200,
+      "name": "How to Grill Halloumi (Grilled Halloumi)",
+      "rating": 5,
+      "ratingCount": 1
+    },
+    "runnerUp": {
+      "state": "pass",
+      "status": 200,
+      "name": "Grilled Halloumi Cheese",
+      "rating": 5,
+      "ratingCount": 4
+    }
+  }
+}

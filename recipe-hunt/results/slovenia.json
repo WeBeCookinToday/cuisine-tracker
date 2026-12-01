@@ -1,0 +1,196 @@
+{
+  "id": "slovenia",
+  "country": "Slovenia",
+  "dish": "Jota",
+  "aliases": [
+    "kraška jota",
+    "jota s kislo repo",
+    "primorska jota",
+    "Slovenian sauerkraut and bean stew",
+    "iota (Trieste)"
+  ],
+  "status": "found",
+  "winner": {
+    "url": "https://foodnutters.com/jota-soup/",
+    "title": "Jota Soup With Sauerkraut and Sausage",
+    "source": "Food Nutters (no named author on the page)",
+    "score": 70,
+    "scores": {
+      "authenticity": 19,
+      "precision": 15,
+      "testing": 11,
+      "photos": 14,
+      "efficiency": 7,
+      "access": 4
+    },
+    "evidence": {
+      "authenticity": "Beans, sauerkraut and potatoes cooked separately, mash thickener, smoked bacon and two smoked sausages (text and captions name Carniolan sausage). Author calls jota one of 'our favorite Slovenian recipes'; covers Primorska, Goriska, Trieste, Friuli and Istria variants. Uses smoked paprika and 60 ml olive oil; no named author and no stated family or regional training.",
+      "precision": "Grams for sauerkraut (500), potatoes (450), dry beans (300) and bacon (100); oil in ml; '1 onion' and '2 smoked sausages' unsized; no water amounts or pot volume. Some cues (potatoes tender, onion soft and lightly golden) but beans are time-only (45 min), sauerkraut too. Potato time conflicts: about 15 min vs 25 min in the recipe card.",
+      "testing": "No test-kitchen process. Gives reasons: no salt on beans so they soften, potatoes cooked apart because sauerkraut acid keeps them firm, bean-potato mash thickens without flour, cooking liquids saved for flavor, rest before serving. 5.0 rating from only 3 ratings.",
+      "photos": "About 19 article images by alt text, around 11 of them stage shots: soaking, cooking beans, potatoes, sauerkraut, chopping, drained components, mashing, frying onion, bacon, garlic, adding sausages. Images lazy-load, so judged from alt text.",
+      "efficiency": "Three components cook in parallel, then a 12-15 min combined simmer and 15 min rest. Uses four pots; stated 90 min total excludes the overnight soak.",
+      "access": "Sauerkraut, dry beans, smoked sausage and bacon are all at a US grocery; bean variety not specified."
+    },
+    "why": "It is the only candidate that pairs gram weights and reasons for the method with photos of nearly every stage, beating Beans & Sardines mainly on photos."
+  },
+  "runnerUp": {
+    "url": "https://www.beansandsardines.com/jota-sauerkraut-beans-and-potato-stew-istrian-recipe",
+    "title": "Jota - Sauerkraut, beans and potato stew Istrian Recipe",
+    "source": "Beans & Sardines (family recipe from the author's nona)",
+    "score": 65,
+    "scores": {
+      "authenticity": 21,
+      "precision": 17,
+      "testing": 11,
+      "photos": 6,
+      "efficiency": 5,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Grandmother's recipe with Primorska/Istrian context, dialect term 'kapus', Austro-Hungarian influence and regional variations; pork ribs plus smoked bacon.",
+      "precision": "300 g borlotti, 650 g-1 kg sauerkraut, 500 g+ ribs, 600-800 g potatoes, pot of at least 5 L, 5 L water; cue 'just soft' for beans. Wide ranges and mostly timed finishing steps.",
+      "testing": "Explains delayed salt (bean skins), rinsing sauerkraut, mashing half the potatoes, and mixing smoked and unsmoked pork.",
+      "photos": "Header plus three uncaptioned mid-article photos; stages unconfirmed.",
+      "efficiency": "Long: beans about 1 h, sauerkraut 30 min, potatoes 30 min, then another hour of simmering; several pots.",
+      "access": "All items at a US grocery; ham hocks and pancetta offered as alternatives."
+    },
+    "why": "Stronger provenance and precision than the winner but few process photos; it ties Jernej Kitchen at 65 and wins the Precision tie-break."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://foodnutters.com/jota-soup/",
+      "source": "Food Nutters",
+      "score": 70
+    },
+    {
+      "url": "https://www.beansandsardines.com/jota-sauerkraut-beans-and-potato-stew-istrian-recipe",
+      "source": "Beans & Sardines",
+      "score": 65
+    },
+    {
+      "url": "https://jernejkitchen.com/recipes/sauerkraut-pork-slovenian-jota",
+      "source": "Jernej Kitchen",
+      "score": 65
+    },
+    {
+      "url": "https://www.saveur.com/article/Recipes/Trieste-Style-Sauerkraut-and-Bean-Soup/",
+      "source": "Saveur (adapted from Lidia Bastianich), Trieste version",
+      "score": 64
+    },
+    {
+      "url": "https://oblizniprste.si/slastna-kosila/jota-s-kislo-repo-2/",
+      "source": "OblizniPrste.si (Maya), Slovenian language",
+      "score": 59
+    },
+    {
+      "url": "https://oblizniprste.si/slastna-kosila/jota-s-kislo-repo/",
+      "source": "OblizniPrste.si (kuharcaKsenija), Slovenian language",
+      "score": 58
+    },
+    {
+      "url": "https://www.greatitalianchefs.com/recipes/jota-recipe",
+      "source": "Great Italian Chefs (Luca Marchiori), Friuli version",
+      "score": 57
+    },
+    {
+      "url": "https://www.slovenian-kitchen.com/blog-1/kraska-jota",
+      "source": "Slovenian Kitchen (Sara Kalisnik)",
+      "score": 57
+    },
+    {
+      "url": "https://homemadeslovenianfood.blogspot.com/2016/01/jota.html",
+      "source": "Homemade Slovenian Food blog",
+      "score": 52
+    },
+    {
+      "url": "https://passionspoon.com/bean-and-sour-turnips-soup-jota/",
+      "source": "PassionSpoon (Mateja Brescak)",
+      "score": 51
+    },
+    {
+      "url": "https://heartfultable.com/sauerkraut-and-bean-stew/",
+      "source": "Heartful Table (Masa Ofei), vegan",
+      "score": 50
+    },
+    {
+      "url": "https://erraticengineeress.blog/recipes-my-take-on-jota-and-segedin-slovenian-winter-classics/",
+      "source": "Erratic Engineeress",
+      "score": 48
+    },
+    {
+      "url": "https://miross.si/en/recipe/jota-traditional-slovenian-winter-dish/",
+      "source": "MI.ross (Irena Rosic)",
+      "score": 48
+    },
+    {
+      "url": "https://martymadeit.com/2019/08/15/158-slovenia-jota/",
+      "source": "Marty Made It",
+      "score": 48
+    },
+    {
+      "url": "https://okusno.je/recept/jota-z-repo-brez-mesa",
+      "source": "Okusno.je, meatless, Slovenian language",
+      "score": 47
+    },
+    {
+      "url": "https://www.slovenia.info/en/places-to-go/regions/mediterranean-karst-slovenia/nova-gorica-and-the-vipava-valley/vipava-jota-with-turnip-fermented-in-pomace",
+      "source": "Slovenian Tourist Board, Vipava version",
+      "score": 47
+    },
+    {
+      "url": "https://www.yumsome.com/vegan-jota/",
+      "source": "Yumsome (Nicole), vegan",
+      "score": 45
+    },
+    {
+      "url": "https://www.rtvslo.si/enostavno/recepti/recept-tedna-jota-s-kislim-zeljem-in-kranjsko-klobaso/653765",
+      "source": "RTV SLO, Slovenian language",
+      "score": 44
+    },
+    {
+      "url": "https://www.curryandlove.com/recipes/meatless-slovenian-jota-with-turnip-video/",
+      "source": "Curry and Love (Klara Avsenik), meatless",
+      "score": 42
+    },
+    {
+      "url": "https://cookpad.com/eng/recipes/16839247",
+      "source": "Cookpad (Jure Merhar)",
+      "score": 41
+    },
+    {
+      "url": "https://zaffaron.com/recipe/slovenian-jota",
+      "source": "Zaffaron",
+      "score": 0,
+      "disqualified": "AI-generated: page says it was researched with AI assistance, is not individually kitchen-tested and has no named author"
+    }
+  ],
+  "searches": [
+    "sites: Jota (no matches on Serious Eats, NYT Cooking, ATK, BBC Good Food)",
+    "Slovenian jota recipe sauerkraut beans potato stew",
+    "jota recept kislo zelje fižol krompir primorska jota",
+    "Jota recipe",
+    "authentic Slovenian jota recipe step by step photos grandma smoked ribs sour turnip",
+    "jota recept po korakih s slikami kisla repa fižol suha rebra kulinarika",
+    "Slovenian jota stew recipe with process photos Primorska grandmother food blog how to make",
+    "\"jota\" Slovenian stew recipe step-by-step pictures sauerkraut smoked ribs \"borlotti\" food blogger from Slovenia",
+    "jota recipe Slovenian chef tested \"jota\" smoked pork hock sour turnip Taste Slovenia Bogataj recipe"
+  ],
+  "notes": "No test-kitchen recipe turned up. The winner has flaws: potato time conflicts (15 vs 25 min; go by tenderness), a garbled mash step, many typos, a wrong canning temperature conversion in the article (ignore the canning advice), and no named author; the fetch model saw possible signs of AI-assisted drafting, though first-person anecdotes and reader replies point to a human. Its step 5 drains the beans and sauerkraut, so keep both liquids. For a family-sourced version with smoked ribs, use the runner-up (reduce its 5 L of water with care; that amount was reported by the page and seems large). Total Slovenia News returned HTTP 525 and Louella's Kitchen 403, so neither was read.",
+  "verification": {
+    "state": "pass",
+    "checkedAt": "2026-11-30T20:57:12.695Z",
+    "winner": {
+      "state": "pass",
+      "status": 200,
+      "name": "Jota Soup With Sauerkraut and Sausage",
+      "rating": 5,
+      "ratingCount": 3
+    },
+    "runnerUp": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    }
+  }
+}

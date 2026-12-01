@@ -1,0 +1,153 @@
+{
+  "id": "guinea-bissau",
+  "country": "Guinea-Bissau",
+  "dish": "Caldo de Peixe",
+  "aliases": [
+    "Caldo de Citi",
+    "Caldo di citi",
+    "Caldo Branco",
+    "Caldo de peixe guineense"
+  ],
+  "status": "none-found",
+  "winner": {
+    "url": "https://www.fondazioneslowfood.com/wp-content/uploads/2015/04/ricette_guinea_bissau_POR.pdf",
+    "title": "Caldo de Citi (p. 25 of 'Guiné-Bissau da terra à mesa: produtos e pratos tradicionais')",
+    "source": "Slow Food Foundation for Biodiversity with FAO (recipes presented by chef Abdon Manga and the No Pó di Buli convivium)",
+    "score": 50,
+    "scores": {
+      "authenticity": 24,
+      "precision": 9,
+      "testing": 6,
+      "photos": 1,
+      "efficiency": 8,
+      "access": 2
+    },
+    "evidence": {
+      "authenticity": "Credits Guinea-Bissau chef Abdon Manga and a local Slow Food group for the traditional recipes; uses red palm oil, netetu, local chili (sukulbebem) and small local tomato; served with hand-pounded rice; booklet covers ethnic groups, coastal fishing and palm oil production.",
+      "precision": "1.5 L water, 2 onions, 2 garlic cloves; but '6 medium fish' with no weight, 'a cup' of palm oil, 'a handful' of tomatoes, 'a little' netetu, salt unquantified. Only times (about 10 min, then about 15 min); no doneness cues, heat level or pot size.",
+      "testing": "Recipes collected and presented by a working chef and restaurant owner; only reasoning is a tip to use netetu instead of a stock cube and local rice. No stated testing.",
+      "photos": "No dish or step photos for this recipe; river background on the recipe page and ingredient images elsewhere (palm fruit, djagatu, tomatoes, limes).",
+      "efficiency": "Short one-pot method: saute aromatics in palm oil, add water, simmer 10 min, add fish for 15 min. No wasted steps; rice cooked alongside (basic rice recipe on p. 8: 500 g rice, 1 L water, 20-25 min).",
+      "access": "Netetu (fermented Parkia seeds, also called soumbala), sukulbebem and camate sinho are described in places but no US substitutes are offered. Red palm oil and fish are obtainable."
+    },
+    "why": "It is the only source tied to a named Bissau-Guinean chef and local cooks, with traditional ingredients and context, though it is too imprecise and unillustrated to reach 60."
+  },
+  "runnerUp": {
+    "url": "http://www.gastronomias.com/lusofonia/gb001.htm",
+    "title": "Caldo de Peixe - Guiné-Bissau",
+    "source": "Gastronomias.com, Sabores da Lusofonia (credited to Felícia Sampaio)",
+    "score": 43,
+    "scores": {
+      "authenticity": 15,
+      "precision": 13,
+      "testing": 2,
+      "photos": 0,
+      "efficiency": 8,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Palm oil (citi), onion, garlic, piri-piri and rice, labelled as Guinea-Bissau; no regional context and no stated Guinean author.",
+      "precision": "600 g mixed fish, 1 dl palm oil, 2 onions, 2 garlic cloves, 1.5 L water, 90 g rice; cues limited to onions turning golden and water boiling; 15 min; no pot size.",
+      "testing": "No reasoning or sign of testing.",
+      "photos": "No dish or step photos.",
+      "efficiency": "Short one-pot method with rice cooked in the broth.",
+      "access": "All items available at US grocery or international aisle."
+    },
+    "why": "Better quantities and US access than the Slow Food version, but much weaker provenance and no context."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://www.fondazioneslowfood.com/wp-content/uploads/2015/04/ricette_guinea_bissau_POR.pdf",
+      "source": "Slow Food Foundation / FAO",
+      "score": 50
+    },
+    {
+      "url": "http://www.gastronomias.com/lusofonia/gb001.htm",
+      "source": "Gastronomias.com",
+      "score": 43
+    },
+    {
+      "url": "https://funtimesmagazine.com/recipes/guinea-bissau-caldo/",
+      "source": "FunTimes Magazine",
+      "score": 36
+    },
+    {
+      "url": "https://comidaecomida.wordpress.com/2013/01/27/caldo-de-peixe-guine-bissau/",
+      "source": "Comida e Comida blog",
+      "score": 32
+    },
+    {
+      "url": "https://anossavida.pt/receitas/caldo-peixe",
+      "source": "A Nossa Vida",
+      "score": 36,
+      "disqualified": "Appears to be a re-post of the Gastronomias recipe (same quantities and method)"
+    },
+    {
+      "url": "https://www.slideshare.net/slideshow/guine-bissau-da-terra-a-mesa/73016045",
+      "source": "SlideShare upload of the Slow Food booklet",
+      "score": 50,
+      "disqualified": "Re-upload of the Slow Food original; use the original PDF"
+    },
+    {
+      "url": "https://foodieatlas.com/guinea-bissau/fish-stew/",
+      "source": "FoodieAtlas",
+      "score": 28,
+      "disqualified": "Generic content with no author and no real process photos; adds cumin and paprika"
+    },
+    {
+      "url": "https://www.crumbsnatched.com/caldo-de-peixe-cape-verdean-fish-stew-recipe/",
+      "source": "Crumb-Snatched (Crystal DaCruz)",
+      "score": 0,
+      "disqualified": "Cape Verdean caldo de peixe, not the Guinea-Bissau dish"
+    },
+    {
+      "url": "https://afrotools.com/tools/afrokitchen/recipes/caldo-chabeu-gw/",
+      "source": "AfroTools / AfroKitchen",
+      "score": 20,
+      "disqualified": "Different dish (caldo de chabeu) with generic four-line method"
+    },
+    {
+      "url": "https://olharessobreguinebissau.wordpress.com/category/receitas/",
+      "source": "Olhares sobre Guiné-Bissau blog",
+      "score": 0,
+      "disqualified": "Fish recipe is caldo de chabeu with no ingredient amounts"
+    },
+    {
+      "url": "https://sabordagbissau.blogspot.com/2020/04/gastronomia-da-guine-bissau.html",
+      "source": "Culinária Maria blog",
+      "score": 0,
+      "disqualified": "Caldo de chabeu ingredient list with no method"
+    }
+  ],
+  "searches": [
+    "sites: Caldo de Peixe",
+    "Guinea-Bissau caldo de peixe recipe",
+    "caldo de peixe receita Guiné-Bissau",
+    "Caldo de Peixe recipe Bissau-Guinean fish stew",
+    "Guinea-Bissau fish soup recipe palm oil okra \"Guinea-Bissau\" caldo fish rice authentic",
+    "Caldo de Peixe recipe",
+    "\"caldo branco\" Guiné-Bissau receita peixe limão cebola arroz",
+    "Guinea-Bissau \"caldo branco\" fish recipe",
+    "\"caldo de peixe\" guineense receita óleo de palma quiabo djagatu \"à moda da Guiné\"",
+    "Slow Food \"Guinea-Bissau\" \"from land to table\" traditional products and recipes pdf caldo citi caldo branco",
+    "Guinea-Bissau fish broth recipe cook from Bissau blog \"caldo\" fish palm oil lime rice step by step photos",
+    "\"caldo de citi\" OR \"caldo di siti\" receita peixe Guiné-Bissau passo a passo"
+  ],
+  "notes": "No candidate reached 60. 'Caldo de peixe' is a generic name in Guinea-Bissau; the Slow Food booklet (Portuguese) has two fish broths: Caldo de Citi (p. 25, red palm oil) and Caldo Branco (p. 29, lime and a little olive oil; its limes are listed but not used in the steps). To cook it, use Caldo de Citi for the method and borrow weights from Gastronomias (about 600 g fish for 1.5 L water, 1 dl palm oil); note Gastronomias cooks 90 g rice in the broth while Slow Food serves rice on the side. Possible substitutes (scout suggestions, not from the sources): cherry tomatoes for camate sinho, Scotch bonnet for sukulbebem, iru or dawadawa from an African grocer for netetu. Slow Food's PDF has no Recipe structured data; it was read directly as a PDF. No test-kitchen site has the dish.",
+  "verification": {
+    "state": "warn",
+    "reason": "page loads but has no Recipe structured data",
+    "checkedAt": "2026-11-30T20:57:08.188Z",
+    "winner": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    },
+    "runnerUp": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    }
+  }
+}

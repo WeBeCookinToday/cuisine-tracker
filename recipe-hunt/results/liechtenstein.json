@@ -1,0 +1,207 @@
+{
+  "id": "liechtenstein",
+  "country": "Liechtenstein",
+  "dish": "Kasknopfle",
+  "aliases": [
+    "Käsknöpfle",
+    "Kasknöpfle",
+    "Käsespätzle",
+    "Kääschnöpfle",
+    "Kässpätzle",
+    "Liechtensteiner Käsknöpfle",
+    "cheese spaetzle"
+  ],
+  "status": "found",
+  "winner": {
+    "url": "https://www.daringgourmet.com/kasespatzle-swabian-german-macaroni-and-cheese/",
+    "title": "Käsespätzle (German Cheese Spaetzle)",
+    "source": "The Daring Gourmet (Kimberly Killebrew)",
+    "score": 72,
+    "scores": {
+      "authenticity": 17,
+      "precision": 19,
+      "testing": 12,
+      "photos": 13,
+      "efficiency": 6,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Swabian regional variant, not the Liechtenstein one: layered and baked with Emmentaler or Jarlsberg and caramelized onions, no sour cheese, no applesauce, no mention of Liechtenstein. Author grew up in Stuttgart and learned spaetzle from her mother and grandmother.",
+      "precision": "Cups, ounces and counts (12 oz cheese, 2-3 large onions, 6 tbsp butter); 9x13 casserole; 400 F; onions 20-30 min until deeply caramelized; bake until cheese melts and edges start to crisp. Linked dough recipe: 2 cups flour, 4 eggs, 1/2 cup milk, bubbles-in-dough test, noodles done when they float. No weights for flour.",
+      "testing": "Explains why imported Emmentaler or Jarlsberg and not American Swiss; dough page explains flour, eggs, milk, ice-water bath, paddle versus dough hook. Rating 4.99 from 87 (this page) and 380 (dough page).",
+      "photos": "7 process photos plus 2 result photos on the main post (counted by WebFetch from alt text and filenames); about 6 process photos on the dough page.",
+      "efficiency": "Onions and dough can run in parallel, but the stated 60 min is tight once the separate dough batch (35 min), ice bath and baking are included.",
+      "access": "Everything at a US grocery; Jarlsberg and Gruyere offered. A spaetzle maker helps."
+    },
+    "why": "It beat the Warth-Schröcken Walser recipe on precision (pan size, oven temperature, dough doneness test), reasoning and process photos, although that one is closer to the Liechtenstein style."
+  },
+  "runnerUp": {
+    "url": "https://relaunch.warth-schroecken.com/en/magazine/kaeaeschnoepfle-recipe.html",
+    "title": "Kääschnöpfle (Walser cheese dumplings)",
+    "source": "Warth-Schröcken tourism magazine (Evelin Moosbrugger)",
+    "score": 61,
+    "scores": {
+      "authenticity": 20,
+      "precision": 15,
+      "testing": 6,
+      "photos": 10,
+      "efficiency": 7,
+      "access": 3
+    },
+    "evidence": {
+      "authenticity": "Local Walser version from Vorarlberg, next to Liechtenstein: Knöpfle layered with mountain cheese in a warmed bowl, butter-fried onions, served with potato or green salad.",
+      "precision": "300 g flour, 3 eggs, 1/8 l water, 150 g butter, 150 g mountain cheese, 4 onions (no size); thick batter, 30 min rest, dumplings rise to surface, about 2 cm layers, onions golden brown. No oven temperature or pot size.",
+      "testing": "Only brief reasoning: the cheese should be mature, well-aged and dry.",
+      "photos": "5 preparation and finished-dish photos plus a side-dish photo (per WebFetch).",
+      "efficiency": "50 min stated with a 30 min rest; straightforward.",
+      "access": "Calls for Vorarlberg Spätzle flour and a Vorarlberg cheese mix; no US substitute named for either."
+    },
+    "why": "Closest regional style with weights and process photos, but thin on explanation and missing temperatures and US substitutions."
+  },
+  "companions": [
+    {
+      "part": "Spätzle (Knöpfle) dough",
+      "url": "https://www.daringgourmet.com/homemade-german-spaetzle/",
+      "title": "Traditional German Spaetzle Recipe",
+      "source": "The Daring Gourmet (Kimberly Killebrew)",
+      "score": 75,
+      "why": "Required by the winner, which lists '1 batch Homemade German Spätzle'; has a dough doneness test, about 6 process photos and 380 ratings.",
+      "check": "warn"
+    },
+    {
+      "part": "Liechtenstein cheese mix and serving style (reference)",
+      "url": "https://aktywniobywatele.org.pl/en/ksiazka-kucharska/liechtenstein-kasknopfle-2/",
+      "title": "LIECHTENSTEIN: Käsknöpfle",
+      "source": "Program Aktywni Obywatele, recipe of Myriam and Othmar Biedermann-Öhri (Löwen, Schellenberg)",
+      "score": 48,
+      "why": "Liechtenstein innkeepers' version with Appenzeller plus Sauerkäse, US-workable substitutes (hard cow's milk cheese; bryndza-type white cheese) and applesauce; no cheese amounts.",
+      "check": "warn"
+    }
+  ],
+  "candidates": [
+    {
+      "url": "https://www.daringgourmet.com/kasespatzle-swabian-german-macaroni-and-cheese/",
+      "source": "The Daring Gourmet",
+      "score": 72
+    },
+    {
+      "url": "https://relaunch.warth-schroecken.com/en/magazine/kaeaeschnoepfle-recipe.html",
+      "source": "Warth-Schröcken (Evelin Moosbrugger)",
+      "score": 61
+    },
+    {
+      "url": "https://www.americastestkitchen.com/recipes/5564-spatzle-with-cheese",
+      "source": "America's Test Kitchen (dough is a separate '1 recipe Spätzle' not on this page)",
+      "score": 60
+    },
+    {
+      "url": "https://saveur.com/german-spaetzle",
+      "source": "Saveur (Manfred Grossmann), Munich restaurant version",
+      "score": 58
+    },
+    {
+      "url": "https://www.bregenzerwald.at/en/activity/recipe-bregenzerwald-kaesknoepfle-cheese-spaetzle/",
+      "source": "Bregenzerwald tourism",
+      "score": 57
+    },
+    {
+      "url": "https://www.austria.info/en-us/recipes/austrian-cheese-noodles/",
+      "source": "austria.info (Chef Gerd Diezel)",
+      "score": 54
+    },
+    {
+      "url": "https://europeankitchen.org/2020/08/07/kasknopfle/",
+      "source": "European Kitchen (Jen)",
+      "score": 54
+    },
+    {
+      "url": "https://www.vorarlberg.travel/en/activity/kaesspaetzle-recipe/",
+      "source": "Vorarlberg Tourism (Michael Ritter)",
+      "score": 53
+    },
+    {
+      "url": "https://thepeasantsdaughter.net/kasespatzle-cheese-spaetzle-recipe/",
+      "source": "The Peasant's Daughter (Jana Dziak); photos not confirmed",
+      "score": 52
+    },
+    {
+      "url": "https://koestlichesausvorarlberg.at/vorarlberger-kaesknoepfle/",
+      "source": "Köstliches aus Vorarlberg (Susanne Lohs)",
+      "score": 51
+    },
+    {
+      "url": "https://www.vorarlberg-alpenregion.at/en/magazine/vorarlberger-kasknopfle_m138",
+      "source": "Vorarlberg Alpine Region",
+      "score": 50
+    },
+    {
+      "url": "https://www.velontour.info/en/recipes/detail/liechtenstein-cheese-dumplings",
+      "source": "Velontour, Löwen Schellenberg recipe (no cheese or onion amounts)",
+      "score": 48
+    },
+    {
+      "url": "https://aktywniobywatele.org.pl/en/ksiazka-kucharska/liechtenstein-kasknopfle-2/",
+      "source": "Aktywni Obywatele, Löwen Schellenberg recipe (no cheese amounts)",
+      "score": 48
+    },
+    {
+      "url": "https://www.196flavors.com/liechtenstein-kasknopfle/",
+      "source": "196 flavors; photos not confirmed",
+      "score": 48
+    },
+    {
+      "url": "https://wanderland.at/rezept/vorarlberger-kaesknoepfle/",
+      "source": "wanderland.at",
+      "score": 45,
+      "disqualified": "No named author, main image is a Wikimedia example photo, no real process photos despite step images in schema; reads as generic content"
+    },
+    {
+      "url": "https://www.thefooddictator.com/the-best-mac-and-cheese-is-from-liechtenstein/",
+      "source": "The Food Dictator; ingredients match the Global Table Adventure recipe",
+      "score": 45
+    },
+    {
+      "url": "https://globaltableadventure.com/recipe/triple-cheese-pasta-with-sweet-onion-kasknopfle/",
+      "source": "Global Table Adventure (Sasha Martin)",
+      "score": 43
+    },
+    {
+      "url": "https://www.culinarycam.com/post/kasknopfle",
+      "source": "Culinary Cam (gluten-free flour, chevre)",
+      "score": 41
+    },
+    {
+      "url": "https://foreignfork.com/kasespatzle/",
+      "source": "The Foreign Fork (store-bought spaetzle, cheese sauce)",
+      "score": 36
+    }
+  ],
+  "searches": [
+    "sites: Kasknopfle",
+    "Käsknöpfle Liechtenstein recipe",
+    "Käsknöpfle Rezept Liechtenstein Original Sauerkäse",
+    "Kasknopfle recipe cheese spaetzle caramelized onions Liechtenstein national dish",
+    "Käsespätzle Käsknöpfle recipe Serious Eats OR \"King Arthur\" cheese spaetzle tested why",
+    "sites: cheese spaetzle",
+    "Käsknöpfle recipe step by step photos Vorarlberg family recipe Käsespätzle Liechtenstein grandmother",
+    "Käsespätzle recipe daringgourmet authentic German cheese spaetzle step by step",
+    "\"Käsknöpfle\" recipe Austrian OR Liechtenstein blog homemade Spätzle process photos Bergkäse Räßkäse English"
+  ],
+  "notes": "The winner is the Swabian baked variant, not the Liechtenstein one. No Liechtenstein recipe read had full amounts. For a closer result, cook the winner's dough, use the Löwen cheese idea (Appenzeller plus a sour or bryndza-type cheese), skip heavy baking and serve with applesauce, or follow the Walser runner-up. The official tourismus.li recipe pages (including Martha's Käsknöpfle) have no structured data and WebFetch returned 403, so they were not read or scored; worth opening in a browser. internationalcuisine.com returned 403.",
+  "verification": {
+    "state": "pass",
+    "checkedAt": "2026-12-01T16:46:55.922Z",
+    "winner": {
+      "state": "pass",
+      "status": 200,
+      "name": "Käsespätzle (German Cheese Spaetzle)",
+      "rating": 4.99,
+      "ratingCount": 87
+    },
+    "runnerUp": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    }
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "id": "bahrain",
+  "country": "Bahrain",
+  "dish": "Samak Mashwi",
+  "aliases": [
+    "سمك مشوي",
+    "Samak Mishwi",
+    "Samak Meshwi",
+    "Arabian spiced fish",
+    "Gulf grilled fish"
+  ],
+  "status": "found",
+  "winner": {
+    "url": "https://lidijaskitchen.com/arabian-spiced-fish/",
+    "title": "Arabian Spiced Fish",
+    "source": "Lidija's Kitchen (Lidija Abu Ghazaleh)",
+    "score": 62,
+    "scores": {
+      "authenticity": 15,
+      "precision": 15,
+      "testing": 8,
+      "photos": 13,
+      "efficiency": 7,
+      "access": 4
+    },
+    "evidence": {
+      "authenticity": "Gulf-style whole butterflied fish (shari) with cumin, coriander, chilli, paprika and dried lemon, grilled in a wire basket over a barbecue, with a tomato-capsicum sauce. Author has lived in the Gulf and describes eating it at a Dubai restaurant; her father-in-law helped choose the fish. Not Bahraini, and little regional history.",
+      "precision": "Fish 800 g to 1 kg and tomatoes 450 g; spoon amounts for spices, salt and vinegar; juice of 1 1/2 lemons. Onion and capsicum unsized; oil, surface salt and sauce seasoning unmeasured; chilli powder is listed as '1/2' with no unit. Medium-high grill, 4-5 min skin side then 5 min; oven 200 C for 20-25 min. Cues: onions 'soft', sauce 'thick and fragrant', fish only 'cooked through'. No internal temperature.",
+      "testing": "Written from the author's own cooking. Some reasoning and troubleshooting: oil to prevent sticking, loosen with a knife if it sticks to the basket, liquid in the pan for the oven method. No test kitchen.",
+      "photos": "WebFetch counted 16 images (15 unique) in the post body; by placement and filename about 13-15 show shopping, cleaning, marinade, fish in basket and grilling, plus a finished shot. Photos have no captions and were classified without viewing them.",
+      "efficiency": "Sauce is cooked while the fish marinates; no wasted steps. Sauce simmer adds about 20 minutes.",
+      "access": "Shari is hard to find but red snapper or sea bass are given; dried lemon powder can be replaced with lemon zest. Rest is standard grocery. Needs a wire fish basket for the grill method (oven method given)."
+    },
+    "why": "It beat the Cookpad runner-up with weights for the fish and tomatoes, more process photos, a dried-lemon substitute and some troubleshooting advice."
+  },
+  "runnerUp": {
+    "url": "https://cookpad.com/eng/recipes/8952424",
+    "title": "Samak Mashwi (Arabian spiced fish)",
+    "source": "Cookpad (Inish Issac)",
+    "score": 52,
+    "scores": {
+      "authenticity": 15,
+      "precision": 11,
+      "testing": 4,
+      "photos": 12,
+      "efficiency": 7,
+      "access": 3
+    },
+    "evidence": {
+      "authenticity": "Author's version of an Arabian spiced fish eaten at a restaurant; names seabream, hamour, sheri and snapper as local fish; dried lemon powder, khubbos on the side.",
+      "precision": "'2 large fish' with no weight; spoon and cup amounts; 200 C, 8-10 min per side, 'cooked through'.",
+      "testing": "No explanations beyond rubbing with salt and lemon to remove odour; no ratings shown.",
+      "photos": "8 step photos across steps 1-5.",
+      "efficiency": "Straightforward; cooked vegetable paste is blended and then 30 min marinade.",
+      "access": "Dried lemon powder has no substitute on the page (a commenter asked)."
+    },
+    "why": "Good step photos but unsized fish and almost no reasoning."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://lidijaskitchen.com/arabian-spiced-fish/",
+      "source": "Lidija's Kitchen",
+      "score": 62
+    },
+    {
+      "url": "https://cookpad.com/eng/recipes/8952424",
+      "source": "Cookpad (Inish Issac)",
+      "score": 52
+    },
+    {
+      "url": "http://cookingtheglobe.blogspot.com/2010/11/blog-post.html",
+      "source": "Cooking the Globe, from The Middle Eastern Cookbook (tamarind and dried lime Samak Mishwi, tagged Iraq)",
+      "score": 50
+    },
+    {
+      "url": "https://cheznermine.com/2025/08/18/samak-mashwi-bel-rada-egyptian-bran-coated-fish-%D8%B3%D9%85%D9%83-%D8%A8%D8%A7%D9%84%D8%B1%D8%AF%D8%A9/",
+      "source": "Chez Nermine (Egyptian bran-coated version)",
+      "score": 46
+    },
+    {
+      "url": "https://foodieparmod.blogspot.com/2025/07/how-to-make-samak-mashwi-grilled-fish.html",
+      "source": "Foodie Parmod (Emirati-style)",
+      "score": 45
+    },
+    {
+      "url": "https://tabakhbahraini.blogspot.com/2012/07/blog-post_4376.html",
+      "source": "Tabakh Bahraini blog (Bahraini, grandmother's grilled fish, Arabic)",
+      "score": 44
+    },
+    {
+      "url": "https://gingerandscotch.com/emirati-baked-fish/",
+      "source": "Ginger and Scotch (Emirati baked fish)",
+      "score": 43
+    },
+    {
+      "url": "https://madguru.dk/opskrift/samak-mashwi-jeddah/?lang=en",
+      "source": "MadGuru (Jeddah-style)",
+      "score": 42
+    },
+    {
+      "url": "https://www.thebigsweettooth.com/samak-bil-fern-emirati-baked-fish/",
+      "source": "The Big Sweet Tooth (Emirati baked fish)",
+      "score": 41
+    },
+    {
+      "url": "https://fooooods.com/samak-mashwi-arabic-spiced-fish-wondernonieskitchen",
+      "source": "Fooooods (WonderNonies Kitchen)",
+      "score": 36,
+      "disqualified": "aggregator repost of a social media creator's recipe"
+    },
+    {
+      "url": "https://nationaldishrecipes.com/national-dish-qatar-samak-mashwi-recipe/",
+      "source": "National Dish Recipes",
+      "score": 32
+    },
+    {
+      "url": "https://homemade-recipes.blogspot.com/2016/03/grilled-hamour-whole-fish-recipe.html",
+      "source": "Lebanese Recipes blog (source given as alalali)",
+      "score": 32,
+      "disqualified": "repost of another publisher's (alalali) recipe"
+    },
+    {
+      "url": "https://www.recipesaresimple.com/recipe/fish-fi-har-arabic-flame-grilled/",
+      "source": "Recipes are Simple",
+      "score": 30,
+      "disqualified": "no ingredient amounts retrievable; fried then flame-smoked fish, a different dish"
+    },
+    {
+      "url": "https://yummymideast.com/fish-dishes/samak-mashwi/",
+      "source": "Yummy Middle East",
+      "score": 28,
+      "disqualified": "no author, blank placeholder images, generic content-farm text"
+    },
+    {
+      "url": "https://unitedfish.ae/how-to-make-samak-mashwi-dubais-classic-grilled-fish-dish/",
+      "source": "United Fish (Dubai fishmonger)",
+      "score": 24,
+      "disqualified": "no ingredient amounts"
+    },
+    {
+      "url": "https://unitedfish.ae/how-to-make-samak-mashwi-dubais-classic-grilled-fish/",
+      "source": "United Fish (Dubai fishmonger)",
+      "score": 24,
+      "disqualified": "no marinade amounts"
+    }
+  ],
+  "searches": [
+    "sites: Samak Mashwi",
+    "sites: سمك مشوي",
+    "sites: Arabic grilled fish",
+    "samak mashwi Bahraini grilled fish recipe",
+    "سمك مشوي بحريني طريقة",
+    "samak mashwi recipe",
+    "Bahraini grilled fish recipe hamour OR safi baharat dried lime tamarind stuffing Bahrain home cooking",
+    "سمك مشوي على الطريقة البحرينية بالحشو والبهارات المقادير",
+    "Gulf Arabian grilled whole fish recipe samak mashwi khaleeji baharat loomi marinade",
+    "\"Bahraini\" \"grilled fish\" recipe samak mashwi tamarind coriander dill Bahrain food blogger",
+    "سمك صافي مشوي بالتنور البحريني طريقة المقادير صبار لومي",
+    "Bahrain grilled fish recipe Noor Murad OR Bahraini chef whole fish grilled daqoos muhammar",
+    "Emirati OR Kuwaiti grilled fish recipe samak mashwi step by step photos grams \"hashu\" green chutney tamarind Khaleeji food blog",
+    "Bahraini cookbook author recipe grilled fish \"from Bahrain\" whole fish tamarind herb paste recipe",
+    "مطبخ بحريني سمك مشوي بالحشوة الخضراء صبار هندي كزبرة شبت لومي بالفرن وصفة",
+    "Emirati grilled fish recipe whole fish bezar spice dried lime grill step by step",
+    "Arabic grilled whole fish recipe with step by step photos Gulf spice paste hamour sheri charcoal food blog"
+  ],
+  "notes": "The winner is a general Gulf (Dubai) version, only just over the 60 bar, and the page titles it 'Arabian Spiced Fish' rather than naming Samak Mashwi. No strong Bahraini recipe turned up. The one Bahraini source read (tabakhbahraini.blogspot.com, Arabic) uses a back-split fish with tamarind water and an onion, garlic, coriander, dill and pepper paste, baked; it has few amounts and no temperature or time, but is worth a look for a more Bahraini flavour. A search result labelled Bahraini on eeina.com returned HTTP 403 and was not used. Cook the winner's fish by doneness (flaking at the bone), since the page gives no temperature.",
+  "verification": {
+    "state": "warn",
+    "reason": "page loads but has no Recipe structured data",
+    "checkedAt": "2026-11-30T20:56:59.993Z",
+    "winner": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    },
+    "runnerUp": {
+      "state": "pass",
+      "status": 200,
+      "name": "Samak Mashwi (Arabian spiced fish)"
+    }
+  }
+}

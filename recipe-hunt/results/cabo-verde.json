@@ -1,0 +1,161 @@
+{
+  "id": "cabo-verde",
+  "country": "Cabo Verde",
+  "dish": "Cachupa",
+  "aliases": [
+    "Katxupa",
+    "Cachupa rica",
+    "Cachupa pobre",
+    "Munchupa",
+    "Cachupa guisada / refogada (fried leftovers)"
+  ],
+  "status": "found",
+  "winner": {
+    "url": "https://www.crumbsnatched.com/cachupa-traditional-dish-of-cape-verde/",
+    "title": "Cachupa: Traditional Dish of Cape Verde - Full Recipe",
+    "source": "Crumb-Snatched (Crystal DaCruz)",
+    "score": 71,
+    "scores": {
+      "authenticity": 23,
+      "precision": 14,
+      "testing": 12,
+      "photos": 9,
+      "efficiency": 8,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Family recipe: author says it closely follows her grandmother's version and that grandmother and father are 'cachupa purists'. Salt pork, linguica/chourico, whole hominy, feijao pedra, cranberry and lima beans, yuca, collards. Covers the cachupa/munchupa naming debate and cachupa refogada; little history. Corned beef brisket reads as a diaspora choice.",
+      "precision": "Weights for 3 of 20 ingredients (1.5 lb brisket, 1 lb salt pork, 1 lb linguica), cups for water, beans and greens; '1 large yuca' is vague; hominy line is missing its unit ('1 1/2 dried yellow hominy'). 'Large stockpot' with fill level at the handles, no quart size. Cues on about 3 of 10 steps (onions fragrant, meat shreds with a fork, liquid thickens); the rest are timed.",
+      "testing": "Explains why dried beans are required (starch thickens, canned will not hold up), why rock beans need soaking, why to add salt in stages, why to rest the pot; says she scaled the family batch down to 8 servings. Rating 5.0 from 9. Not a test kitchen.",
+      "photos": "WebFetch lists ingredient and prep photos (hominy, beans, greens/yuca, spices), a block of 7 uncaptioned images after the method, and finished and refogada shots. Images are lazy-loaded without alt text, so which stages they show could not be confirmed.",
+      "efficiency": "Staged additions by cooking time in one pot; stated 4.5 h plus overnight soak and marinade is realistic; 20-30 min rest.",
+      "access": "Subs given for feijao pedra (navy; ingredient line also says pinto), cranberry beans (pink or small red kidney), whole hominy (samp or white hominy), collards (kale or cabbage), yuca (sweet potato, squash, carrot); fava beans can be skipped."
+    },
+    "why": "Beat Criola Cozinha on stated quantities, a clearer staged method, explained reasoning and US substitutions, while still being a Cape Verdean family recipe."
+  },
+  "runnerUp": {
+    "url": "https://criolacozinha.wordpress.com/2016/05/10/cachupa-tradicional-de-cabo-verde-receita/",
+    "title": "Cachupa Rica De Cabo Verde",
+    "source": "Criola Cozinha (Joana)",
+    "score": 57,
+    "scores": {
+      "authenticity": 22,
+      "precision": 12,
+      "testing": 8,
+      "photos": 6,
+      "efficiency": 6,
+      "access": 3
+    },
+    "evidence": {
+      "authenticity": "Cape Verdean food blog; learned from her mother. Dried corn, feijao pedra, pork, beef, chicken, pig's trotter, chourico, cassava, savoy cabbage. Uses canned frade and red beans and adds peas.",
+      "precision": "Grams for pork, beef, pedra beans and corn; counts for the rest; many items to taste. Times for meat (45-60 min) and vegetables (15 min), few cues, no pot size.",
+      "testing": "Compares soaking, pressure cooker and regular pot, and dried versus canned beans; says to keep the corn cooking water. Little other reasoning.",
+      "photos": "About 10 unlabeled body images and an embedded video; stages not confirmed.",
+      "efficiency": "Uses at least two or three pots and boils the vegetables separately.",
+      "access": "Feijao pedra, pe de porco and Cape Verdean corn with no US substitutes."
+    },
+    "why": "Strong family provenance, but loose quantities, extra pots and no US substitutions keep it under 60."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "https://www.crumbsnatched.com/cachupa-traditional-dish-of-cape-verde/",
+      "source": "Crumb-Snatched (Crystal DaCruz)",
+      "score": 71
+    },
+    {
+      "url": "https://criolacozinha.wordpress.com/2016/05/10/cachupa-tradicional-de-cabo-verde-receita/",
+      "source": "Criola Cozinha",
+      "score": 57
+    },
+    {
+      "url": "https://martymadeit.com/2017/05/14/032-cape-verde-cachupa/",
+      "source": "Marty Made It",
+      "score": 55
+    },
+    {
+      "url": "https://mariascookbook.com/cachupa-rich-version/",
+      "source": "Maria's Cookbook",
+      "score": 50
+    },
+    {
+      "url": "https://evolutionofflavour.com/recipe/cachupa-hearty-cape-verdean-cachupa/",
+      "source": "Evolution of Flavour (Marco L'Amour)",
+      "score": 49
+    },
+    {
+      "url": "https://travelandmunchies.com/cachupa-a-hearty-comforting-cape-verdean-stew/",
+      "source": "Travel and Munchies (Nadia Boachie)",
+      "score": 49
+    },
+    {
+      "url": "https://www.balai.cv/balai-style/cachupa/",
+      "source": "Balai (Cozinha Afago)",
+      "score": 47
+    },
+    {
+      "url": "https://globaltableadventure.com/recipe/peasants-cachupa-cachupa-pobre-vegan/",
+      "source": "Global Table Adventure (Sasha Martin), vegan canned-hominy version",
+      "score": 45
+    },
+    {
+      "url": "https://web.uri.edu/community-nutrition/cape-verdean-stew-cachupa/",
+      "source": "University of Rhode Island Community Nutrition, canned 50-minute shortcut",
+      "score": 44
+    },
+    {
+      "url": "https://salcaboverde.com/cachupa-the-famous-national-dish-of-cabo-verde-recipes/",
+      "source": "SalCaboVerde (no named author; '150 dl' oil and wine typo)",
+      "score": 40
+    },
+    {
+      "url": "https://www.e-konomista.pt/receita-cachupa-cabo-verde/",
+      "source": "E-Konomista (Monica Carvalho)",
+      "score": 39
+    },
+    {
+      "url": "https://funtimesmagazine.com/?p=30628",
+      "source": "FunTimes Magazine",
+      "score": 33
+    },
+    {
+      "url": "https://afrifoodnetwork.com/recipes/main-course-recipes/cachupa/",
+      "source": "African Food Network",
+      "score": 0,
+      "disqualified": "Copy of the Crumb-Snatched recipe (same ingredient list and method)"
+    }
+  ],
+  "searches": [
+    "sites \"Cachupa\" (no matches on Serious Eats, NYT Cooking, ATK, BBC Good Food)",
+    "cachupa recipe Cape Verde stew hominy beans traditional",
+    "receita cachupa cabo-verdiana tradicional milho feijão",
+    "Cachupa rica recipe Cape Verdean grandmother step by step photos",
+    "Cape Verdean cachupa recipe samp hominy linguiça my family Cape Verdean American cook blog",
+    "cachupa recipe Saveur OR \"Food & Wine\" OR Food52 Cape Verde national dish",
+    "katxupa receita passo a passo cachupa rica com fotos",
+    "196 flavors cachupa Cape Verde recipe",
+    "cachupa recipe Leite's Culinaria OR \"Ana Patuleia Ortins\" OR \"Azorean\" Cape Verdean stew tested",
+    "cachupa recipe NPR OR \"Boston Globe\" OR \"Washington Post\" Cape Verdean chef cachupa hominy recipe",
+    "cachupa recipe foodfromportugal OR easyportugueserecipes OR \"Immaculate Bites\" cachupa Cape Verde step by step",
+    "\"cachupa\" receita cabo verde blog passo a passo milho de cachupa feijão pedra chouriço toucinho mandioca couve fotos",
+    "Cape Verdean cachupa recipe chef interview TasteAtlas alternative \"my mother\" cachupa Brockton New Bedford recipe",
+    "Curious Cuisiniere OR \"Daring Gourmet\" OR \"International Cuisine\" cachupa Cape Verdean stew recipe with photos"
+  ],
+  "notes": "No test-kitchen recipe turned up. Fix-ups for the winner: the hominy line should presumably read 1 1/2 cups (the copy on African Food Network says cups); step 5 says to keep a kettle of boiling water but then says 'use cold water', which looks like a typo for not using cold water; step 8 calls for 'fava beans', which appears to mean the dried large white lima beans in the ingredient list (not marked as soaked), so check they have enough time to soften. The overnight meat marinade and bean soak start the day before. Not scored because they did not load: Wikibooks (HTTP 429) and judithfinlayson.com (HTTP 403).",
+  "verification": {
+    "state": "pass",
+    "checkedAt": "2026-12-01T14:16:27.338Z",
+    "winner": {
+      "state": "pass",
+      "status": 200,
+      "name": "Cachupa: Traditional Dish of Cape Verde - Full Recipe",
+      "rating": 5,
+      "ratingCount": 9
+    },
+    "runnerUp": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    }
+  }
+}

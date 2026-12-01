@@ -1,0 +1,155 @@
+{
+  "id": "eswatini",
+  "country": "Eswatini",
+  "dish": "Umbidvo wetintsanga",
+  "aliases": [
+    "Umbhidvo wetintsanga",
+    "Pumpkin leaves with ground peanuts",
+    "imfino izintanga (South African pumpkin-leaf relative)",
+    "muboora une dovi (Zimbabwean relative)",
+    "chibwabwa / cibwabwa (Zambian relative)"
+  ],
+  "status": "none-found",
+  "winner": {
+    "url": "http://azambiankitchen.blogspot.com/2015/11/cibwawa-pumpkin-leaves-in-peanut-sauce.html",
+    "title": "Cibwabwa (Pumpkin Leaves in a Peanut Sauce)",
+    "source": "A Zambian Kitchen (blog)",
+    "score": 54,
+    "scores": {
+      "authenticity": 14,
+      "precision": 11,
+      "testing": 6,
+      "photos": 14,
+      "efficiency": 7,
+      "access": 2
+    },
+    "evidence": {
+      "authenticity": "Zambian, not Swazi, version of the same pairing: pumpkin leaves and stalks with pounded groundnuts, tomato, onion, optional bicarbonate, served with nshima. Little regional background.",
+      "precision": "Groundnuts 180 g (stated as 3 cups, which looks inconsistent), salt 2 tsp, water 1.5 cups, 3 medium tomatoes, 1 large onion, but the main ingredient is only 'a bundle' of leaves. Mostly timed stages (10, 4, 11, 15 min); the main doneness cue is 'sauce cooked through'. No pan size beyond 'saucepan'.",
+      "testing": "Home blog with no testing notes. A few instructions on technique (strip fibres, do not stir after adding tomatoes and groundnuts) with little reasoning.",
+      "photos": "11 uncaptioned images in the post body, matched to the stripping, chopping, boiling, layering and finishing stages (per WebFetch; images not viewed directly).",
+      "efficiency": "One pot with little wasted work; about 40 minutes of staged cooking is long for greens.",
+      "access": "Pumpkin leaves are hard to find at most US groceries and no substitute is given; raw peanuts and the rest are easy."
+    },
+    "why": "It beat the imfino post because it includes the peanuts that define umbidvo wetintsanga and photographs the cooking stages."
+  },
+  "runnerUp": {
+    "url": "https://foodieschannel.blogspot.com/2011/05/imfino-izintanga-cooked-pumpkin-leaves.html",
+    "title": "Imfino Izintanga: Cooked Pumpkin Leaves",
+    "source": "Kathryn's Foodies Channel (Kathryn Kure)",
+    "score": 51,
+    "scores": {
+      "authenticity": 8,
+      "precision": 14,
+      "testing": 9,
+      "photos": 10,
+      "efficiency": 8,
+      "access": 2
+    },
+    "evidence": {
+      "authenticity": "South African home version served with pap/uphuthu; no peanuts, and uses a stock cube.",
+      "precision": "500 g leaves, 500 ml water, 1/4 tsp salt, 1 large onion, 2-3 garlic cloves, 30 ml water, 2 tbsp oil; cues such as bright green leaves, translucent onion, liquid absorbed. No pan size.",
+      "testing": "First-hand notes: harvest young tips with about 20 cm of stem, skin thicker hairy stems, remove tough tendrils, do not overcook so colour holds.",
+      "photos": "Photos of the harvest, stem skinning, trimmed tips and finished plate (per WebFetch); not much of the pan stages.",
+      "efficiency": "Short boil, drain, quick fry and combine.",
+      "access": "Pumpkin leaves with no substitute."
+    },
+    "why": "Better measured and explained on leaf prep, but it leaves out the peanuts."
+  },
+  "companions": [],
+  "candidates": [
+    {
+      "url": "http://azambiankitchen.blogspot.com/2015/11/cibwawa-pumpkin-leaves-in-peanut-sauce.html",
+      "source": "A Zambian Kitchen",
+      "score": 54
+    },
+    {
+      "url": "https://foodieschannel.blogspot.com/2011/05/imfino-izintanga-cooked-pumpkin-leaves.html",
+      "source": "Kathryn's Foodies Channel",
+      "score": 51
+    },
+    {
+      "url": "https://www.sbs.com.au/food/recipe/pumpkin-shoots-with-peanut-butter-muboora-une-dovi/gpmxifdvo",
+      "source": "SBS Food (Dorothy Johnson)",
+      "score": 46
+    },
+    {
+      "url": "https://www.zimbokitchen.com/delicious-traditional-muboora-pumpkin-leaves/",
+      "source": "ZimboKitchen (Rumbie)",
+      "score": 44
+    },
+    {
+      "url": "https://afrotools.com/tools/afrokitchen/recipes/umbhidvo-wetintsanga-sz/",
+      "source": "AfroKitchen / AfroTools",
+      "score": 41,
+      "disqualified": "Appears to be templated or AI-generated: no author, repeated generic text, hero image only. It is the only full recipe found under the Swazi name."
+    },
+    {
+      "url": "https://milliscentmoyo.wordpress.com/2017/07/20/pumpkin-leaves-in-peanut-butter-sauce-muboora-une-dovi/",
+      "source": "milliscentmoyo blog",
+      "score": 37
+    },
+    {
+      "url": "https://www.kedhamama.com/peanut-butter-pumpkin-leaves/",
+      "source": "Kedhamama",
+      "score": 37
+    },
+    {
+      "url": "https://mildlyindian.com/muboora-pumpkin-leaf-soup/",
+      "source": "mildlyindian",
+      "score": 36
+    },
+    {
+      "url": "https://easysouthafricanrecipes.com/main-dishes/pumpkin-leaves-imifino-yamathanga/",
+      "source": "Easy South African Recipes",
+      "score": 25,
+      "disqualified": "No author, generic text, no weights; looks like a content farm."
+    },
+    {
+      "url": "https://www.africanbites.com/pumpkin-leavesugu-soup/",
+      "source": "Immaculate Bites",
+      "score": 0,
+      "disqualified": "Different dish: West African ugu soup with meat, stockfish and crayfish."
+    },
+    {
+      "url": "https://everydayharriet.wordpress.com/2015/11/04/pumpkin-leaves-3-ways-muboora/",
+      "source": "everydayharriet",
+      "score": 0,
+      "disqualified": "No ingredient amounts."
+    },
+    {
+      "url": "https://www.momentslog.com/cuisine/eswatinis-swazilands-umbidvo-wetintsanga-pumpkin-leaves-dish",
+      "source": "Moments Log",
+      "score": 0,
+      "disqualified": "No ingredient amounts; generic prose that reads like content-farm text."
+    }
+  ],
+  "searches": [
+    "sites: Umbidvo wetintsanga",
+    "sites: pumpkin leaves",
+    "Umbidvo wetintsanga recipe Swazi pumpkin leaves",
+    "Eswatini Swaziland pumpkin leaves with peanuts recipe traditional umbidvo",
+    "umbhidvo wetintsanga siSwati recipe emantongomane",
+    "pumpkin leaves with groundnuts recipe step by step photos southern Africa",
+    "muboora pumpkin leaves peanut butter recipe how to peel pumpkin leaves with photos",
+    "Swazi cook pumpkin leaves peanuts recipe \"tinsanga\" OR \"emantongomane\" traditional Swazi dish how to make",
+    "South African pumpkin leaves with peanuts recipe \"morogo\" OR \"imifino\" OR \"thanga\" groundnuts tested step photos",
+    "pumpkin leaves in peanut butter sauce recipe measured ingredients step-by-step pictures nkhwani otendera"
+  ],
+  "notes": "No credible Swazi-authored recipe was found. The only full recipe under the dish name (AfroKitchen) looks templated or AI-generated. The best option is a Zambian relative scoring 54, below the 60 cutoff. Several promising pages could not be loaded (54flavours, theafricanchef, tangyfood, tasteofmissions, Herald: HTTP 403; africanfoodfeasts and toplist.info: fetch failed; FAO: 404). Pumpkin leaves are hard to source in the US (look for African or Asian grocers, farmers markets, or garden vines).",
+  "verification": {
+    "state": "warn",
+    "reason": "page loads but has no Recipe structured data",
+    "checkedAt": "2026-11-30T20:57:05.273Z",
+    "winner": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    },
+    "runnerUp": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    }
+  }
+}

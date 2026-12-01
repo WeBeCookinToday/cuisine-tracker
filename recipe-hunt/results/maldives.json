@@ -1,0 +1,186 @@
+{
+  "id": "maldives",
+  "country": "Maldives",
+  "dish": "Mas Huni",
+  "aliases": [
+    "Mashuni",
+    "Mas uni",
+    "މަސްހުނި"
+  ],
+  "status": "none-found",
+  "winner": {
+    "url": "https://www.msc.org/en-au/what-you-can-do/sustainable-fish-seafood-recipes/recipe/maldivian-mas-huni",
+    "title": "Maldivian Mas Huni",
+    "source": "Marine Stewardship Council (Emily Howgate)",
+    "score": 54,
+    "scores": {
+      "authenticity": 16,
+      "precision": 15,
+      "testing": 8,
+      "photos": 0,
+      "efficiency": 10,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Core dish is intact: tuna, coconut, red onion, red chilli, lime, salt, with onion and chilli crushed together first and roti to serve. Author is not presented as Maldivian, no regional background beyond a one-line intro, and it offers baby gem lettuce boats and a coriander garnish the page itself calls not traditional.",
+      "precision": "Serves 4; '1 small red onion (approx. 1/2 cup)', '2 cans tinned tuna (approx. 2 cups)', 1 cup coconut, juice and zest of 2 limes. No can weight, no weights at all, salt to taste, almost no cues.",
+      "testing": "Little reasoning: soak desiccated coconut in hot water and/or coconut milk for at least 10 minutes, and rest the mix so flavours develop. No stated test process.",
+      "photos": "WebFetch saw no photo of the dish, only a generic seafood-guide banner.",
+      "efficiency": "15 minutes prep, no cooking, five short steps with no waste.",
+      "access": "All at a US grocery; desiccated coconut offered as a substitute for fresh."
+    },
+    "why": "Ties Saveur on points but wins the Precision tie-break, and unlike Saveur it includes lime and the crush-the-aromatics step."
+  },
+  "runnerUp": {
+    "url": "https://www.saveur.com/maldivian-breakfast-mas-huni-recipe/",
+    "title": "Maldivian Breakfast (Mas Huni)",
+    "source": "Saveur (Farideh Sadeghin, test kitchen director)",
+    "score": 54,
+    "scores": {
+      "authenticity": 15,
+      "precision": 14,
+      "testing": 10,
+      "photos": 1,
+      "efficiency": 9,
+      "access": 5
+    },
+    "evidence": {
+      "authenticity": "Based on the author's travel in the Maldives; tuna, coconut, green chiles, red onion, chapati. No lime or lemon, which every other version read includes; water-packed canned tuna instead of smoked or cured.",
+      "precision": "Serves 2-4; 1 cup coconut, two 5-oz cans tuna, 2 Indian green chiles, 1 small red onion, salt and pepper. Method is a single 'combine in a bowl' step with no cues.",
+      "testing": "Saveur test kitchen author; only reasoning seen is that fresh-cooked tuna is ideal and canned works.",
+      "photos": "Hero image only.",
+      "efficiency": "15 minutes, one step.",
+      "access": "Fresh or frozen coconut and canned tuna; everything available."
+    },
+    "why": "Cleanest ingredient list from a test-kitchen author, but omits the citrus and gives no technique."
+  },
+  "companions": [
+    {
+      "part": "roshi",
+      "url": "https://www.oneworldwhisk.com/post/maldives-shredded-tuna-and-coconut-mas-huni-with-maldivian-roshi",
+      "title": "MALDIVES: Shredded Tuna and Coconut (Mas Huni) with Maldivian Roshi",
+      "source": "One-World Whisk",
+      "score": 50,
+      "why": "Best roshi method read: 1.5 cups flour with measured oil, salt and hot water, 6-inch rounds, medium-high dry skillet, 'bubbles and browns in spots', 1-2 minutes per side (score is for the whole page).",
+      "check": "warn"
+    },
+    {
+      "part": "roshi (Maldivian author)",
+      "url": "https://nadiyas-tastesofmaldives.blogspot.com/2011/09/roshi-maldivian-flat-bread.html",
+      "title": "Roshi (Maldivian flat bread)",
+      "source": "Nadiya's Tastes of Maldives (Nadhu)",
+      "score": 48,
+      "why": "From a Maldivian home cook with volumes, 14-15 cm disks and 5 uncaptioned photos, but no doneness cue, heat level or time.",
+      "check": "warn"
+    }
+  ],
+  "candidates": [
+    {
+      "url": "https://www.msc.org/en-au/what-you-can-do/sustainable-fish-seafood-recipes/recipe/maldivian-mas-huni",
+      "source": "MSC (Emily Howgate)",
+      "score": 54
+    },
+    {
+      "url": "https://www.saveur.com/maldivian-breakfast-mas-huni-recipe/",
+      "source": "Saveur (Farideh Sadeghin)",
+      "score": 54
+    },
+    {
+      "url": "https://nadiyas-tastesofmaldives.blogspot.com/2016/01/lettuce-mashuni-lettuce-canned-tuna.html",
+      "source": "Nadiya's Tastes of Maldives, lettuce mashuni variant",
+      "score": 52
+    },
+    {
+      "url": "https://www.oneworldwhisk.com/post/maldives-shredded-tuna-and-coconut-mas-huni-with-maldivian-roshi",
+      "source": "One-World Whisk",
+      "score": 50
+    },
+    {
+      "url": "https://www.epicureanlife.co.uk/amp/recipe-smoked-tuna-mas-huni-roshi-flatbread",
+      "source": "Epicurean Life (JW Marriott Maldives), includes roshi",
+      "score": 49
+    },
+    {
+      "url": "https://nadiyas-tastesofmaldives.blogspot.com/2011/09/copyfathu-satani-kale-and-tuna-salad.html",
+      "source": "Nadiya's Tastes of Maldives, kale (copyfai) mashuni variant; calls for 1 tbsp salt and chilli 'as much as you like'",
+      "score": 48
+    },
+    {
+      "url": "https://visitmaldives.com/en/experience/mas-huni-recipe",
+      "source": "Visit Maldives (official tourism site)",
+      "score": 47
+    },
+    {
+      "url": "https://food.nomadicboys.com/mashuni-recipe/",
+      "source": "Nomadic Boys (ingredient list and steps are inconsistent)",
+      "score": 47
+    },
+    {
+      "url": "https://maldivescook.com/recipe/mashuni/",
+      "source": "Maldives Cook (azu); same text as Visit Maldives",
+      "score": 46
+    },
+    {
+      "url": "https://www.sea-tales.com/recipes/mas-uni-roshi-en",
+      "source": "Sea Tales; main recipe is stuffed mas roshi, with mas uni as the filling",
+      "score": 46
+    },
+    {
+      "url": "https://www.tropicalmaldives.com/en/post/mashuni-recipe",
+      "source": "Tropical Maldives (read through its same-title copy at guidememaldives.com, author Anshu Rai; this URL returned only the title)",
+      "score": 0,
+      "disqualified": "recipe body not readable at this URL"
+    },
+    {
+      "url": "https://guidememaldives.com/recipe-mashuni-traditional-maldivian-breakfast/",
+      "source": "Guide Me Maldives (Anshu Rai)",
+      "score": 44
+    },
+    {
+      "url": "https://cookpad.com/eng/recipes/25292033",
+      "source": "Cookpad (Eva Saida)",
+      "score": 42
+    },
+    {
+      "url": "https://app.ckbk.com/recipe/isla15259c05s001ss002r004/smoked-tuna-with-coconut",
+      "source": "ckbk (Von Diaz, from the cookbook Islas)",
+      "score": 0,
+      "disqualified": "method is paywalled: structured data has ingredients but no steps, and WebFetch returned 403, so it could not be scored"
+    }
+  ],
+  "searches": [
+    "sites: Mas Huni",
+    "Mas Huni recipe Maldivian tuna coconut breakfast",
+    "mas huni recipe with roshi",
+    "މަސްހުނި mashuni Maldives recipe from a Maldivian cook",
+    "Maldivian mas huni and roshi recipe step by step photos Maldivian food blogger",
+    "\"mas huni\" recipe Maldivian chef grams curry leaves \"roshi\" step photos tested",
+    "Maldivian roshi recipe step by step photos soft flatbread Maldives",
+    "mas huni recipe tested \"Maldivian\" cookbook author food writer how to make smoked tuna coconut sambol at home",
+    "Von Diaz Islas mas huni smoked tuna with coconut recipe Maldives",
+    "lonumedhu mas huni recipe tuna Maldivian \"mas huni\" traditional breakfast how to (lonumedhu.com)",
+    "Maldivian mashuni recipe homemade step by step pictures Maldivian blogger tuna \"githeyo mirus\" onion lime coconut",
+    "Maldives mas huni recipe SBS OR \"Great British Chefs\" OR \"Food52\" OR \"RecipeTin\" OR \"196 flavors\" tuna coconut",
+    "Von Diaz \"Islas\" cookbook \"mas huni\" tuna coconut scotch bonnet lemon smoked paprika",
+    "Tastes from the Road mashuni roshi Maldives ingredients \"tuna\" \"coconut\" cups instructions (tastesfromtheroad.com)",
+    "Nadiya's Tastes of Maldives mas huni recipe",
+    "Nadiya's Tastes of Maldives tuna mashuni roshi blogspot classic canned tuna salad",
+    "196 flavors OR \"international cuisine\" mas huni Maldives recipe step-by-step"
+  ],
+  "notes": "No readable recipe reached 60: all are very short, with no process photos of note and little testing explanation. MSC (54) is a usable base; adding smoked tuna and Scotch bonnet moves it toward the Visit Maldives version. Two possibly stronger leads could not be read and were not scored: Von Diaz's version in the cookbook Islas (ckbk page shows weights for tuna and coconut, but the method is paywalled), and Tastes From The Road (https://www.tastesfromtheroad.com/recipes/mashuni-with-roshi-from-the-maldives, loads but WebFetch only returned navigation). Lonumedhu pages returned 403 to WebFetch; 99dinner and The Gastrographer returned 403 to read.",
+  "verification": {
+    "state": "warn",
+    "reason": "page loads but has no Recipe structured data",
+    "checkedAt": "2026-12-01T14:16:35.950Z",
+    "winner": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    },
+    "runnerUp": {
+      "state": "warn",
+      "reason": "page loads but has no Recipe structured data",
+      "status": 200
+    }
+  }
+}
