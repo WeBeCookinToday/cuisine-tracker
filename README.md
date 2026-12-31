@@ -56,6 +56,11 @@ the **contents of `dist/`** to any static host (GitHub Pages, Netlify, Vercel, e
 | `npm run dev` | Start the dev server with hot reload (for development) |
 | `npm run build` | Compile an optimized production build into `dist/` |
 | `npm run preview` | Serve the production build locally to verify it |
+| `npm test` | Check the 1×/2× scaling rules |
+
+When a step describes one item rather than the whole batch, wrap the amount as
+`{=2 tbsp}` in `recipes.js` so the 2× toggle leaves it alone ("Place {=2 tbsp}
+filling on each leaf").
 
 ## Project structure
 
@@ -82,7 +87,8 @@ src/
     supabase.js         Supabase client + photo/like/comment functions
     theme.js            Shared color palette
     topo.js             TopoJSON → GeoJSON decoder for the map
-    format.jsx          Formatting utilities (units, fractions, times, flags)
+    format.jsx          Formatting utilities (unit badges, equipment icons, flags)
+    scale.js            1×/2× scaling of amounts in recipe text, plus time estimates
   data/               Pure data (no logic)
     recipes.js          All recipes
     flags.js            Country flags (base64 SVG)
