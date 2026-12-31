@@ -20,6 +20,7 @@
 
 import { fileURLToPath, pathToFileURL } from "url";
 import path from "path";
+import { instructionText } from "../src/lib/scale.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const RECIPES_PATH = path.join(__dirname, "..", "src", "data", "recipes.js");
@@ -28,28 +29,9 @@ const FLAGGED_ONLY = args.includes("--flagged");
 const SHOW_INGREDIENTS = args.includes("--ingredients");
 const filter = args.find(a => !a.startsWith("--"))?.toLowerCase();
 
-// Copied from numToNiceString in src/lib/format.jsx, which Node can't import (JSX).
-const FRACTION_OUT = [[0.125,"⅛"],[0.25,"¼"],[0.333,"⅓"],[0.375,"⅜"],[0.5,"½"],[0.625,"⅝"],[0.667,"⅔"],[0.75,"¾"],[0.875,"⅞"]];
-function numToNiceString(n) {
-  if (Number.isInteger(n)) return String(n);
-  const whole = Math.floor(n);
-  const frac = n - whole;
-  for (const [val, sym] of FRACTION_OUT) {
-    if (Math.abs(frac - val) < 0.02) return whole > 0 ? `${whole}${sym}` : sym;
-  }
-  return String(Math.round(n * 100) / 100);
-}
-
-// Same resolution as the recipe.steps.map block in RecipeSection.jsx, including
-// dropping "(sub: …)" notes, which belong on the shopping list only.
-const stripSub = (s) => s.replace(/\s*\(sub: [^)]*\)/g, "");
-function resolveRef(ing) {
-  if (!ing) return "";
-  if (typeof ing === "string") return stripSub(ing);
-  const amt = ing.amount != null ? numToNiceString(ing.amount) : "";
-  const unit = ing.unit ? ing.unit + " " : "";
-  return `${amt}${amt ? " " : ""}${unit}${stripSub(ing.name)}`.trim();
-}
+// Same resolution as instructionText in src/lib/scale.js, including dropping
+// "(sub: …)" notes, which belong on the shopping list only.
+const resolveRef = (ing) => (ing ? instructionText("{0000}", [ing]) : "");
 
 // Highlight the inlined text when printing to a terminal; plain text otherwise.
 const tty = process.stdout.isTTY;
@@ -93,7 +75,7 @@ for (const recipe of RECIPES) {
       const rest = raw.slice(offset + ref.length);
       if (/,[^,()]+$/.test(text) && /^\s+\w/.test(rest)) warnings.push(`prep note runs into the sentence: "${text}${rest.match(/^\s+\S+/)[0]}…"`);
       return hi(text);
-    });
+    }).replace(/\{=([^}]*)\}/g, "$1");
     stepCount++;
     warnCount += warnings.length;
     if (FLAGGED_ONLY && !warnings.length) return;

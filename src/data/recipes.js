@@ -611,7 +611,7 @@ export const RECIPES = [
     steps: [
       { id: "s1", title: "Make the chile sauce", content: "Blend soaked guajillo and ancho chiles with garlic, cumin, half the salt, and 200 ml soaking water until completely smooth. Heat 2 tbsp lard in a skillet over medium-high. Pour in chile sauce — it will spit. Fry 8–10 min stirring until darkened and fragrant. Add shredded pork, mix well. Taste and adjust salt.", timer_seconds: 600 },
       { id: "s2", title: "Beat the masa", content: "Beat lard in a stand mixer (or by hand) until fluffy. Add masa and the remaining salt gradually, alternating with warm broth, until the dough is soft, spreadable, and just holds its shape. Test: a small ball dropped in water should float." },
-      { id: "s3", title: "Spread and fill", content: "Lay a softened corn husk flat, wide end toward you. Spread 2 tbsp masa in a thin rectangle on the upper two-thirds. Add 1 tbsp pork filling down the center. Fold one side of the husk over, then the other, enclosing the filling completely. Fold the pointed bottom up." },
+      { id: "s3", title: "Spread and fill", content: "Lay a softened corn husk flat, wide end toward you. Spread {=2 tbsp} masa in a thin rectangle on the upper two-thirds. Add {=1 tbsp} pork filling down the center. Fold one side of the husk over, then the other, enclosing the filling completely. Fold the pointed bottom up." },
       { id: "s4", title: "Steam", content: "Stand tamales upright, open end up, in a steamer basket set over simmering water. Cover with extra husks and a damp kitchen towel, then the lid. Steam 1 hr 15 min, adding hot water to pot as needed. Tamales are done when the husk peels cleanly away from the masa.", timer_seconds: 4500 },
       { id: "s5", title: "Rest and serve", content: "Rest 10 min before eating — they firm up as they cool slightly. Peel and eat straight from the husk with salsa roja and crema. Tamales freeze perfectly; reheat by steaming 20 min from frozen." },
     ] },
@@ -643,7 +643,7 @@ export const RECIPES = [
       { id: "s1", title: "Cook the rice", content: "Cook the rinsed rice with {0001} in a rice cooker or covered pot, then let it steam off the heat for 10 minutes.", timer_seconds: 600 },
       { id: "s2", title: "Season the rice", content: "Warm the rice vinegar, sugar, and salt until dissolved. Spread the hot rice in a wide bowl and gently fold in the vinegar mixture with a slicing motion while fanning the rice to cool it to body temperature and give it a gloss." },
       { id: "s3", title: "Roll the maki", content: "Lay a nori sheet shiny-side down on the bamboo mat. With wet hands, spread a thin layer of rice over it, leaving 1 inch bare at the top. Line salmon or tuna strips, cucumber, and avocado across the bottom third, then roll tightly with the mat, pressing firmly. Seal the bare edge with a dab of water." },
-      { id: "s4", title: "Shape the nigiri", content: "With wet hands, press about 2 tbsp rice into a small oblong. Smear a dab of wasabi on a slice of fish and drape it over the rice, pressing gently so it hugs the rice." },
+      { id: "s4", title: "Shape the nigiri", content: "With wet hands, press about {=2 tbsp} rice into a small oblong. Smear a dab of wasabi on a slice of fish and drape it over the rice, pressing gently so it hugs the rice." },
       { id: "s5", title: "Slice and serve", content: "Cut each roll into 8 pieces with a sharp, wet knife, wiping it between cuts. Sprinkle with sesame seeds and serve with the nigiri, soy sauce, pickled ginger, and extra wasabi." },
     ] },
   { id: "philippines", dishImageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/The_Best_Sinigang_Cuisine.jpg/960px-The_Best_Sinigang_Cuisine.jpg", week: 21, country: "Philippines", countryCode: "ph", numericCode: "608", dish: "Sinigang", prepTime: "20 min", cookTime: "1 hr", servings: 4, equipment: [{ icon: "🍲", label: "Wide Pot" }, "knife-board"],
@@ -1127,7 +1127,7 @@ export const RECIPES = [
     steps: [
       { id: "s1", title: "Make groundnut sauce", content: "Heat oil in a pan. Sauté onion 6 min, add garlic and tomatoes, cook 5 min. Whisk groundnut paste into stock until smooth. Add mushrooms and groundnut-stock mixture to the pan. Simmer 8 min, stirring, until thick. Season with {0008} and {0009}." },
       { id: "s2", title: "Coat chicken", content: "Add chicken pieces to the groundnut sauce. Turn to coat all over. The chicken will finish cooking in the banana leaf bundle." },
-      { id: "s3", title: "Bundle in banana leaves", content: "Lay 2 banana leaves overlapping on a work surface. Spoon a portion of chicken and sauce into the center. Fold the leaves over tightly into a neat parcel and tie with a strip of banana leaf or kitchen twine. Repeat for all portions. No banana leaves? Fold each portion into a parchment parcel, then wrap it tightly in foil." },
+      { id: "s3", title: "Bundle in banana leaves", content: "Lay {=2} banana leaves overlapping on a work surface. Spoon a portion of chicken and sauce into the center. Fold the leaves over tightly into a neat parcel and tie with a strip of banana leaf or kitchen twine. Repeat for all portions. No banana leaves? Fold each portion into a parchment parcel, then wrap it tightly in foil." },
       { id: "s4", title: "Steam", content: "Set bundled luwombo in a steamer over boiling water. Cover and steam 1 hr–1 hr 15 min until chicken is completely tender and sauce has thickened inside the parcels.", timer_seconds: 4500 },
       { id: "s5", title: "Serve", content: "Place banana leaf bundles on plates — diners open their own parcel at the table to release the aromatic steam. Serve with steamed matooke (green plantain) or white rice." },
     ] },
@@ -2159,7 +2159,7 @@ export const RECIPES = [
     ],
     steps: [
       { id: "s1", title: "Make the filling", content: "Mix ground pork, uncooked rice, sautéed onion, {0003}, {0004}, and dill together by hand until well combined." },
-      { id: "s2", title: "Roll the sarmale", content: "Lay a cabbage leaf flat. Place 2 tablespoons of filling at the base. Fold sides in, then roll up tightly like a small burrito. Repeat until filling is used — about 20–24 rolls." },
+      { id: "s2", title: "Roll the sarmale", content: "Lay a cabbage leaf flat. Place {=2 tablespoons} of filling at the base. Fold sides in, then roll up tightly like a small burrito. Repeat until filling is used — about 20–24 rolls." },
       { id: "s3", title: "Prepare the pot", content: "Line the bottom of a heavy pot with leftover torn cabbage leaves (or jarred sauerkraut, if you used fresh leaves) and smoked pork pieces. Arrange sarmale tightly in layers on top, seam-side down." },
       { id: "s4", title: "Braise", content: "Mix crushed tomatoes, tomato paste, and stock. Pour over sarmale until just covered. Top with more torn cabbage leaves (or more jarred sauerkraut). Bring to a simmer, cover, and cook on very low heat for 2 hours. Check occasionally and add water if drying out.", timer_seconds: 7200 },
       { id: "s5", title: "Serve", content: "Serve sarmale directly from the pot, a few per plate with the tomato broth spooned over. Add a generous dollop of sour cream alongside. Serve with polenta (mămăligă) or crusty bread." },
@@ -2227,7 +2227,7 @@ export const RECIPES = [
     prepTime: "30 min", cookTime: "1 hr", servings: 6, equipment: [{ icon: "🍲", label: "Dutch Oven" }, { icon: "🍳", label: "Dry Skillet" }, "knife-board", "blender"],
     description: "Guatemala's pre-Columbian national dish: chicken in a deep, complex sauce of toasted seeds, dried chiles, tomatillos, and spices. One of the oldest surviving Mayan dishes — earthy, nutty, and extraordinary.",
     miseEnPlace: [
-      "Toast separately in a dry skillet (until fragrant and lightly browned): 60 g pumpkin seeds, 30 g sesame seeds, 2 ancho chiles, 2 guajillo chiles, 2 tomatoes, 3 tomatillos, 1 onion half, 4 garlic cloves, 1 cinnamon stick, 4 cloves, 6 peppercorns",
+      "Toast separately in a dry skillet (until fragrant and lightly browned): 60 g pumpkin seeds, 30 g sesame seeds, 2 ancho chiles, 2 guajillo chiles, 2 tomatoes, 3 tomatillos, 1 halved onion, 4 garlic cloves, 1 cinnamon stick, 4 cloves, 6 peppercorns",
       "Soak toasted chiles in hot water 20 min; drain",
       "Joint 1 whole chicken into 8 pieces",
     ],
@@ -2534,7 +2534,7 @@ export const RECIPES = [
     steps: [
       { id: "s1", title: "Season the fish", content: "Toss the fish chunks with the lime juice and a generous pinch of salt. Let them sit 10 minutes while you start the sauce.", timer_seconds: 600 },
       { id: "s2", title: "Build the sauce", content: "Heat the palm oil (or neutral oil with sweet paprika) in a large skillet over medium heat. Cook the onions and garlic until soft, then add the tomatoes and chili and cook down to a thick sauce, about 10 minutes.", timer_seconds: 600 },
-      { id: "s3", title: "Add the greens", content: "Stir in the greens and {0008} and simmer until the greens are tender, about 8 minutes (kale may need a little longer; spinach only 2).", timer_seconds: 480 },
+      { id: "s3", title: "Add the greens", content: "Stir in the greens and {0008} and simmer until the greens are tender, about 8 minutes (kale may need a little longer; spinach only {=2}).", timer_seconds: 480 },
       { id: "s4", title: "Poach the fish", content: "Nestle the fish into the sauce, cover, and simmer gently until it flakes easily, about 10 minutes. Avoid stirring so the fish stays in pieces.", timer_seconds: 600 },
       { id: "s5", title: "Serve", content: "Season to taste and serve with boiled plantains, ugali, or rice." },
     ] },
@@ -2634,7 +2634,7 @@ export const RECIPES = [
     prepTime: "30 min", cookTime: "1 hr 30 min", servings: 8, equipment: [{ icon: "🍲", label: "Very Large Pot" }, "knife-board"],
     description: "The Dominican Republic's great celebration stew — seven meats simmered with yuca, plantain, corn, and root vegetables into a thick, golden broth. Sancocho is eaten on Sundays, at family gatherings, and after long nights out.",
     miseEnPlace: [
-      "Cut 300 g each: chicken thighs, pork ribs, beef stew meat, and goat (or use 1.2 kg of any 2–3 meats) into large pieces",
+      "Cut 300 g each: chicken thighs, pork ribs, beef stew meat, and goat (or use 1.2 kg of any {=2–3} meats) into large pieces",
       "Marinate meats in sazón: oregano + garlic + lime juice + salt",
       "Peel and chunk: 300 g yuca, 1 green plantain, 2 potatoes, 2 corn on the cob (into rounds)",
     ],
@@ -2689,7 +2689,7 @@ export const RECIPES = [
       { amount: 0.5, unit: "tsp", name: "black pepper" },
     ],
     steps: [
-      { id: "s1", title: "Braise and shred beef", content: "Simmer steak in water with half an onion, bay leaf, and a pinch of salt for 1.5 hours until very tender. Cool in broth. Pull beef into long, thin shreds along the grain. Reserve 300 ml of the broth.", timer_seconds: 5400 },
+      { id: "s1", title: "Braise and shred beef", content: "Simmer steak in water with ½ onion, bay leaf, and a pinch of salt for 1.5 hours until very tender. Cool in broth. Pull beef into long, thin shreds along the grain. Reserve 300 ml of the broth.", timer_seconds: 5400 },
       { id: "s2", title: "Sauté sofrito", content: "Heat olive oil in a Dutch oven over medium heat. Cook sliced onions and both peppers 12 min until completely softened. Add garlic, cumin, and oregano, cook 2 min." },
       { id: "s3", title: "Build the sauce", content: "Add tomato paste, cook 2 min. Pour in white wine, simmer 2 min. Add crushed tomatoes and 300 ml reserved broth. Simmer 10 min until sauce deepens.", timer_seconds: 600 },
       { id: "s4", title: "Add beef and simmer", content: "Add shredded beef, olives, and capers. Stir to coat every strand. Season with {0013} and {0014}. Simmer on low heat 20 min until the sauce clings to the beef and everything has melded.", timer_seconds: 1200 },
@@ -3339,7 +3339,7 @@ export const RECIPES = [
     steps: [
       { id: "s1", title: "Marinate pork", content: "Toss pork with garlic, achiote, citrus juice, and half the salt. Marinate overnight or at least 4 hours.", timer_seconds: 14400 },
       { id: "s2", title: "Make the masa", content: "Beat lard until fluffy. Mix in masa harina, the remaining salt and achiote, and enough warm broth to make a soft, spreadable dough — like thick hummus. Taste for salt." },
-      { id: "s3", title: "Assemble nacatamales", content: "Lay a banana leaf flat. Spread a generous layer of masa (about 150 g) in a rectangle. Layer in the center: 2–3 pieces of pork, potato slices, tomato slices, onion, a few olives, and 1 tbsp raw rice. Fold the leaf up and over tightly into a neat rectangle. Tie with strips of banana leaf or string. Using parchment? Fold it into a tight packet, then wrap snugly in foil." },
+      { id: "s3", title: "Assemble nacatamales", content: "Lay a banana leaf flat. Spread a generous layer of masa (about {=150 g}) in a rectangle. Layer in the center: {=2–3} pieces of pork, potato slices, tomato slices, onion, a few olives, and {=1 tbsp} raw rice. Fold the leaf up and over tightly into a neat rectangle. Tie with strips of banana leaf or string. Using parchment? Fold it into a tight packet, then wrap snugly in foil." },
       { id: "s4", title: "Boil", content: "Stand or lay nacatamales in a large pot over a rack. Cover with boiling water. Cover pot and boil 2.5–3 hours, adding water as needed to maintain level. They are done when the leaf peels cleanly and the masa is firm.", timer_seconds: 10800 },
       { id: "s5", title: "Serve", content: "Rest 10 min. Unwrap at the table — the aroma released is part of the experience. Eat with black beans, crema, and strong Nicaraguan coffee on a Sunday morning." },
     ] },
@@ -3396,7 +3396,7 @@ export const RECIPES = [
     steps: [
       { id: "s1", title: "Make curtido", content: "Toss sliced cabbage and carrot with vinegar, oregano, and {0010}. Massage lightly and rest at least 30 min at room temperature. It should taste lightly pickled and bright.", timer_seconds: 1800 },
       { id: "s2", title: "Make the dough", content: "Mix together masa harina, warm water, and {0002}. Knead 2–3 min until dough feels like soft Play-Doh — neither cracking nor sticky. If cracking, add water by the tablespoon. Rest 10 min under a damp cloth.", timer_seconds: 600 },
-      { id: "s3", title: "Stuff the pupusas", content: "Wet your hands. Roll a golf ball of dough. Flatten in your palm into a disc. Add 1 tbsp filling (cheese + beans, or cheese + chicharrón or crumbled crisp bacon) in the center. Fold the edges over to seal, then pat gently back into a flat round disc about 1 cm thick. Repeat for all." },
+      { id: "s3", title: "Stuff the pupusas", content: "Wet your hands. Roll a golf ball of dough. Flatten in your palm into a disc. Add {=1 tbsp} filling (cheese + beans, or cheese + chicharrón or crumbled crisp bacon) in the center. Fold the edges over to seal, then pat gently back into a flat round disc about 1 cm thick. Repeat for all." },
       { id: "s4", title: "Cook on comal", content: "Heat a dry comal or cast iron skillet over medium-high heat. Cook pupusas 3–4 min per side until golden-brown and slightly charred in spots and the inside is hot and melted.", timer_seconds: 480 },
       { id: "s5", title: "Serve", content: "Serve immediately with a heap of curtido on top or alongside, and tomato salsa. The contrast of hot, molten pupusa with cold, tangy curtido is the whole point." },
     ] },
@@ -5395,7 +5395,7 @@ export const RECIPES = [
     ],
     steps: [
       { id: "s1", title: "Prepare", content: "Heat the oven to 350°F. Stir the salt into the coconut cream." },
-      { id: "s2", title: "Build the parcels", content: "For each parcel, lay a square of foil down and stack 5 taro leaves (or 2–3 collard leaves) in an overlapping layer. Pile a portion of lamb and onion in the center, then pour over about ⅓ cup of coconut cream." },
+      { id: "s2", title: "Build the parcels", content: "For each parcel, lay a square of foil down and stack 5 taro leaves (or 2–3 collard leaves) in an overlapping layer. Pile a portion of lamb and onion in the center, then pour over about {=⅓ cup} of coconut cream." },
       { id: "s3", title: "Wrap", content: "Fold the leaves over the filling, then gather the foil up and twist tightly to seal so none of the cream escapes." },
       { id: "s4", title: "Bake", content: "Set the parcels in a deep baking dish and bake until the lamb is very tender and the leaves are silky, about 2 hours. (Spinach parcels will be done the same time; the leaves just melt more.)", timer_seconds: 7200 },
       { id: "s5", title: "Serve", content: "Open the parcels at the table and serve with boiled taro, yams, or sweet potato." },
@@ -5510,7 +5510,7 @@ export const RECIPES = [
       { id: "s2", title: "Make dumplings", content: "Mix flour, pinch of salt, and enough water to form a stiff dough. Roll into small cylinders or balls — they don't need to be pretty." },
       { id: "s3", title: "Add ground provisions", content: "Add yam and dasheen (or yuca or extra potatoes), green banana, and potato to the simmering broth. Add dumplings. Cook 25–30 min until all provisions are completely tender.", timer_seconds: 1800 },
       { id: "s4", title: "Finish", content: "Remove scotch bonnet (whole, not pierced) and thyme stems. Taste and adjust salt. The broth should be clear and savory, deeply flavored from the starchy provisions." },
-      { id: "s5", title: "Serve", content: "Ladle into deep bowls ensuring every bowl gets meat, at least 3 different provisions, and a dumpling. Top with {0014}. Serve with crusty bread for mopping." },
+      { id: "s5", title: "Serve", content: "Ladle into deep bowls ensuring every bowl gets meat, at least {=3} different provisions, and a dumpling. Top with {0014}. Serve with crusty bread for mopping." },
     ] },
   { id: "st-kitts-nevis", dishImageUrl: "https://upload.wikimedia.org/wikipedia/commons/3/35/Goat_Water.jpg", week: 187, country: "Saint Kitts and Nevis", countryCode: "kn", numericCode: "659", dish: "Goat Water",
     prepTime: "20 min", cookTime: "2 hr", servings: 6, equipment: [{ icon: "🍲", label: "Large Heavy Pot" }, "knife-board"],
