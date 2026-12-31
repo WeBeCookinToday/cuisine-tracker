@@ -1,12 +1,6 @@
 import { C } from "../lib/theme.js";
-import {
-  EQUIPMENT_ICONS,
-  minutesToTimeString,
-  parseTimeToMinutes,
-  numToNiceString,
-  scaleIngredient,
-  renderIngredientWithUnits,
-} from "../lib/format.jsx";
+import { EQUIPMENT_ICONS, renderIngredientWithUnits } from "../lib/format.jsx";
+import { ingredientText, instructionText, recipeTimes } from "../lib/scale.js";
 
 export function RecipeSection({ recipe, entry, onUpdate }) {
   const baseServings = recipe.servings || 4;
@@ -32,6 +26,7 @@ export function RecipeSection({ recipe, entry, onUpdate }) {
     );
   }
 
+  const times = recipeTimes(recipe, doubled);
   const checkedCount = recipe.ingredients.filter((_, i) => checked[i]).length;
 
   return (
@@ -45,7 +40,7 @@ export function RecipeSection({ recipe, entry, onUpdate }) {
             <div style={{ display: "flex", alignItems: "center", gap: 7 }}>
               <span style={{ fontSize: 16 }}>🔪</span>
               <div>
-                <div style={{ fontSize: 13, fontWeight: 600, color: C.ink, lineHeight: 1.1 }}>{recipe.prepTime}</div>
+                <div style={{ fontSize: 13, fontWeight: 600, color: C.ink, lineHeight: 1.1 }}>{times.prep}</div>
                 <div style={{ fontSize: 9.5, color: C.inkMute, textTransform: "uppercase", letterSpacing: "0.06em" }}>Prep time</div>
               </div>
             </div>
@@ -54,7 +49,7 @@ export function RecipeSection({ recipe, entry, onUpdate }) {
             <div style={{ display: "flex", alignItems: "center", gap: 7 }}>
               <span style={{ fontSize: 16 }}>🔥</span>
               <div>
-                <div style={{ fontSize: 13, fontWeight: 600, color: C.ink, lineHeight: 1.1 }}>{recipe.cookTime}</div>
+                <div style={{ fontSize: 13, fontWeight: 600, color: C.ink, lineHeight: 1.1 }}>{times.cook}</div>
                 <div style={{ fontSize: 9.5, color: C.inkMute, textTransform: "uppercase", letterSpacing: "0.06em" }}>Cook time</div>
               </div>
             </div>
@@ -63,7 +58,7 @@ export function RecipeSection({ recipe, entry, onUpdate }) {
             <div style={{ display: "flex", alignItems: "center", gap: 7, paddingLeft: 22, borderLeft: `1px solid ${C.cardLine}` }}>
               <span style={{ fontSize: 16 }}>⏱️</span>
               <div>
-                <div style={{ fontSize: 13, fontWeight: 600, color: C.ink, lineHeight: 1.1 }}>{minutesToTimeString(parseTimeToMinutes(recipe.prepTime) + parseTimeToMinutes(recipe.cookTime))}</div>
+                <div style={{ fontSize: 13, fontWeight: 600, color: C.ink, lineHeight: 1.1 }}>{times.total}</div>
                 <div style={{ fontSize: 9.5, color: C.inkMute, textTransform: "uppercase", letterSpacing: "0.06em" }}>Total time</div>
               </div>
             </div>
@@ -122,12 +117,7 @@ export function RecipeSection({ recipe, entry, onUpdate }) {
           <ul style={{ listStyle: "none", padding: 0, margin: 0 }}>
             {recipe.ingredients.map((ing, i) => {
               const isChecked = !!checked[i];
-              const ingStr = typeof ing === "string" ? ing : (() => {
-                const amt = ing.amount != null ? numToNiceString(ing.amount) : "";
-                const unit = ing.unit ? ing.unit + " " : "";
-                return `${amt}${amt ? " " : ""}${unit}${ing.name}`.trim();
-              })();
-              const displayText = scaleIngredient(ingStr, multiplier);
+              const displayText = ingredientText(ing, multiplier);
               return (
                 <li key={i} style={{ borderBottom: i < recipe.ingredients.length - 1 ? `0.5px solid ${C.line}` : "none" }}>
                   <button
@@ -191,7 +181,7 @@ export function RecipeSection({ recipe, entry, onUpdate }) {
                             <span style={{ flexShrink: 0, width: 18, height: 18, marginTop: 1, borderRadius: 5, border: `1.5px solid ${isChecked ? C.acc : C.cardLine}`, background: isChecked ? C.acc : "transparent", display: "flex", alignItems: "center", justifyContent: "center", transition: "all 0.15s" }}>
                               {isChecked && <span style={{ color: "white", fontSize: 11, lineHeight: 1 }}>✓</span>}
                             </span>
-                            <span style={{ fontSize: 13, color: isChecked ? C.inkMute : C.ink, textDecoration: isChecked ? "line-through" : "none", lineHeight: 1.4 }}>{it.text}</span>
+                            <span style={{ fontSize: 13, color: isChecked ? C.inkMute : C.ink, textDecoration: isChecked ? "line-through" : "none", lineHeight: 1.4 }}>{instructionText(it.text, recipe.ingredients, multiplier)}</span>
                           </button>
                         </div>
                       </li>
@@ -201,22 +191,15 @@ export function RecipeSection({ recipe, entry, onUpdate }) {
               </ul>
             </div>
           )}
-          <h3 style={{ fontFamily: "inherit", fontSize: 16, fontWeight: 500, color: C.ink, marginBottom: 10 }}>Method</h3>
+          <h3 style={{ fontFamily: "inherit", fontSize: 16, fontWeight: 500, color: C.ink, marginBottom: doubled ? 4 : 10 }}>Method{doubled ? " (2×)" : ""}</h3>
+          {doubled && (
+            <p style={{ fontSize: 11.5, color: C.inkMute, marginBottom: 10 }}>Amounts below are doubled. Step times are for a single batch: oven and simmering times barely change, but allow longer for sautéing, and brown or fry in two rounds if the pan gets crowded.</p>
+          )}
           <ol style={{ listStyle: "none", padding: 0, margin: 0 }}>
             {recipe.steps.map((step, i) => {
               const isObj = typeof step === "object" && step !== null;
               const rawContent = isObj ? step.content : step;
-              // Resolve {0001} ingredient refs → ingredient name+unit string.
-              // "(sub: …)" substitution notes stay on the shopping list only.
-              const stripSub = (s) => s.replace(/\s*\(sub: [^)]*\)/g, "");
-              const resolvedContent = rawContent.replace(/\{(\d{4})\}/g, (_, idx) => {
-                const ing = recipe.ingredients[parseInt(idx, 10)];
-                if (!ing) return "";
-                if (typeof ing === "string") return stripSub(ing);
-                const amt = ing.amount != null ? numToNiceString(ing.amount) : "";
-                const unit = ing.unit ? ing.unit + " " : "";
-                return `${amt}${amt ? " " : ""}${unit}${stripSub(ing.name)}`.trim();
-              });
+              const resolvedContent = instructionText(rawContent, recipe.ingredients, multiplier);
               return (
                 <li key={i} style={{ position: "relative", padding: "9px 0 9px 32px", borderBottom: i < recipe.steps.length - 1 ? `0.5px solid ${C.line}` : "none", fontSize: 13, lineHeight: 1.6, color: C.ink }}>
                   <span style={{ position: "absolute", left: 0, top: 9, fontFamily: "inherit", fontSize: 15, fontWeight: 500, color: C.acc }}>{i + 1}</span>
